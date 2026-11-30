@@ -1,0 +1,311 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2121287334415253504"
+      ]
+    },
+    "author_id": "1929798380240465921",
+    "conversation_id": "2121287351230238984",
+    "created_at": "2026-11-13T17:01:30.000Z",
+    "display_text_range": [
+      0,
+      11
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T18:01:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2121287351230238984"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/3AEUig1BlV",
+          "end": 35,
+          "expanded_url": "https://x.com/AacerF59616/status/2121287351230238984/photo/1",
+          "media_key": "3_2121287334415253504",
+          "start": 12,
+          "url": "https://t.co/3AEUig1BlV"
+        },
+        {
+          "display_url": "x.com/zane_os/status…",
+          "end": 59,
+          "expanded_url": "https://twitter.com/zane_os/status/2121235744115261695",
+          "start": 36,
+          "url": "https://t.co/tVAKOLlz1S"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121287351230238984",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2121287334415253504"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121235744115261695",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "从来没有中灰测之人来了 https://t.co/3AEUig1BlV https://t.co/tVAKOLlz1S"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2780,
+        "media_key": "3_2121287334415253504",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXBTl3JbQAAc5wd.jpg",
+        "width": 1264
+      },
+      {
+        "height": 593,
+        "media_key": "3_2121234899684458496",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXAj5wjagAAFrCx.jpg",
+        "width": 1143
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121287334415253504"
+          ]
+        },
+        "author_id": "1929798380240465921",
+        "conversation_id": "2121287351230238984",
+        "created_at": "2026-11-13T17:01:30.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T18:01:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121287351230238984"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/3AEUig1BlV",
+              "end": 35,
+              "expanded_url": "https://x.com/AacerF59616/status/2121287351230238984/photo/1",
+              "media_key": "3_2121287334415253504",
+              "start": 12,
+              "url": "https://t.co/3AEUig1BlV"
+            },
+            {
+              "display_url": "x.com/zane_os/status…",
+              "end": 59,
+              "expanded_url": "https://twitter.com/zane_os/status/2121235744115261695",
+              "start": 36,
+              "url": "https://t.co/tVAKOLlz1S"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121287351230238984",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121287334415253504"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121235744115261695",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "从来没有中灰测之人来了 https://t.co/3AEUig1BlV https://t.co/tVAKOLlz1S"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121234899684458496"
+          ]
+        },
+        "author_id": "1788530078412132352",
+        "conversation_id": "2121235744115261695",
+        "created_at": "2026-11-13T13:36:26.000Z",
+        "display_text_range": [
+          0,
+          89
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T14:36:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121235744115261695"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/qT34QNLvha",
+              "end": 113,
+              "expanded_url": "https://x.com/zane_os/status/2121235744115261695/photo/1",
+              "media_key": "3_2121234899684458496",
+              "start": 90,
+              "url": "https://t.co/qT34QNLvha"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121235744115261695",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121234899684458496"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4977,
+          "like_count": 27,
+          "quote_count": 0,
+          "reply_count": 15,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "GPT-6.2 Sol 疑似大面积灰度测试 \n就连像我这样的从不被灰测之人也中奖了🥳\n\n在GPT Work 里面直接问：\n不联网搜索 Claude Fable 5 什么时候发布的 https://t.co/qT34QNLvha"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-03T07:12:53.000Z",
+        "description": "成为女生：2008.4.15｜167cm 59～62kg｜指派男性 经验女性 性别酷儿｜青春期和成年期性别不一致｜GAHT：2026.7.9｜小家长党｜后室中文写手&基金会中分写手｜戒od 戒自伤 极少见证｜可以叫咱小琳 琳琳 琳酱 琳大王\n恒星版：@AAcer_Freilyns｜自动版：@AAcerF59617",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 140,
+                "start": 125,
+                "username": "AAcer_Freilyns"
+              },
+              {
+                "end": 157,
+                "start": 145,
+                "username": "AAcerF59617"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "GAHT-Eridani.site",
+                "end": 23,
+                "expanded_url": "https://GAHT-Eridani.site",
+                "start": 0,
+                "url": "https://t.co/z5zxiKFL1z"
+              }
+            ]
+          }
+        },
+        "id": "1929798380240465921",
+        "is_identity_verified": false,
+        "location": "金星 伊什塔高地",
+        "most_recent_tweet_id": "2121287351230238984",
+        "name": "🌙艾丝尔娜·芙蕾琳🌙ᴹᴷ⁻ᴱᵐᵇᵉʳ",
+        "pinned_tweet_id": "2115006050722267490",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929798380240465921/1786959116",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113196929442369536/nIhu5qWu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4058,
+          "following_count": 1098,
+          "like_count": 8480,
+          "listed_count": 1,
+          "media_count": 1040,
+          "tweet_count": 4793
+        },
+        "url": "https://t.co/z5zxiKFL1z",
+        "username": "AacerF59616",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2008452174083485698/WaDlss-k_bigger.jpg",
+          "description": "KITE AI",
+          "url": "https://twitter.com/GoKiteAI",
+          "user_id": [
+            "1841881477371592704"
+          ]
+        },
+        "created_at": "2024-05-09T11:23:03.000Z",
+        "description": "你好，我是Zane!\n喜欢体验各种AI大模型和开发工具\n平常会发一些AI和Web3的新闻\n主要研究方向为TelegramBot生态开发",
+        "id": "1788530078412132352",
+        "is_identity_verified": false,
+        "location": "Tokyo",
+        "most_recent_tweet_id": "2121283229256954138",
+        "name": "Zane",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788530078412132352/1759422876",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1805084052514594816/LDNa5TLe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2423,
+          "following_count": 593,
+          "like_count": 10690,
+          "listed_count": 9,
+          "media_count": 708,
+          "tweet_count": 6053
+        },
+        "url": "",
+        "username": "zane_os",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,263 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1929798380240465921",
+    "conversation_id": "2124467969392800197",
+    "created_at": "2026-11-22T11:40:09.000Z",
+    "display_text_range": [
+      0,
+      127
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T12:40:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2124467969392800197"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/CuteOmega123/s…",
+          "end": 151,
+          "expanded_url": "https://twitter.com/CuteOmega123/status/2124459734459711858",
+          "start": 128,
+          "url": "https://t.co/XiNnFtmSdb"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124467969392800197",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {},
+      "text": "看到了，谢谢你的介入和调解，她可能把我们理解成了那种一言不合然后追着人杀的那种……实际上我最开始只是因为看到自己和其余几人的形象被随意修改以表示“尊重”而感到生气，我承认我的措施可能存在偏激的情况，没有考虑到对当事人造成的不良影响和压力，这方面我表示歉意\n\n需要重申的是，我没有任何恶意骚扰的动机和行为，在她锁推后我也没有再进行过什么持续骚扰，也没有故意挑起对线的意愿，后面也就当这件事没有发生过了。\n\n但同样需要注意的，某些不良影响可能并不会在删帖后就自然而然的消失，比如在原帖的评论区里就有说经典纪念日只记得Mtf的，觉得我是因为这件事才生气的，觉得我只是在单向的只为了Mtf而发声的……为避免后续的解释成本，我仍然想要保留已经发过的帖子\n\n仅此，如果对你们造成了什么困扰，我很抱歉"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124459734459711858",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "看到了，谢谢你的介入和调解，她可能把我们理解成了那种一言不合然后追着人杀的那种……实际上我最开始只是因为看到自己和其余几人的形象被随意修改以表示“尊重”而感到生气，我承认我的措施可能存在偏激的情况，没有考虑到对当事人造成的不良影响和压力，这方面我表示歉意 https://t.co/XiNnFtmSdb"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1929798380240465921",
+        "conversation_id": "2124467969392800197",
+        "created_at": "2026-11-22T11:40:09.000Z",
+        "display_text_range": [
+          0,
+          127
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T12:40:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124467969392800197"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/CuteOmega123/s…",
+              "end": 151,
+              "expanded_url": "https://twitter.com/CuteOmega123/status/2124459734459711858",
+              "start": 128,
+              "url": "https://t.co/XiNnFtmSdb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124467969392800197",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "看到了，谢谢你的介入和调解，她可能把我们理解成了那种一言不合然后追着人杀的那种……实际上我最开始只是因为看到自己和其余几人的形象被随意修改以表示“尊重”而感到生气，我承认我的措施可能存在偏激的情况，没有考虑到对当事人造成的不良影响和压力，这方面我表示歉意\n\n需要重申的是，我没有任何恶意骚扰的动机和行为，在她锁推后我也没有再进行过什么持续骚扰，也没有故意挑起对线的意愿，后面也就当这件事没有发生过了。\n\n但同样需要注意的，某些不良影响可能并不会在删帖后就自然而然的消失，比如在原帖的评论区里就有说经典纪念日只记得Mtf的，觉得我是因为这件事才生气的，觉得我只是在单向的只为了Mtf而发声的……为避免后续的解释成本，我仍然想要保留已经发过的帖子\n\n仅此，如果对你们造成了什么困扰，我很抱歉"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124459734459711858",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "看到了，谢谢你的介入和调解，她可能把我们理解成了那种一言不合然后追着人杀的那种……实际上我最开始只是因为看到自己和其余几人的形象被随意修改以表示“尊重”而感到生气，我承认我的措施可能存在偏激的情况，没有考虑到对当事人造成的不良影响和压力，这方面我表示歉意 https://t.co/XiNnFtmSdb"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1813261726391148546",
+        "conversation_id": "2124143261036204528",
+        "created_at": "2026-11-22T11:07:25.000Z",
+        "display_text_range": [
+          13,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T12:07:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124459734459711858"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1929798380240465921",
+              "start": 0,
+              "username": "AacerF59616"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/CuteOmega123/s…",
+              "end": 52,
+              "expanded_url": "https://x.com/CuteOmega123/status/2124456693878714805",
+              "start": 29,
+              "url": "https://t.co/aZDOoXSD6M"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124459734459711858",
+        "in_reply_to_user_id": "1929798380240465921",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 10,
+          "like_count": 0,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124456693878714805",
+            "type": "quoted"
+          },
+          {
+            "id": "2124143261036204528",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AacerF59616 唔\n以防你没看到\n这里是解释捏\nhttps://t.co/aZDOoXSD6M"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-03T07:12:53.000Z",
+        "description": "成为女生：2008.4.15｜167cm 60kg｜有Y染的女生 男的女孩子 小男女孩｜青春期和成年期性别不一致｜GAHT：2026.7.9｜小家长党｜肇庆第一药娘｜戒od 戒自伤 极少见证｜可以叫咱小琳 琳琳 琳酱 琳大王\n家兔：@AmanomiyaSakuya\n恒星版：@AAcer_Freilyns",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 132,
+                "start": 116,
+                "username": "AmanomiyaSakuya"
+              },
+              {
+                "end": 152,
+                "start": 137,
+                "username": "AAcer_Freilyns"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "GAHT-Eridani.site",
+                "end": 23,
+                "expanded_url": "https://GAHT-Eridani.site",
+                "start": 0,
+                "url": "https://t.co/z5zxiKFdc1"
+              }
+            ]
+          }
+        },
+        "id": "1929798380240465921",
+        "is_identity_verified": false,
+        "location": "金星 伊什塔高地",
+        "most_recent_tweet_id": "2124467969392800197",
+        "name": "🌙艾丝尔娜·芙蕾琳🌙ᴹᴷ⁻ᴱᵐᵇᵉʳ",
+        "pinned_tweet_id": "2115006050722267490",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929798380240465921/1794939997",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113196929442369536/nIhu5qWu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4474,
+          "following_count": 1105,
+          "like_count": 8496,
+          "listed_count": 1,
+          "media_count": 1128,
+          "tweet_count": 5028
+        },
+        "url": "https://t.co/z5zxiKFdc1",
+        "username": "AacerF59616",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-07-16T17:18:11.000Z",
+        "description": "xyn｜深柜｜985准毕业\n半个程序员 / 非专业运维\n务实的激进自由主义者｜激进的智慧生命形态进化论者\ndev-sidecar 唯一活跃维护者\n维护BFO无审查聊天服务器ing\n药娘云技术支持｜前OIer\n欢迎同类互fo\n164/62｜无证含糖｜HRT:2026.07.03\n自由，独立，进步。",
+        "id": "1813261726391148546",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124459734459711858",
+        "name": "CuteOmega🏳️‍⚧️🍥",
+        "pinned_tweet_id": "2069426260850167864",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1813261726391148546/1791568991",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2083160063359995904/ZLX5KYG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 946,
+          "following_count": 2412,
+          "like_count": 49467,
+          "listed_count": 1,
+          "media_count": 62,
+          "tweet_count": 4235
+        },
+        "url": "",
+        "username": "CuteOmega123",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

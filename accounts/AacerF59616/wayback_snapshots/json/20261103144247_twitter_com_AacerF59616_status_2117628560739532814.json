@@ -1,0 +1,244 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1929798380240465921",
+    "conversation_id": "2117628560739532814",
+    "created_at": "2026-11-03T14:42:47.000Z",
+    "display_text_range": [
+      0,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T15:42:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2117628560739532814"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/AmanomiyaSakuy…",
+          "end": 36,
+          "expanded_url": "https://twitter.com/AmanomiyaSakuya/status/2117559435262632283",
+          "start": 13,
+          "url": "https://t.co/Tn6cCf7qzu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117628560739532814",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117559435262632283",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "因为惨遭大削而不满的一几 https://t.co/Tn6cCf7qzu"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1929798380240465921",
+        "conversation_id": "2117628560739532814",
+        "created_at": "2026-11-03T14:42:47.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T15:42:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117628560739532814"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/AmanomiyaSakuy…",
+              "end": 36,
+              "expanded_url": "https://twitter.com/AmanomiyaSakuya/status/2117559435262632283",
+              "start": 13,
+              "url": "https://t.co/Tn6cCf7qzu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117628560739532814",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117559435262632283",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "因为惨遭大削而不满的一几 https://t.co/Tn6cCf7qzu"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2094128030973403136",
+        "conversation_id": "2117557146841960510",
+        "created_at": "2026-11-03T10:08:06.000Z",
+        "display_text_range": [
+          13,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T11:08:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117559435262632283"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1929798380240465921",
+              "start": 0,
+              "username": "AacerF59616"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117559435262632283",
+        "in_reply_to_user_id": "1929798380240465921",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 49,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117557146841960510",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AacerF59616 第一版就很好呀，为什么要做第二版呢🥺？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-03T07:12:53.000Z",
+        "description": "成为女生：2008.4.15｜167cm 61～64kg BMI 22+｜指派男性 经验女性 性别酷儿｜青春期和成年期性别不一致｜GAHT：2026.7.9｜准家长党｜后室中文写手&基金会中分写手｜戒od 戒自伤 极少见证｜可以叫咱小琳 琳琳 琳酱 琳大王｜“化作余烬，鏖战到底”｜恒星版：@AAcer_Freilyns",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 160,
+                "start": 145,
+                "username": "AAcer_Freilyns"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "GAHT-Eridani.site",
+                "end": 23,
+                "expanded_url": "https://GAHT-Eridani.site",
+                "start": 0,
+                "url": "https://t.co/z5zxiKFL1z"
+              }
+            ]
+          }
+        },
+        "id": "1929798380240465921",
+        "is_identity_verified": false,
+        "location": "金星 伊什塔高地",
+        "most_recent_tweet_id": "2117628560739532814",
+        "name": "🌙艾丝尔娜·芙蕾琳🌙ᴹᴷ⁻ᴱᵐᵇᵉʳ",
+        "pinned_tweet_id": "2115006050722267490",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929798380240465921/1786959116",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113196929442369536/nIhu5qWu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3911,
+          "following_count": 1083,
+          "like_count": 8432,
+          "listed_count": 1,
+          "media_count": 944,
+          "tweet_count": 4578
+        },
+        "url": "https://t.co/z5zxiKFL1z",
+        "username": "AacerF59616",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-30T18:20:43.000Z",
+        "description": "可爱的大只兔娘~\n性别女🏳️‍⚧️ || 全性恋 || INFP-A || GAHT：2026-07-10🍥 || 体重63kg 身高178cm || 爱哭鬼🪻 || 性冷淡(?)🫧 || 神经衰弱🥀 || 尝试重新点燃自己心中的热情❤️‍🔥 || 欢迎同类互fo呀~",
+        "id": "2094128030973403136",
+        "is_identity_verified": false,
+        "location": "東京",
+        "most_recent_tweet_id": "2117569534546817119",
+        "name": "一凣",
+        "pinned_tweet_id": "2096184015732822507",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2094128030973403136/1791382848",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099520351525056512/Y-ahOArE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 344,
+          "following_count": 230,
+          "like_count": 3003,
+          "listed_count": 0,
+          "media_count": 40,
+          "tweet_count": 750
+        },
+        "url": "",
+        "username": "AmanomiyaSakuya",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,260 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1929798380240465921",
+    "conversation_id": "2116946510353166570",
+    "created_at": "2026-11-01T17:32:33.000Z",
+    "display_text_range": [
+      0,
+      90
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T18:32:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2116946510353166570"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/ArezyAlpha/sta…",
+          "end": 114,
+          "expanded_url": "https://twitter.com/ArezyAlpha/status/2116916954170523888",
+          "start": 91,
+          "url": "https://t.co/aXKZUmtdX6"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116946510353166570",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {},
+      "text": "你是什么那就是什么，嗯哼，就像我从来不会因为我是性少数所以就否认自己是异性恋，其实它们并没有想象中那样对立，同性恋和异性恋、跨性别和顺性别、二元和非二元……也不是互相对立你死我活的\n\n另外我有段时间喜欢攻击二元跨完全是因为我从7月份就开始被鉴忍无可忍导致的，换谁都破防，包括你引用的原推也干了"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116916954170523888",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "你是什么那就是什么，嗯哼，就像我从来不会因为我是性少数所以就否认自己是异性恋，其实它们并没有想象中那样对立，同性恋和异性恋、跨性别和顺性别、二元和非二元……也不是互相对立你死我活的 https://t.co/aXKZUmtdX6"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1929798380240465921",
+        "conversation_id": "2116946510353166570",
+        "created_at": "2026-11-01T17:32:33.000Z",
+        "display_text_range": [
+          0,
+          90
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T18:32:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116946510353166570"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/ArezyAlpha/sta…",
+              "end": 114,
+              "expanded_url": "https://twitter.com/ArezyAlpha/status/2116916954170523888",
+              "start": 91,
+              "url": "https://t.co/aXKZUmtdX6"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116946510353166570",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "你是什么那就是什么，嗯哼，就像我从来不会因为我是性少数所以就否认自己是异性恋，其实它们并没有想象中那样对立，同性恋和异性恋、跨性别和顺性别、二元和非二元……也不是互相对立你死我活的\n\n另外我有段时间喜欢攻击二元跨完全是因为我从7月份就开始被鉴忍无可忍导致的，换谁都破防，包括你引用的原推也干了"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116916954170523888",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "你是什么那就是什么，嗯哼，就像我从来不会因为我是性少数所以就否认自己是异性恋，其实它们并没有想象中那样对立，同性恋和异性恋、跨性别和顺性别、二元和非二元……也不是互相对立你死我活的 https://t.co/aXKZUmtdX6"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1239849755938865153",
+        "conversation_id": "2116916954170523888",
+        "created_at": "2026-11-01T15:35:06.000Z",
+        "display_text_range": [
+          0,
+          148
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T16:35:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116916954170523888"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Jellyfi7788510…",
+              "end": 172,
+              "expanded_url": "https://twitter.com/Jellyfi77885103/status/2116838356877561957",
+              "start": 149,
+              "url": "https://t.co/q4hFRFthzr"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116916954170523888",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "在我严肃阅读并自认理解了某些大脑升级的哲学理论以后我还是感觉我的认同就是二元女怎么办……？我的脑内操作系统都经常左右脑互搏导致我不知道自己是什么东西。好像二元跨是什么不能存在的低贱之物，我必须向大家谢罪……\n\n点名我们的潮酷哲学家Žižek和我个人最讨厌的畅销书作家Judith Butler……\n\n如果我冒犯到了酷儿/非二元的朋友，我在这里提前道歉（鞠躬）"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 569,
+          "like_count": 10,
+          "quote_count": 1,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116838356877561957",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "在我严肃阅读并自认理解了某些大脑升级的哲学理论以后我还是感觉我的认同就是二元女怎么办……？我的脑内操作系统都经常左右脑互搏导致我不知道自己是什么东西。好像二元跨是什么不能存在的低贱之物，我必须向大家谢罪……\n\n点名我们的潮酷哲学家Žižek和我个人最讨厌的畅销书作家Judith Butler…… https://t.co/q4hFRFthzr"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-03T07:12:53.000Z",
+        "description": "成为女生：2008.4.15｜167cm 61～64kg BMI 22+｜指派男性 经验女性 性别酷儿｜青春期和成年期性别不一致｜GAHT：2026.7.9｜准家长党｜后室中文写手&基金会中分写手｜戒od 戒自伤 极少见证｜可以叫咱小琳 琳琳 琳酱 琳大王｜“化作余烬，鏖战到底”｜恒星版：@AAcer_Freilyns",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 160,
+                "start": 145,
+                "username": "AAcer_Freilyns"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "GAHT-Eridani.site",
+                "end": 23,
+                "expanded_url": "https://GAHT-Eridani.site",
+                "start": 0,
+                "url": "https://t.co/z5zxiKFL1z"
+              }
+            ]
+          }
+        },
+        "id": "1929798380240465921",
+        "is_identity_verified": false,
+        "location": "金星 伊什塔高地",
+        "most_recent_tweet_id": "2116946510353166570",
+        "name": "🌙艾丝尔娜·芙蕾琳🌙ᴹᴷ⁻ᴱᵐᵇᵉʳ",
+        "pinned_tweet_id": "2115006050722267490",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929798380240465921/1786959116",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113196929442369536/nIhu5qWu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3882,
+          "following_count": 1080,
+          "like_count": 8431,
+          "listed_count": 1,
+          "media_count": 926,
+          "tweet_count": 4532
+        },
+        "url": "https://t.co/z5zxiKFL1z",
+        "username": "AacerF59616",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-03-17T09:44:10.000Z",
+        "description": "She/Her 🍥▪︎☆ Don't know how to find a PhD ☆▪︎中文/English/日本語 \n♡ Ask Anything!  https://t.co/aE8LWPbd7x ♡",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/arezyalpha",
+                "end": 101,
+                "expanded_url": "https://ngl.link/arezyalpha",
+                "start": 78,
+                "url": "https://t.co/aE8LWPbd7x"
+              }
+            ]
+          }
+        },
+        "id": "1239849755938865153",
+        "is_identity_verified": false,
+        "location": "England",
+        "most_recent_tweet_id": "2116923024440193457",
+        "name": "Arezy-02",
+        "pinned_tweet_id": "2116549595819917400",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1239849755938865153/1791674100",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116545506000121856/F3-F4oNZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 495,
+          "following_count": 170,
+          "like_count": 5764,
+          "listed_count": 0,
+          "media_count": 23,
+          "tweet_count": 592
+        },
+        "url": "",
+        "username": "ArezyAlpha",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

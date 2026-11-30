@@ -1,0 +1,267 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1929798380240465921",
+    "conversation_id": "2110442859338019205",
+    "created_at": "2026-10-14T18:49:22.000Z",
+    "display_text_range": [
+      0,
+      78
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-14T19:49:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2110442859338019205"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/rabbit86925889…",
+          "end": 102,
+          "expanded_url": "https://twitter.com/rabbit86925889/status/2110429664112234653",
+          "start": 79,
+          "url": "https://t.co/IdJ00ffMhH"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110442859338019205",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 1,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110429664112234653",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "有句话叫做不知全貌不予置评，我不觉得我，或者推特上的其他Mtf的任何一个人，可以代表全国700万的跨性别。\n\n哎过拟合这块，样本小了不承认，也不知道样本小了 https://t.co/IdJ00ffMhH"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1929798380240465921",
+        "conversation_id": "2110442859338019205",
+        "created_at": "2026-10-14T18:49:22.000Z",
+        "display_text_range": [
+          0,
+          78
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T19:49:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110442859338019205"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/rabbit86925889…",
+              "end": 102,
+              "expanded_url": "https://twitter.com/rabbit86925889/status/2110429664112234653",
+              "start": 79,
+              "url": "https://t.co/IdJ00ffMhH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110442859338019205",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110429664112234653",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "有句话叫做不知全貌不予置评，我不觉得我，或者推特上的其他Mtf的任何一个人，可以代表全国700万的跨性别。\n\n哎过拟合这块，样本小了不承认，也不知道样本小了 https://t.co/IdJ00ffMhH"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1113648545515466754",
+        "conversation_id": "2110429222166815079",
+        "created_at": "2026-10-14T17:56:56.000Z",
+        "display_text_range": [
+          16,
+          65
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T18:56:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110429664112234653"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1561753484512612353",
+              "start": 0,
+              "username": "Moutai_H_Maple"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110429664112234653",
+        "in_reply_to_user_id": "1561753484512612353",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 78,
+          "like_count": 0,
+          "quote_count": 1,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110429222166815079",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Moutai_H_Maple 那问题来了，我不说别人哈，你觉得推特上的这些mtf目前人均地雷系的情况，你确定他们适合去养育孩子？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-03T07:12:53.000Z",
+        "description": "成为女生：2008.4.15｜167cm 61～64kg BMI 22+｜指派男性 经验女性 性别酷儿｜青春期和成年期性别不一致｜GAHT：2026.7.9｜准家长党｜后室中文写手&基金会中分写手｜戒od 戒自伤 极少见证｜可以叫咱小琳 琳琳 琳酱 琳大王｜“化作余烬，鏖战到底”｜恒星版：@AAcer_Freilyns",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 160,
+                "start": 145,
+                "username": "AAcer_Freilyns"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+DIuQ66cDwOwyM…",
+                "end": 23,
+                "expanded_url": "https://t.me/+DIuQ66cDwOwyMDZl",
+                "start": 0,
+                "url": "https://t.co/tjXQmF2PY3"
+              }
+            ]
+          }
+        },
+        "id": "1929798380240465921",
+        "is_identity_verified": false,
+        "location": "金星 伊什塔高地",
+        "most_recent_tweet_id": "2110442859338019205",
+        "name": "🌙艾丝尔娜·芙蕾琳🌙ᴹᴷ⁻ᴱᵐᵇᵉʳ",
+        "pinned_tweet_id": "2107414563687903697",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929798380240465921/1786959116",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096454504409669632/Tay42YQX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3568,
+          "following_count": 1068,
+          "like_count": 8321,
+          "listed_count": 1,
+          "media_count": 771,
+          "tweet_count": 4090
+        },
+        "url": "https://t.co/tjXQmF2PY3",
+        "username": "AacerF59616",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-04-04T03:44:38.000Z",
+        "description": "",
+        "id": "1113648545515466754",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110433601699623384",
+        "name": "rabbit",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2071188335138377728/9lS4TTxW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15,
+          "following_count": 57,
+          "like_count": 571,
+          "listed_count": 2,
+          "media_count": 17,
+          "tweet_count": 1810
+        },
+        "url": "",
+        "username": "rabbit86925889",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-08-22T16:34:03.000Z",
+        "description": "男同性恋，弗萨克帝国留学生｜学徒途径，由占卜家跳转的旅法师｜本体是土豆猫｜",
+        "id": "1561753484512612353",
+        "is_identity_verified": false,
+        "location": "Edmonton, Alberta",
+        "most_recent_tweet_id": "2110432906149839218",
+        "name": "茅茅taiiiiii",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1561753484512612353/1757178668",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090202101708382208/2SwrHCYr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1692,
+          "following_count": 332,
+          "like_count": 2402,
+          "listed_count": 4,
+          "media_count": 635,
+          "tweet_count": 3159
+        },
+        "url": "",
+        "username": "Moutai_H_Maple",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,214 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2116435957700558848",
+        "3_2116435957608296448"
+      ]
+    },
+    "author_id": "1929798380240465921",
+    "conversation_id": "2116436955408048499",
+    "created_at": "2026-10-31T07:47:46.000Z",
+    "display_text_range": [
+      0,
+      122
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-31T08:47:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2116436955408048499"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/SgTgUeXNbB",
+          "end": 146,
+          "expanded_url": "https://x.com/AacerF59616/status/2116436955408048499/photo/1",
+          "media_key": "3_2116435957700558848",
+          "start": 123,
+          "url": "https://t.co/SgTgUeXNbB"
+        },
+        {
+          "display_url": "pic.x.com/SgTgUeXNbB",
+          "end": 146,
+          "expanded_url": "https://x.com/AacerF59616/status/2116436955408048499/photo/1",
+          "media_key": "3_2116435957608296448",
+          "start": 123,
+          "url": "https://t.co/SgTgUeXNbB"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116436955408048499",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2116435957700558848"
+      },
+      {
+        "media_key": "3_2116435957608296448"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "在GAHT药物目录内，我们添加了许多药物，其中包含了曾经有被用于GAHT但后来认为不适合的药物，如结合雌激素、炔雌醇等，它们会有专门标记，用以告诉用户在进行GAHT时不应选择\n\nGAHT-Eridani v26.10.13.19-Instant https://t.co/SgTgUeXNbB"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2116435957700558848",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV8XSkibAAADZlc.jpg",
+        "width": 1081
+      },
+      {
+        "height": 1822,
+        "media_key": "3_2116435957608296448",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV8XSkMbMAA9LX6.jpg",
+        "width": 1181
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116435957700558848",
+            "3_2116435957608296448"
+          ]
+        },
+        "author_id": "1929798380240465921",
+        "conversation_id": "2116436955408048499",
+        "created_at": "2026-10-31T07:47:46.000Z",
+        "display_text_range": [
+          0,
+          122
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T08:47:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116436955408048499"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/SgTgUeXNbB",
+              "end": 146,
+              "expanded_url": "https://x.com/AacerF59616/status/2116436955408048499/photo/1",
+              "media_key": "3_2116435957700558848",
+              "start": 123,
+              "url": "https://t.co/SgTgUeXNbB"
+            },
+            {
+              "display_url": "pic.x.com/SgTgUeXNbB",
+              "end": 146,
+              "expanded_url": "https://x.com/AacerF59616/status/2116436955408048499/photo/1",
+              "media_key": "3_2116435957608296448",
+              "start": 123,
+              "url": "https://t.co/SgTgUeXNbB"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116436955408048499",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116435957700558848"
+          },
+          {
+            "media_key": "3_2116435957608296448"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "在GAHT药物目录内，我们添加了许多药物，其中包含了曾经有被用于GAHT但后来认为不适合的药物，如结合雌激素、炔雌醇等，它们会有专门标记，用以告诉用户在进行GAHT时不应选择\n\nGAHT-Eridani v26.10.13.19-Instant https://t.co/SgTgUeXNbB"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-03T07:12:53.000Z",
+        "description": "成为女生：2008.4.15｜167cm 61～64kg BMI 22+｜指派男性 经验女性 性别酷儿｜青春期和成年期性别不一致｜GAHT：2026.7.9｜准家长党｜后室中文写手&基金会中分写手｜戒od 戒自伤 极少见证｜可以叫咱小琳 琳琳 琳酱 琳大王｜“化作余烬，鏖战到底”｜恒星版：@AAcer_Freilyns",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 160,
+                "start": 145,
+                "username": "AAcer_Freilyns"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "GAHT-Eridani.site",
+                "end": 23,
+                "expanded_url": "https://GAHT-Eridani.site",
+                "start": 0,
+                "url": "https://t.co/z5zxiKFL1z"
+              }
+            ]
+          }
+        },
+        "id": "1929798380240465921",
+        "is_identity_verified": false,
+        "location": "金星 伊什塔高地",
+        "most_recent_tweet_id": "2116436955408048499",
+        "name": "🌙艾丝尔娜·芙蕾琳🌙ᴹᴷ⁻ᴱᵐᵇᵉʳ",
+        "pinned_tweet_id": "2115006050722267490",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929798380240465921/1786959116",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113196929442369536/nIhu5qWu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3865,
+          "following_count": 1077,
+          "like_count": 8349,
+          "listed_count": 1,
+          "media_count": 911,
+          "tweet_count": 4494
+        },
+        "url": "https://t.co/z5zxiKFL1z",
+        "username": "AacerF59616",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

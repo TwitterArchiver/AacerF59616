@@ -1,0 +1,244 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1929798380240465921",
+    "conversation_id": "2111444580029907383",
+    "created_at": "2026-10-17T13:09:51.000Z",
+    "display_text_range": [
+      0,
+      116
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T14:09:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2111444580029907383"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/updateanysetan…",
+          "end": 140,
+          "expanded_url": "https://twitter.com/updateanysetany/status/2111431517767606348",
+          "start": 117,
+          "url": "https://t.co/tG8puWBh7Z"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111444580029907383",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {},
+      "text": "来，你先给我指出来我骂啥了，我寻思我从头到尾也没骂人啊，你是看到我骂互联网医院还是骂华典\n\n我这确实是羊毛党行为，但我全程都是想着薅着了血赚，没薅到就算了啊，对面要把230打成23了的话，那对面干了草台班子行为难道不是对面的问题吗？\n\n而且我全程一个脏字没吐过，就问了客服两遍有没有发货，不能发我就申请退款了完事，0个人骂街，到你嘴里就成商家不发货然后我开始骂了\n\n说我炒作的更是不知所谓。你说我薅羊毛那是真的，但说我炒作在哪了？在某些人看来是不是我截个图发X上都是炒作？\n\n我确实是在薅羊毛啊，我真不信有人看到自己要用的东西突然打一折，然后能想都不想直接略过的。他要真23一盒那确实是华圣啊，要是后台标错价的草台班子，那评价不就复位了吗，这叫哪门子擅自意淫擅自破防，我破防在哪了？\n\n我靠了，换你们看到这么大的羊毛你们不薅？最后还来一句“哎呀不要害得我们买不了国色”，什么绝世三好土跨言论，能不能赶紧414\n\n合着我说这里好像有好大好大一个羊毛可以薅诶，然后一群人围上来试图和我一起薅，就全成我的问题了是吗，啊对对对是我操控老马给我帖子流量的，2小时帖子流量破万了是我操控的绝对不是也有人想跟我一起薅羊毛"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111431517767606348",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "来，你先给我指出来我骂啥了，我寻思我从头到尾也没骂人啊，你是看到我骂互联网医院还是骂华典\n\n我这确实是羊毛党行为，但我全程都是想着薅着了血赚，没薅到就算了啊，对面要把230打成23了的话，那对面干了草台班子行为难道不是对面的问题吗？ https://t.co/tG8puWBh7Z"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1929798380240465921",
+        "conversation_id": "2111444580029907383",
+        "created_at": "2026-10-17T13:09:51.000Z",
+        "display_text_range": [
+          0,
+          116
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T14:09:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111444580029907383"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/updateanysetan…",
+              "end": 140,
+              "expanded_url": "https://twitter.com/updateanysetany/status/2111431517767606348",
+              "start": 117,
+              "url": "https://t.co/tG8puWBh7Z"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111444580029907383",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "来，你先给我指出来我骂啥了，我寻思我从头到尾也没骂人啊，你是看到我骂互联网医院还是骂华典\n\n我这确实是羊毛党行为，但我全程都是想着薅着了血赚，没薅到就算了啊，对面要把230打成23了的话，那对面干了草台班子行为难道不是对面的问题吗？\n\n而且我全程一个脏字没吐过，就问了客服两遍有没有发货，不能发我就申请退款了完事，0个人骂街，到你嘴里就成商家不发货然后我开始骂了\n\n说我炒作的更是不知所谓。你说我薅羊毛那是真的，但说我炒作在哪了？在某些人看来是不是我截个图发X上都是炒作？\n\n我确实是在薅羊毛啊，我真不信有人看到自己要用的东西突然打一折，然后能想都不想直接略过的。他要真23一盒那确实是华圣啊，要是后台标错价的草台班子，那评价不就复位了吗，这叫哪门子擅自意淫擅自破防，我破防在哪了？\n\n我靠了，换你们看到这么大的羊毛你们不薅？最后还来一句“哎呀不要害得我们买不了国色”，什么绝世三好土跨言论，能不能赶紧414\n\n合着我说这里好像有好大好大一个羊毛可以薅诶，然后一群人围上来试图和我一起薅，就全成我的问题了是吗，啊对对对是我操控老马给我帖子流量的，2小时帖子流量破万了是我操控的绝对不是也有人想跟我一起薅羊毛"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111431517767606348",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "来，你先给我指出来我骂啥了，我寻思我从头到尾也没骂人啊，你是看到我骂互联网医院还是骂华典\n\n我这确实是羊毛党行为，但我全程都是想着薅着了血赚，没薅到就算了啊，对面要把230打成23了的话，那对面干了草台班子行为难道不是对面的问题吗？ https://t.co/tG8puWBh7Z"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1963232999182667776",
+        "conversation_id": "2111408301078716833",
+        "created_at": "2026-10-17T12:17:56.000Z",
+        "display_text_range": [
+          13,
+          73
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T13:17:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111431517767606348"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1929798380240465921",
+              "start": 0,
+              "username": "AacerF59616"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111431517767606348",
+        "in_reply_to_user_id": "1929798380240465921",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 57,
+          "like_count": 1,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111408301078716833",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AacerF59616 傻逼东西，商家标错价格就炒作让人来哄抢，商家不发货就又开始骂，擅自yy擅自破防自导自演，非要弄的跨都买不了国色你才满意？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-03T07:12:53.000Z",
+        "description": "成为女生：2008.4.15｜167cm 61～64kg BMI 22+｜指派男性 经验女性 性别酷儿｜青春期和成年期性别不一致｜GAHT：2026.7.9｜准家长党｜后室中文写手&基金会中分写手｜戒od 戒自伤 极少见证｜可以叫咱小琳 琳琳 琳酱 琳大王｜“化作余烬，鏖战到底”｜恒星版：@AAcer_Freilyns",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 160,
+                "start": 145,
+                "username": "AAcer_Freilyns"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+DIuQ66cDwOwyM…",
+                "end": 23,
+                "expanded_url": "https://t.me/+DIuQ66cDwOwyMDZl",
+                "start": 0,
+                "url": "https://t.co/tjXQmF2PY3"
+              }
+            ]
+          }
+        },
+        "id": "1929798380240465921",
+        "is_identity_verified": false,
+        "location": "金星 伊什塔高地",
+        "most_recent_tweet_id": "2111444580029907383",
+        "name": "🌙艾丝尔娜·芙蕾琳🌙ᴹᴷ⁻ᴱᵐᵇᵉʳ",
+        "pinned_tweet_id": "2107414563687903697",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929798380240465921/1786959116",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096454504409669632/Tay42YQX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3668,
+          "following_count": 1074,
+          "like_count": 8323,
+          "listed_count": 1,
+          "media_count": 811,
+          "tweet_count": 4168
+        },
+        "url": "https://t.co/tjXQmF2PY3",
+        "username": "AacerF59616",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-09-03T13:30:22.000Z",
+        "description": "if (import.meta.main) main(process.argv.slice(2))",
+        "id": "1963232999182667776",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111431652824228337",
+        "name": "nvme0n1p2';drop database--",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1963233181429297152/7SWszFKo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6,
+          "following_count": 17,
+          "like_count": 562,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 138
+        },
+        "url": "",
+        "username": "updateanysetany",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

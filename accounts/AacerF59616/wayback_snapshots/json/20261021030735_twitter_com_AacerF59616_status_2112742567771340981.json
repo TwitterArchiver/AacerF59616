@@ -1,0 +1,247 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1929798380240465921",
+    "conversation_id": "2112742567771340981",
+    "created_at": "2026-10-21T03:07:35.000Z",
+    "display_text_range": [
+      0,
+      113
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-21T04:07:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2112742567771340981"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/lckmtfdesu/sta…",
+          "end": 137,
+          "expanded_url": "https://twitter.com/lckmtfdesu/status/2112462200967450769",
+          "start": 114,
+          "url": "https://t.co/4TqGBtt7OR"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112742567771340981",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {},
+      "text": "最近怎么又看到大家在 X 上聊和死有关的话题了。作为一个从 23 年底就开始作，前前后后折腾了两年，但每次都能被恰好拦住的，我现在想法可能会更偏向于生活一些\n\n在我看来吧，不管我们平时聊的 GAHT 也好，RLE 也好，SRS 也好，吃那么多药、折腾那么多事，其实归根结底，目的都是为了缓解痛苦，让自己能更舒服地生活下去。要是人直接没了，一切归零，那前面费尽心思争取的这些又还有什么意义，又哪来的生活呢。\n\n我的这份幸运也是我对象付出了巨大代价才换来的，作了整整两年，我连一次医院都没进过。问就是每次在动手之前，总能被提前察觉出不对劲，预先猜出我的意图然后完美拦截。现在回想一下，感觉自己那会儿确实纯靠运气，但凡有一次没被看出来，或者稍微差那么一点时间，可能也就没现在了\n\n也不是说现在就完全不会难受了，有时候情绪上来脑子里还是会冒出干脆直接从 17 楼飞下去算了的念头。但稍微冷静下来想了想，这样做其实也没什么用，只是自己一时的冲动罢了。既然好不容易才熬到现在，也实在不想就这么栽在这儿，想想也就作罢了"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112462200967450769",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "最近怎么又看到大家在 X 上聊和死有关的话题了。作为一个从 23 年底就开始作，前前后后折腾了两年，但每次都能被恰好拦住的，我现在想法可能会更偏向于生活一些\n\n在我看来吧，不管我们平时聊的 GAHT 也好，RLE 也好，SRS https://t.co/4TqGBtt7OR"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1929798380240465921",
+        "conversation_id": "2112742567771340981",
+        "created_at": "2026-10-21T03:07:35.000Z",
+        "display_text_range": [
+          0,
+          113
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T04:07:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112742567771340981"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/lckmtfdesu/sta…",
+              "end": 137,
+              "expanded_url": "https://twitter.com/lckmtfdesu/status/2112462200967450769",
+              "start": 114,
+              "url": "https://t.co/4TqGBtt7OR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112742567771340981",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "最近怎么又看到大家在 X 上聊和死有关的话题了。作为一个从 23 年底就开始作，前前后后折腾了两年，但每次都能被恰好拦住的，我现在想法可能会更偏向于生活一些\n\n在我看来吧，不管我们平时聊的 GAHT 也好，RLE 也好，SRS 也好，吃那么多药、折腾那么多事，其实归根结底，目的都是为了缓解痛苦，让自己能更舒服地生活下去。要是人直接没了，一切归零，那前面费尽心思争取的这些又还有什么意义，又哪来的生活呢。\n\n我的这份幸运也是我对象付出了巨大代价才换来的，作了整整两年，我连一次医院都没进过。问就是每次在动手之前，总能被提前察觉出不对劲，预先猜出我的意图然后完美拦截。现在回想一下，感觉自己那会儿确实纯靠运气，但凡有一次没被看出来，或者稍微差那么一点时间，可能也就没现在了\n\n也不是说现在就完全不会难受了，有时候情绪上来脑子里还是会冒出干脆直接从 17 楼飞下去算了的念头。但稍微冷静下来想了想，这样做其实也没什么用，只是自己一时的冲动罢了。既然好不容易才熬到现在，也实在不想就这么栽在这儿，想想也就作罢了"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112462200967450769",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "最近怎么又看到大家在 X 上聊和死有关的话题了。作为一个从 23 年底就开始作，前前后后折腾了两年，但每次都能被恰好拦住的，我现在想法可能会更偏向于生活一些\n\n在我看来吧，不管我们平时聊的 GAHT 也好，RLE 也好，SRS https://t.co/4TqGBtt7OR"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1827958813603102720",
+        "conversation_id": "2112462200967450769",
+        "created_at": "2026-10-20T08:33:31.000Z",
+        "display_text_range": [
+          0,
+          142
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T09:33:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112462200967450769"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2112462200967450769",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "死亡从来不是美丽的解脱\n不是壮烈的反抗\n不是终极的自由\n你的死\n不过是一张白纸黑字的通知书\n是太平间冷气下的一张病床\n是写好名字的空骨灰盒\n是一篇简短的讣告\n是一句“节哀顺变”\n是一个普通墓地里只有你的家人会记得——兴许一段时间过后连你的家人都会遗忘的墓地\n是一堆不会发新帖的社交账号\n是一台不会有人用的电脑\n是一间不再有人住的房间\n是一堆不会有人收拾的烂摊子\n是抢救室里医生的忙碌\n是电话一端接线员的冷漠\n是针头刺穿动脉的刺痛\n是心电图贴片贴在上身的冰冷\n是监护仪的长声\n是心电图的直线\n是呼吸的停止\n是意识的离去\n是自己生活不能自理\n是别人茶余饭后谈资\n是失去尊严\n是一切终焉\n——抢救室里 死神面前 众生平等\n你不过是个病人 将死之人\n那些神化死亡的人 把死当儿戏的人\n自己尝过绝望的滋味吗\n经历过抢救的痛苦吗\n被别人当成过笑话吗\n死亡不过是逃避\n是失去希望之后的最后退路\n包装死亡 美化死亡\n这是无病呻吟\n是何不食肉糜\n\n有的人生活美满仍不知满足\n幻想着通过死亡反抗现实\n有的人身处夹缝却尽力求生\n希冀着明天能有一丝光明"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 709,
+          "like_count": 25,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 5
+        },
+        "reply_settings": "everyone",
+        "text": "死亡从来不是美丽的解脱\n不是壮烈的反抗\n不是终极的自由\n你的死\n不过是一张白纸黑字的通知书\n是太平间冷气下的一张病床\n是写好名字的空骨灰盒\n是一篇简短的讣告\n是一句“节哀顺变”\n是一个普通墓地里只有你的家人会记得——兴许一段时间过后连你的家人都会遗忘的墓地\n是一堆不会发新帖的社交账号"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-03T07:12:53.000Z",
+        "description": "成为女生：2008.4.15｜167cm 61～64kg BMI 22+｜指派男性 经验女性 性别酷儿｜青春期和成年期性别不一致｜GAHT：2026.7.9｜准家长党｜后室中文写手&基金会中分写手｜戒od 戒自伤 极少见证｜可以叫咱小琳 琳琳 琳酱 琳大王｜“化作余烬，鏖战到底”｜恒星版：@AAcer_Freilyns",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 160,
+                "start": 145,
+                "username": "AAcer_Freilyns"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+DIuQ66cDwOwyM…",
+                "end": 23,
+                "expanded_url": "https://t.me/+DIuQ66cDwOwyMDZl",
+                "start": 0,
+                "url": "https://t.co/tjXQmF2PY3"
+              }
+            ]
+          }
+        },
+        "id": "1929798380240465921",
+        "is_identity_verified": false,
+        "location": "金星 伊什塔高地",
+        "most_recent_tweet_id": "2112742567771340981",
+        "name": "🌙艾丝尔娜·芙蕾琳🌙ᴹᴷ⁻ᴱᵐᵇᵉʳ",
+        "pinned_tweet_id": "2107414563687903697",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929798380240465921/1786959116",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096454504409669632/Tay42YQX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3708,
+          "following_count": 1070,
+          "like_count": 8315,
+          "listed_count": 1,
+          "media_count": 834,
+          "tweet_count": 4240
+        },
+        "url": "https://t.co/tjXQmF2PY3",
+        "username": "AacerF59616",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-26T06:39:04.000Z",
+        "description": "爱我的好姐（杂）姐（鱼）@ogsa1687497\nmtf/hrt2026.3.26/半家长党/福瑞控/arc phi 冰与火 战雷/见证退避/查成分回fo/恋痛m   小号@lckmtfdesuver2",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 24,
+                "start": 12,
+                "username": "ogsa1687497"
+              },
+              {
+                "end": 101,
+                "start": 86,
+                "username": "lckmtfdesuver2"
+              }
+            ]
+          }
+        },
+        "id": "1827958813603102720",
+        "is_identity_verified": false,
+        "location": "-14cm",
+        "most_recent_tweet_id": "2112736513603887124",
+        "name": "Caelia🍥",
+        "pinned_tweet_id": "2092242179679035787",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1827958813603102720/1773485983",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2056692984549433344/ErO8uC8v_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1840,
+          "following_count": 1614,
+          "like_count": 8488,
+          "listed_count": 1,
+          "media_count": 116,
+          "tweet_count": 3252
+        },
+        "url": "",
+        "username": "lckmtfdesu",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

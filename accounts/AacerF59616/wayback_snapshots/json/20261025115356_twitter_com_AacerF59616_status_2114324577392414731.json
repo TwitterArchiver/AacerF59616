@@ -1,0 +1,244 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1929798380240465921",
+    "conversation_id": "2114324577392414731",
+    "created_at": "2026-10-25T11:53:56.000Z",
+    "display_text_range": [
+      0,
+      143
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T12:53:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2114324577392414731"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Woaw2020/statu…",
+          "end": 167,
+          "expanded_url": "https://twitter.com/Woaw2020/status/2114321367256764449",
+          "start": 144,
+          "url": "https://t.co/6XTEQF1fUg"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114324577392414731",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {},
+      "text": "我前面清清楚楚写了是某些靠着先发优势喜欢打压评价别人、一边喊着要 Stealth 一边又留只脚在圈子里锐评的，加了一整串限定条件，你是怎么做到全部跳过直接给我偷换成莫名其妙踩头大龄跨性别的？把圈子里的老资历和年龄上的大龄混为一谈就算了，我都没点名是谁，你就这么急着自己冲上来对号入座啊？\n\n甚至前一句还在问谁指导你们怎么生活了，下一句立马就开始扯什么现在的小孩儿这么没礼貌、能不能有点家教。嘴上说着没闲心管，转头就自己端起长辈架子当场表演了一遍什么叫说教\n\n既然我说的是那些爱摆资历、爱装清高锐评的特定行为，而你非要拉上整个大龄跨性别群体来说，完了还倒打一耙说我没礼貌，那么是谁在自己往枪口上撞呢"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114321367256764449",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我前面清清楚楚写了是某些靠着先发优势喜欢打压评价别人、一边喊着要 Stealth 一边又留只脚在圈子里锐评的，加了一整串限定条件，你是怎么做到全部跳过直接给我偷换成莫名其妙踩头大龄跨性别的？把圈子里的老资历和年龄上的大龄混为一谈就算了，我都没点名是谁，你就这么急着自己冲上来对号入座啊？ https://t.co/6XTEQF1fUg"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1929798380240465921",
+        "conversation_id": "2114324577392414731",
+        "created_at": "2026-10-25T11:53:56.000Z",
+        "display_text_range": [
+          0,
+          143
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T12:53:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114324577392414731"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Woaw2020/statu…",
+              "end": 167,
+              "expanded_url": "https://twitter.com/Woaw2020/status/2114321367256764449",
+              "start": 144,
+              "url": "https://t.co/6XTEQF1fUg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114324577392414731",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "我前面清清楚楚写了是某些靠着先发优势喜欢打压评价别人、一边喊着要 Stealth 一边又留只脚在圈子里锐评的，加了一整串限定条件，你是怎么做到全部跳过直接给我偷换成莫名其妙踩头大龄跨性别的？把圈子里的老资历和年龄上的大龄混为一谈就算了，我都没点名是谁，你就这么急着自己冲上来对号入座啊？\n\n甚至前一句还在问谁指导你们怎么生活了，下一句立马就开始扯什么现在的小孩儿这么没礼貌、能不能有点家教。嘴上说着没闲心管，转头就自己端起长辈架子当场表演了一遍什么叫说教\n\n既然我说的是那些爱摆资历、爱装清高锐评的特定行为，而你非要拉上整个大龄跨性别群体来说，完了还倒打一耙说我没礼貌，那么是谁在自己往枪口上撞呢"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114321367256764449",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我前面清清楚楚写了是某些靠着先发优势喜欢打压评价别人、一边喊着要 Stealth 一边又留只脚在圈子里锐评的，加了一整串限定条件，你是怎么做到全部跳过直接给我偷换成莫名其妙踩头大龄跨性别的？把圈子里的老资历和年龄上的大龄混为一谈就算了，我都没点名是谁，你就这么急着自己冲上来对号入座啊？ https://t.co/6XTEQF1fUg"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2102473855143116800",
+        "conversation_id": "2114288066684760142",
+        "created_at": "2026-10-25T11:41:10.000Z",
+        "display_text_range": [
+          13,
+          79
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T12:41:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114321367256764449"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1929798380240465921",
+              "start": 0,
+              "username": "AacerF59616"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114321367256764449",
+        "in_reply_to_user_id": "1929798380240465921",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 15,
+          "like_count": 0,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114288066684760142",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AacerF59616 我就好奇了，你跟那前面人搞地图炮不是一回事？莫名其妙踩一脚大龄跨性别无不无聊啊，不是谁有那么多闲心管你们那些事啊，你有没有点礼貌啊。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-03T07:12:53.000Z",
+        "description": "成为女生：2008.4.15｜167cm 61～64kg BMI 22+｜指派男性 经验女性 性别酷儿｜青春期和成年期性别不一致｜GAHT：2026.7.9｜准家长党｜后室中文写手&基金会中分写手｜戒od 戒自伤 极少见证｜可以叫咱小琳 琳琳 琳酱 琳大王｜“化作余烬，鏖战到底”｜恒星版：@AAcer_Freilyns",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 160,
+                "start": 145,
+                "username": "AAcer_Freilyns"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+DIuQ66cDwOwyM…",
+                "end": 23,
+                "expanded_url": "https://t.me/+DIuQ66cDwOwyMDZl",
+                "start": 0,
+                "url": "https://t.co/tjXQmF2PY3"
+              }
+            ]
+          }
+        },
+        "id": "1929798380240465921",
+        "is_identity_verified": false,
+        "location": "金星 伊什塔高地",
+        "most_recent_tweet_id": "2114324577392414731",
+        "name": "🌙艾丝尔娜·芙蕾琳🌙ᴹᴷ⁻ᴱᵐᵇᵉʳ",
+        "pinned_tweet_id": "2107414563687903697",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929798380240465921/1786959116",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113196929442369536/nIhu5qWu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3742,
+          "following_count": 1072,
+          "like_count": 8333,
+          "listed_count": 1,
+          "media_count": 871,
+          "tweet_count": 4352
+        },
+        "url": "https://t.co/tjXQmF2PY3",
+        "username": "AacerF59616",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-22T19:04:41.000Z",
+        "description": "Agender/Bi-Aro",
+        "id": "2102473855143116800",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114324259967570260",
+        "name": "Rin",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114322149515427840/X8y9yMnK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11,
+          "following_count": 28,
+          "like_count": 570,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 163
+        },
+        "url": "",
+        "username": "Woaw2020",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

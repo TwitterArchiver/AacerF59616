@@ -1,0 +1,214 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2110977273914617856",
+        "3_2110977273889488896"
+      ]
+    },
+    "author_id": "1929798380240465921",
+    "conversation_id": "2110977592790835279",
+    "created_at": "2026-10-16T06:14:12.000Z",
+    "display_text_range": [
+      0,
+      43
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T07:14:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2110977592790835279"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/RNNIPdIdbW",
+          "end": 67,
+          "expanded_url": "https://x.com/AacerF59616/status/2110977592790835279/photo/1",
+          "media_key": "3_2110977273914617856",
+          "start": 44,
+          "url": "https://t.co/RNNIPdIdbW"
+        },
+        {
+          "display_url": "pic.x.com/RNNIPdIdbW",
+          "end": 67,
+          "expanded_url": "https://x.com/AacerF59616/status/2110977592790835279/photo/1",
+          "media_key": "3_2110977273889488896",
+          "start": 44,
+          "url": "https://t.co/RNNIPdIdbW"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110977592790835279",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2110977273914617856"
+      },
+      {
+        "media_key": "3_2110977273889488896"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "你们琳大王在早期母性爆发的时候就是这样的，当时就对“妈妈”这一类女性角色有着很强的向往 https://t.co/RNNIPdIdbW"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2780,
+        "media_key": "3_2110977273914617856",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUuypWyacAAxm-u.jpg",
+        "width": 1264
+      },
+      {
+        "height": 2780,
+        "media_key": "3_2110977273889488896",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUuypWsbAAAAOit.jpg",
+        "width": 1264
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110977273914617856",
+            "3_2110977273889488896"
+          ]
+        },
+        "author_id": "1929798380240465921",
+        "conversation_id": "2110977592790835279",
+        "created_at": "2026-10-16T06:14:12.000Z",
+        "display_text_range": [
+          0,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T07:14:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110977592790835279"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/RNNIPdIdbW",
+              "end": 67,
+              "expanded_url": "https://x.com/AacerF59616/status/2110977592790835279/photo/1",
+              "media_key": "3_2110977273914617856",
+              "start": 44,
+              "url": "https://t.co/RNNIPdIdbW"
+            },
+            {
+              "display_url": "pic.x.com/RNNIPdIdbW",
+              "end": 67,
+              "expanded_url": "https://x.com/AacerF59616/status/2110977592790835279/photo/1",
+              "media_key": "3_2110977273889488896",
+              "start": 44,
+              "url": "https://t.co/RNNIPdIdbW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110977592790835279",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2110977273914617856"
+          },
+          {
+            "media_key": "3_2110977273889488896"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "你们琳大王在早期母性爆发的时候就是这样的，当时就对“妈妈”这一类女性角色有着很强的向往 https://t.co/RNNIPdIdbW"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-03T07:12:53.000Z",
+        "description": "成为女生：2008.4.15｜167cm 61～64kg BMI 22+｜指派男性 经验女性 性别酷儿｜青春期和成年期性别不一致｜GAHT：2026.7.9｜准家长党｜后室中文写手&基金会中分写手｜戒od 戒自伤 极少见证｜可以叫咱小琳 琳琳 琳酱 琳大王｜“化作余烬，鏖战到底”｜恒星版：@AAcer_Freilyns",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 160,
+                "start": 145,
+                "username": "AAcer_Freilyns"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+DIuQ66cDwOwyM…",
+                "end": 23,
+                "expanded_url": "https://t.me/+DIuQ66cDwOwyMDZl",
+                "start": 0,
+                "url": "https://t.co/tjXQmF2PY3"
+              }
+            ]
+          }
+        },
+        "id": "1929798380240465921",
+        "is_identity_verified": false,
+        "location": "金星 伊什塔高地",
+        "most_recent_tweet_id": "2110977592790835279",
+        "name": "🌙艾丝尔娜·芙蕾琳🌙ᴹᴷ⁻ᴱᵐᵇᵉʳ",
+        "pinned_tweet_id": "2107414563687903697",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929798380240465921/1786959116",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096454504409669632/Tay42YQX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3641,
+          "following_count": 1073,
+          "like_count": 8318,
+          "listed_count": 1,
+          "media_count": 791,
+          "tweet_count": 4132
+        },
+        "url": "https://t.co/tjXQmF2PY3",
+        "username": "AacerF59616",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

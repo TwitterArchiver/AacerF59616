@@ -1,0 +1,224 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1929798380240465921",
+    "conversation_id": "2126424943919558816",
+    "created_at": "2026-11-27T21:16:28.000Z",
+    "display_text_range": [
+      0,
+      137
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T22:16:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2126424943919558816"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/AacerF59616/st…",
+          "end": 161,
+          "expanded_url": "https://twitter.com/AacerF59616/status/2126422362845536563",
+          "start": 138,
+          "url": "https://t.co/409SvBO8Bq"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126424943919558816",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126422362845536563",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "这方面你琳还是很知行合一的，我都多久没跟过团了，最近的节奏一个没跟一个没带，平常就在X上面发情发各种meme还有各种图，顺带发点逆天小经历或者小文案\n\n不敢妄言社群，不是因为我怕会被清算或者被社群排斥，而是因为我觉得我不一定就不会死在社群前边，仅此而已，对未知的事物保持敬畏 https://t.co/409SvBO8Bq"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1929798380240465921",
+        "conversation_id": "2126424943919558816",
+        "created_at": "2026-11-27T21:16:28.000Z",
+        "display_text_range": [
+          0,
+          137
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T22:16:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126424943919558816"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/AacerF59616/st…",
+              "end": 161,
+              "expanded_url": "https://twitter.com/AacerF59616/status/2126422362845536563",
+              "start": 138,
+              "url": "https://t.co/409SvBO8Bq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126424943919558816",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126422362845536563",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "这方面你琳还是很知行合一的，我都多久没跟过团了，最近的节奏一个没跟一个没带，平常就在X上面发情发各种meme还有各种图，顺带发点逆天小经历或者小文案\n\n不敢妄言社群，不是因为我怕会被清算或者被社群排斥，而是因为我觉得我不一定就不会死在社群前边，仅此而已，对未知的事物保持敬畏 https://t.co/409SvBO8Bq"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1929798380240465921",
+        "conversation_id": "2126422362845536563",
+        "created_at": "2026-11-27T21:06:12.000Z",
+        "display_text_range": [
+          0,
+          129
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T22:06:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126422362845536563"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/SayakaMiki6aac…",
+              "end": 153,
+              "expanded_url": "https://twitter.com/SayakaMiki6aac/status/2126367126240043234",
+              "start": 130,
+              "url": "https://t.co/bA0Zl2bOiI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126422362845536563",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "社群的混乱是真的，中推跨圈一向如此。但这里真的就只有混乱吗？至少我在这里倒是体验到了些不一样的东西。我不太喜欢一言以蔽之，很多事情本来就没法像压缩上下文那样，简简单单压成极短的一句话。\n\n参与争论很正常，争取让自己变得更 pass、努力 RLE 和做 SRS 同样很正常。这两件事其实并不对立，干了其中一个不代表就不能干另一个，也没什么天然的矛盾，真没必要非分出个高低对错来。\n\n可能你只是出于对社群混乱和疯狂的感叹，这点我也承认，但没必要制造这种假二分和假对立。参与争论的人可以正在 RLE 或者准备 SRS，不参与争论的人也可以不 RLE 甚至不 SRS，比如我自己就是不需要 SRS 的。既制造虚假对立，又把性别肯定医疗当成每个人都必须走完的一条线，我不好评价，只能说不太妥当。\n\n当然，我也不觉得这样就是在虚拟世界 cos 女人。你并不清楚对方是否 pass、是否 RLE、是否 SRS，直接默认所有参与争论的人现实里都没做到这些，其实没什么依据。难道大家都应该走向 stealth，在现实里实现性别肯定之后就直接沉默、什么都不要说，这样才对吗？\n\n如果你自己更想少冲浪、专心按这条路走，完全可以大大方方去做，没必要像这样搞假二分。到头来自己也成了制造争论的一部分，反倒活成了自己不太喜欢的样子。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 17,
+          "like_count": 2,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126367126240043234",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "社群的混乱是真的，中推跨圈一向如此。但这里真的就只有混乱吗？至少我在这里倒是体验到了些不一样的东西。我不太喜欢一言以蔽之，很多事情本来就没法像压缩上下文那样，简简单单压成极短的一句话。\n\n参与争论很正常，争取让自己变得更 pass、努力 RLE 和做 SRS https://t.co/bA0Zl2bOiI"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-03T07:12:53.000Z",
+        "description": "成为女生：2008.4.15｜167cm 60kg｜有Y染的女生 男的女孩子 小男女孩｜青春期和成年期性别不一致｜GAHT：2026.7.9｜小家长党｜肇庆第一药娘｜戒od 戒自伤 极少见证｜可以叫咱小琳 琳琳 琳酱 琳大王\n家兔：@AmanomiyaSakuya\n恒星版：@AAcer_Freilyns",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 132,
+                "start": 116,
+                "username": "AmanomiyaSakuya"
+              },
+              {
+                "end": 152,
+                "start": 137,
+                "username": "AAcer_Freilyns"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "GAHT-Eridani.site",
+                "end": 23,
+                "expanded_url": "https://GAHT-Eridani.site",
+                "start": 0,
+                "url": "https://t.co/z5zxiKFdc1"
+              }
+            ]
+          }
+        },
+        "id": "1929798380240465921",
+        "is_identity_verified": false,
+        "location": "金星 伊什塔高地",
+        "most_recent_tweet_id": "2126424943919558816",
+        "name": "🌙艾丝尔娜·芙蕾琳🌙ᴹᴷ⁻ᴱᵐᵇᵉʳ",
+        "pinned_tweet_id": "2115006050722267490",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929798380240465921/1794939997",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113196929442369536/nIhu5qWu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4600,
+          "following_count": 1117,
+          "like_count": 8527,
+          "listed_count": 2,
+          "media_count": 1170,
+          "tweet_count": 5146
+        },
+        "url": "https://t.co/z5zxiKFdc1",
+        "username": "AacerF59616",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,211 @@
+<!-- Source: https://web.archive.org/web/20261120213102if_/twitter_com_AacerF59616_status_2123891896317890897 -->
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8"/>
+<meta content="text/html; charset=utf-8" http-equiv="content-type"/>
+<title>
+Wayback Machine
+</title>
+<style type="text/css">
+body {
+				margin:0;
+				padding: 20px;
+				background-color: #000;
+				min-height: 100vh;
+				box-sizing: border-box;
+			}
+  .notice {
+    background-color: #ffff00;
+    padding: 12px;
+    position: sticky;
+    top: 20px;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    border-radius: 4px;
+  }
+
+  .notice button {
+    margin-left: auto;
+    background-color: transparent;
+    border-radius: 3px;
+    outline: none;
+    font-family: unset;
+    font-size: unset;
+    white-space: nowrap;
+  }
+  
+  .tweet-container {
+    font-family: Helvetica, Arial, sans-serif;
+    padding: 12px 16px;
+    border: 1px solid #cfd9de;
+    border-radius: 12px;
+    margin-top: 20px;
+				margin-left: auto;
+				margin-right: auto;
+				background-color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    max-width: 600px;
+    @media (max-width: 640px) {
+    max-width: calc(100% - 40px);
+    }
+
+  }
+
+  .tweet-container > #nonjsonview {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  #jsonview pre {
+  
+    white-space: pre-wrap;
+    word-wrap: break-word;
+  }
+
+  .tweet-author {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding-bottom: 0.75rem;
+  }
+
+  .tweet-author-profile-image img {
+    width: 48px;
+    max-width: 48px;
+    height: 48px;
+    max-height: 48px;
+    overflow: hidden;
+    border-radius: 50%;
+    margin-right: 5px;
+  }
+
+  .tweet-author-info {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .tweet-author-name {
+    font-weight: bold;
+  }
+
+  .tweet-content {
+    font-size: 1.25rem;
+  }
+
+			.tweet-image {
+				width: 100%;
+				height: auto;
+				margin-top: 12px;
+				border-radius: 12px;
+			}
+
+			.tweet-article {
+				box-sizing: border-box;
+				margin-top: 12px;
+				padding: 12px 16px;
+				border: 1px solid #cfd9de;
+				border-radius: 12px;
+			}
+			.tweet-article-label {
+				font-size: 0.75rem;
+				font-weight: bold;
+				text-transform: uppercase;
+				letter-spacing: 0.05em;
+				color: #657786;
+				margin-bottom: 8px;
+			}
+			.tweet-article-title {
+				font-size: 1.5rem;
+				font-weight: bold;
+				margin-bottom: 8px;
+			}
+			.tweet-article-text {
+				font-size: 1rem;
+				line-height: 1.4;
+			}
+			.embedded-tweet-container {
+				box-sizing: border-box;
+				margin-top: 12px;
+				padding: 12px;
+				border: 1px solid #cfd9de;
+    border-radius: 12px;
+				background-color: white;
+				max-width: 100%;
+			}
+			.date {
+				font-size: 0.75rem;
+				color: #657786;
+				margin-top: 12px;
+			}
+			.date a {
+				color: #657786;
+				text-decoration: none;
+			}
+			.date a:hover {
+				text-decoration: underline;
+			}
+  .on {
+    display: block;
+  }
+  .off {
+    display: none;
+  }
+</style>
+</head>
+<body>
+<div class="tweet-container on">
+<div id="nonjsonview">
+  <div class="tweet-author">
+  <div class="tweet-author-profile-image">
+  <img alt="🌙艾丝尔娜·芙蕾琳🌙ᴹᴷ⁻ᴱᵐᵇᵉʳ" src="../avatar/avatar_2113196929442369536.jpg"/>
+  </div>
+  <div class="tweet-author-info">
+  <div class="tweet-author-name">
+  🌙艾丝尔娜·芙蕾琳🌙ᴹᴷ⁻ᴱᵐᵇᵉʳ
+  </div>
+  <div class="tweet-author-username">
+  @AacerF59616
+  </div>
+  </div>
+  </div>
+  <div class="tweet-content">
+  介绍GAHT-Eridani的实验性功能：E2 显示参考下限。
+  <br/>
+  <br/>
+  在常规的药代动力学估算中，外源给药曲线在末期会持续衰减并趋近于零。但人体本身就存在一定的雌二醇基底，强行向零拟合不仅偏离生理实际，也容易在后续拟合中引入误差。作为这一方向的初步尝试，我们在当前版本中先引入了视图层的参考下限控制：
+  <br/>
+  <br/>
+  - 灵活的参考来源：支持直接从历史「给药后校准记录」中选用，也可以切换至「手动设置」自定义数值，并随时一键清除。
+  <br/>
+  - 更合理的尾部呈现：当估算值低于设定参考值时，图表按该值进行显示截断，在保持 E2 与 CPA 双轴可读性的同时，避免曲线末期失真贴零。
+  <br/>
+  <br/>
+  出于谨慎性考虑，现阶段的实验性功能仅作用于显示层，不会直接重新拟合底层模型，也不会改动任何用药记录或安全审查结果。它代表的是「用户选定的显示参考」，而非严格的内源分泌估计，同样不是实测值或用药建议；图上的模型估算曲线与化验实测标记依然保持严格区分。
+  <br/>
+  <br/>
+  该功能现已在实验性选项中开放，欢迎开启体验并反馈你的使用感受。
+  <img class="tweet-image" src="../image/20261120213102_pbs.twimg.com_media_HXmUaWdbUAAQeHw.jpg"/>
+  <img class="tweet-image" src="../image/20261120213102_pbs.twimg.com_media_HXmUaWdakAA917D.jpg"/>
+  <!-- If there's a quoted tweet, embed it here!-->
+  <p class="date">
+  <a href="/" id="parentdate">
+  </a>
+  </p>
+  </div>
+</div>
+</div>
+<script>
+var dateString = "2026-11-20T21:31:02.000Z";
+  var date = new Date(dateString);
+  var currentURL = window.location.href;
+  document.querySelector("#parentdate").innerText = date;
+  document.querySelector("#parentdate").href = currentURL;
+</script>
+</body>
+</html>

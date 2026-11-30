@@ -1,0 +1,246 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1929798380240465921",
+    "conversation_id": "2117194689707405579",
+    "created_at": "2026-11-02T09:58:44.000Z",
+    "display_text_range": [
+      0,
+      127
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T10:58:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2117194689707405579"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/kasaihitomii/s…",
+          "end": 151,
+          "expanded_url": "https://twitter.com/kasaihitomii/status/2117185224895504651",
+          "start": 128,
+          "url": "https://t.co/YwKzzGLjRF"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117194689707405579",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {},
+      "text": "好的，那么首先你发的这堆帖子同样没有什么意义，你有回答过我提出来的哪怕任何一个问题吗？奇异搞笑\n\n以及关于我怎么使用我的蓝V，你似乎还没那个建议我的能力呢，那我就是有蓝V而你没有啊，为什么你不能发最长可以达到25000字的帖子或者文章呢？是因为做不到吗？\n\n装作傲慢，然后对问题不作答复，先把对方默认到你的预设里，遇到不按套路走的就引用一下自己曾经发过的内容，好像自己的预设是天然正确的那样。\n\n嗯哼，不知道的还以为只有你会说话了，有点太绷了，其实你在帖子下面一个接一个套回复但又无人问津的样子真的很可怜，高傲但不知道在高傲什么，解释但不知道在解释什么，以及你是不是喜欢水母老师啊怎么三句话不离她\n\n咦，真没意思……可能对于你来说在自己的号上发表一堆充斥噪声的内容是一种乐趣吧，我也不想揣测谁，但确实看着很像噪声，我可不是扩散模型，没有帮你去噪的义务，不过你发的这堆噪声除了你自己之外还有谁在看吗？不知道，我怎么知道这些，我又不是老马可以直接拿你后台数据"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117185224895504651",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "好的，那么首先你发的这堆帖子同样没有什么意义，你有回答过我提出来的哪怕任何一个问题吗？奇异搞笑\n\n以及关于我怎么使用我的蓝V，你似乎还没那个建议我的能力呢，那我就是有蓝V而你没有啊，为什么你不能发最长可以达到25000字的帖子或者文章呢？是因为做不到吗？ https://t.co/YwKzzGLjRF"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1929798380240465921",
+        "conversation_id": "2117194689707405579",
+        "created_at": "2026-11-02T09:58:44.000Z",
+        "display_text_range": [
+          0,
+          127
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T10:58:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117194689707405579"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/kasaihitomii/s…",
+              "end": 151,
+              "expanded_url": "https://twitter.com/kasaihitomii/status/2117185224895504651",
+              "start": 128,
+              "url": "https://t.co/YwKzzGLjRF"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117194689707405579",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "好的，那么首先你发的这堆帖子同样没有什么意义，你有回答过我提出来的哪怕任何一个问题吗？奇异搞笑\n\n以及关于我怎么使用我的蓝V，你似乎还没那个建议我的能力呢，那我就是有蓝V而你没有啊，为什么你不能发最长可以达到25000字的帖子或者文章呢？是因为做不到吗？\n\n装作傲慢，然后对问题不作答复，先把对方默认到你的预设里，遇到不按套路走的就引用一下自己曾经发过的内容，好像自己的预设是天然正确的那样。\n\n嗯哼，不知道的还以为只有你会说话了，有点太绷了，其实你在帖子下面一个接一个套回复但又无人问津的样子真的很可怜，高傲但不知道在高傲什么，解释但不知道在解释什么，以及你是不是喜欢水母老师啊怎么三句话不离她\n\n咦，真没意思……可能对于你来说在自己的号上发表一堆充斥噪声的内容是一种乐趣吧，我也不想揣测谁，但确实看着很像噪声，我可不是扩散模型，没有帮你去噪的义务，不过你发的这堆噪声除了你自己之外还有谁在看吗？不知道，我怎么知道这些，我又不是老马可以直接拿你后台数据"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117185224895504651",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "好的，那么首先你发的这堆帖子同样没有什么意义，你有回答过我提出来的哪怕任何一个问题吗？奇异搞笑\n\n以及关于我怎么使用我的蓝V，你似乎还没那个建议我的能力呢，那我就是有蓝V而你没有啊，为什么你不能发最长可以达到25000字的帖子或者文章呢？是因为做不到吗？ https://t.co/YwKzzGLjRF"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1600675355118944259",
+        "conversation_id": "2117185224895504651",
+        "created_at": "2026-11-02T09:21:07.000Z",
+        "display_text_range": [
+          0,
+          94
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T10:21:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117185224895504651"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/aacerf59616/st…",
+              "end": 118,
+              "expanded_url": "https://twitter.com/aacerf59616/status/2117163499227156486",
+              "start": 95,
+              "url": "https://t.co/sCds8DSeBV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117185224895504651",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 14,
+          "like_count": 1,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117163499227156486",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "首先你的长篇大论毫无意义，如果蓝勾是这么用的话那我建议你还是别送钱了。\n最简单的问题，关系R的构成及非现代性的陈述与施事式的符号暴力都无法想明，那不如去私信amber起码她要面子不会骂你。 https://t.co/sCds8DSeBV"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-03T07:12:53.000Z",
+        "description": "成为女生：2008.4.15｜167cm 61～64kg BMI 22+｜指派男性 经验女性 性别酷儿｜青春期和成年期性别不一致｜GAHT：2026.7.9｜准家长党｜后室中文写手&基金会中分写手｜戒od 戒自伤 极少见证｜可以叫咱小琳 琳琳 琳酱 琳大王｜“化作余烬，鏖战到底”｜恒星版：@AAcer_Freilyns",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 160,
+                "start": 145,
+                "username": "AAcer_Freilyns"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "GAHT-Eridani.site",
+                "end": 23,
+                "expanded_url": "https://GAHT-Eridani.site",
+                "start": 0,
+                "url": "https://t.co/z5zxiKFL1z"
+              }
+            ]
+          }
+        },
+        "id": "1929798380240465921",
+        "is_identity_verified": false,
+        "location": "金星 伊什塔高地",
+        "most_recent_tweet_id": "2117194689707405579",
+        "name": "🌙艾丝尔娜·芙蕾琳🌙ᴹᴷ⁻ᴱᵐᵇᵉʳ",
+        "pinned_tweet_id": "2115006050722267490",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929798380240465921/1786959116",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113196929442369536/nIhu5qWu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3893,
+          "following_count": 1081,
+          "like_count": 8416,
+          "listed_count": 1,
+          "media_count": 931,
+          "tweet_count": 4542
+        },
+        "url": "https://t.co/z5zxiKFL1z",
+        "username": "AacerF59616",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-12-08T02:15:52.000Z",
+        "description": "强迫型人格障碍Ⅱ不择手段的完美主义者|養的菲林沒有變成源石粉末，去招募幹員就能看到我家菲林了| 这片大地… |",
+        "id": "1600675355118944259",
+        "is_identity_verified": false,
+        "location": "Setagaya-ku, Tokyo",
+        "most_recent_tweet_id": "2117189847882555772",
+        "name": "Mon3tr",
+        "pinned_tweet_id": "2114384606367777173",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1600675355118944259/1759831182",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1975501278437613568/S6ifUkL8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 124,
+          "following_count": 130,
+          "like_count": 151,
+          "listed_count": 0,
+          "media_count": 10,
+          "tweet_count": 119
+        },
+        "url": "",
+        "username": "kasaihitomii",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

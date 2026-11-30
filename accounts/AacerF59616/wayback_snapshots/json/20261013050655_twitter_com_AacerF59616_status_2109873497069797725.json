@@ -1,0 +1,259 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1929798380240465921",
+    "conversation_id": "2109873497069797725",
+    "created_at": "2026-10-13T05:06:55.000Z",
+    "display_text_range": [
+      0,
+      91
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-13T06:06:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2109873497069797725"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Arthur2e5/stat…",
+          "end": 115,
+          "expanded_url": "https://twitter.com/Arthur2e5/status/2109862907311968765",
+          "start": 92,
+          "url": "https://t.co/92jgNthtHq"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109873497069797725",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {},
+      "text": "无论怎么算，5倍凝胶一天10泵绝对是严重超量的，我从头到尾都只是在算她涂的凝胶里一共含有多少mg的雌二醇原料，压根没提她实际入血吸收了多少。硬扯什么贴片和吸收率，这不是纯纯偷换概念吗\n\n再说了，真要论吸收率，含服受各种因素影响还更不稳定呢，那以后吃药是不是连药片上的mg数都不能按着算了？拿吸收率不稳定来给这种离谱的超大剂量洗地来了，差不多得了"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109862907311968765",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "无论怎么算，5倍凝胶一天10泵绝对是严重超量的，我从头到尾都只是在算她涂的凝胶里一共含有多少mg的雌二醇原料，压根没提她实际入血吸收了多少。硬扯什么贴片和吸收率，这不是纯纯偷换概念吗 https://t.co/92jgNthtHq"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1929798380240465921",
+        "conversation_id": "2109873497069797725",
+        "created_at": "2026-10-13T05:06:55.000Z",
+        "display_text_range": [
+          0,
+          91
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T06:06:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109873497069797725"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Arthur2e5/stat…",
+              "end": 115,
+              "expanded_url": "https://twitter.com/Arthur2e5/status/2109862907311968765",
+              "start": 92,
+              "url": "https://t.co/92jgNthtHq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109873497069797725",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "无论怎么算，5倍凝胶一天10泵绝对是严重超量的，我从头到尾都只是在算她涂的凝胶里一共含有多少mg的雌二醇原料，压根没提她实际入血吸收了多少。硬扯什么贴片和吸收率，这不是纯纯偷换概念吗\n\n再说了，真要论吸收率，含服受各种因素影响还更不稳定呢，那以后吃药是不是连药片上的mg数都不能按着算了？拿吸收率不稳定来给这种离谱的超大剂量洗地来了，差不多得了"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109862907311968765",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "无论怎么算，5倍凝胶一天10泵绝对是严重超量的，我从头到尾都只是在算她涂的凝胶里一共含有多少mg的雌二醇原料，压根没提她实际入血吸收了多少。硬扯什么贴片和吸收率，这不是纯纯偷换概念吗 https://t.co/92jgNthtHq"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "729407854973755392",
+        "conversation_id": "2109740187312128162",
+        "created_at": "2026-10-13T04:24:51.000Z",
+        "display_text_range": [
+          13,
+          68
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T05:24:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109862907311968765"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1929798380240465921",
+              "start": 0,
+              "username": "AacerF59616"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109862907311968765",
+        "in_reply_to_user_id": "1929798380240465921",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 113,
+          "like_count": 0,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109740187312128162",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AacerF59616 透皮制剂这种吸收率不稳定的东西哪是这么算剂量的，按这个逻辑是不是透皮贴片的剂量不是标记的目标吸收率而是原料用量"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-03T07:12:53.000Z",
+        "description": "成为女生：2008.4.15｜167cm 61～64kg BMI 22+｜指派男性 经验女性 性别酷儿｜青春期和成年期性别不一致｜GAHT：2026.7.9｜准家长党｜后室中文写手&基金会中分写手｜戒od 戒自伤 极少见证｜可以叫咱小琳 琳琳 琳酱 琳大王｜“化作余烬，鏖战到底”｜恒星版：@AAcer_Freilyns",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 160,
+                "start": 145,
+                "username": "AAcer_Freilyns"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+DIuQ66cDwOwyM…",
+                "end": 23,
+                "expanded_url": "https://t.me/+DIuQ66cDwOwyMDZl",
+                "start": 0,
+                "url": "https://t.co/tjXQmF2PY3"
+              }
+            ]
+          }
+        },
+        "id": "1929798380240465921",
+        "is_identity_verified": false,
+        "location": "金星 伊什塔高地",
+        "most_recent_tweet_id": "2109873497069797725",
+        "name": "🌙艾丝尔娜·芙蕾琳🌙ᴹᴷ⁻ᴱᵐᵇᵉʳ",
+        "pinned_tweet_id": "2107414563687903697",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929798380240465921/1786959116",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096454504409669632/Tay42YQX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3550,
+          "following_count": 1065,
+          "like_count": 8320,
+          "listed_count": 1,
+          "media_count": 756,
+          "tweet_count": 4044
+        },
+        "url": "https://t.co/tjXQmF2PY3",
+        "username": "AacerF59616",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-05-08T20:29:19.000Z",
+        "description": "这个号是曾用名 | Artoria2e5 elsewhere | 其实你们可以直接跳到图片的",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "about.me/arthur2e5",
+                "end": 23,
+                "expanded_url": "https://about.me/arthur2e5",
+                "start": 0,
+                "url": "https://t.co/xMizOdma2J"
+              }
+            ]
+          }
+        },
+        "id": "729407854973755392",
+        "is_identity_verified": false,
+        "location": "CN-SH ",
+        "most_recent_tweet_id": "2109862907311968765",
+        "name": "Mingye Wang 0.97",
+        "pinned_tweet_id": "2108444502289695208",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/729408171622707200/I1mzuiMN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 420,
+          "following_count": 504,
+          "like_count": 9517,
+          "listed_count": 1,
+          "media_count": 20,
+          "tweet_count": 1992
+        },
+        "url": "https://t.co/xMizOdma2J",
+        "username": "Arthur2e5",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

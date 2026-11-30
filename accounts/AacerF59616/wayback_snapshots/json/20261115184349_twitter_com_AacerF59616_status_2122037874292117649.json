@@ -1,0 +1,231 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1929798380240465921",
+    "conversation_id": "2122037874292117649",
+    "created_at": "2026-11-15T18:43:49.000Z",
+    "display_text_range": [
+      0,
+      49
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T19:43:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2122037874292117649"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Sundaysdog/sta…",
+          "end": 73,
+          "expanded_url": "https://twitter.com/Sundaysdog/status/2121887839407202599",
+          "start": 50,
+          "url": "https://t.co/iwe8rVbzsc"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122037874292117649",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121887839407202599",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "跨女知道她们都在公开厌女吗？好吧至少我并不知道，我也没有厌女过，以及你那个画甚至不如Luna画的好 https://t.co/iwe8rVbzsc"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1929798380240465921",
+        "conversation_id": "2122037874292117649",
+        "created_at": "2026-11-15T18:43:49.000Z",
+        "display_text_range": [
+          0,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T19:43:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122037874292117649"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Sundaysdog/sta…",
+              "end": 73,
+              "expanded_url": "https://twitter.com/Sundaysdog/status/2121887839407202599",
+              "start": 50,
+              "url": "https://t.co/iwe8rVbzsc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122037874292117649",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121887839407202599",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "跨女知道她们都在公开厌女吗？好吧至少我并不知道，我也没有厌女过，以及你那个画甚至不如Luna画的好 https://t.co/iwe8rVbzsc"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2034035021619875840",
+        "conversation_id": "2121887839407202599",
+        "created_at": "2026-11-15T08:47:38.000Z",
+        "display_text_range": [
+          0,
+          213
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T09:47:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121887839407202599"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2121887839407202599",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 370,
+          "like_count": 1,
+          "quote_count": 2,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "trans women are incels who figured out that they can be as extremely openly violent and hateful towards women as they want, get support and no backlash because they are now protected by \"oppressed minority\" points"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-03T07:12:53.000Z",
+        "description": "成为女生：2008.4.15｜167cm 59～62kg｜指派男性 经验女性 性别酷儿｜青春期和成年期性别不一致｜GAHT：2026.7.9｜小家长党｜后室中文写手&基金会中分写手｜戒od 戒自伤 极少见证｜可以叫咱小琳 琳琳 琳酱 琳大王\n恒星版：@AAcer_Freilyns｜自动版：@AAcerF59617",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 140,
+                "start": 125,
+                "username": "AAcer_Freilyns"
+              },
+              {
+                "end": 157,
+                "start": 145,
+                "username": "AAcerF59617"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "GAHT-Eridani.site",
+                "end": 23,
+                "expanded_url": "https://GAHT-Eridani.site",
+                "start": 0,
+                "url": "https://t.co/z5zxiKFL1z"
+              }
+            ]
+          }
+        },
+        "id": "1929798380240465921",
+        "is_identity_verified": false,
+        "location": "金星 伊什塔高地",
+        "most_recent_tweet_id": "2122037874292117649",
+        "name": "🌙艾丝尔娜·芙蕾琳🌙ᴹᴷ⁻ᴱᵐᵇᵉʳ",
+        "pinned_tweet_id": "2115006050722267490",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929798380240465921/1786959116",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113196929442369536/nIhu5qWu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4076,
+          "following_count": 1094,
+          "like_count": 8479,
+          "listed_count": 1,
+          "media_count": 1058,
+          "tweet_count": 4830
+        },
+        "url": "https://t.co/z5zxiKFL1z",
+        "username": "AacerF59616",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-17T22:32:03.000Z",
+        "description": "adult,  Honkai and genshin fan. i love women 🇺🇦",
+        "id": "2034035021619875840",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121976754189304145",
+        "name": "Sundays bird",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2034035021619875840/1787308615",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2063869774400978944/cn6wsRrg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 25,
+          "following_count": 22,
+          "like_count": 40188,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 3647
+        },
+        "url": "",
+        "username": "Sundaysdog",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

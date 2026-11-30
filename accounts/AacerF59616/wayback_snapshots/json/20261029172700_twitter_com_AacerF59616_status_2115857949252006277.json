@@ -1,0 +1,231 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1929798380240465921",
+    "conversation_id": "2115857949252006277",
+    "created_at": "2026-10-29T17:27:00.000Z",
+    "display_text_range": [
+      0,
+      34
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-29T18:27:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2115857949252006277"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/hhjnjkoguyunmo…",
+          "end": 58,
+          "expanded_url": "https://twitter.com/hhjnjkoguyunmo/status/2115762672163774500",
+          "start": 35,
+          "url": "https://t.co/RHP0wJBTgB"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115857949252006277",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115762672163774500",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我投了个“身体状态不允许”，但严格来说我其实是“没有需求也不需要做” https://t.co/RHP0wJBTgB"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1929798380240465921",
+        "conversation_id": "2115857949252006277",
+        "created_at": "2026-10-29T17:27:00.000Z",
+        "display_text_range": [
+          0,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T18:27:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115857949252006277"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/hhjnjkoguyunmo…",
+              "end": 58,
+              "expanded_url": "https://twitter.com/hhjnjkoguyunmo/status/2115762672163774500",
+              "start": 35,
+              "url": "https://t.co/RHP0wJBTgB"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115857949252006277",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115762672163774500",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我投了个“身体状态不允许”，但严格来说我其实是“没有需求也不需要做” https://t.co/RHP0wJBTgB"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "poll_ids": [
+            "2115762670674862080"
+          ]
+        },
+        "author_id": "1882563916632666112",
+        "conversation_id": "2115762672163774500",
+        "created_at": "2026-10-29T11:08:24.000Z",
+        "display_text_range": [
+          0,
+          61
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T12:08:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115762672163774500"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2115762672163774500",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 3606,
+          "like_count": 41,
+          "quote_count": 2,
+          "reply_count": 32,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "我来到推特两年了，我发现这推上药娘很多，但是真正做了手术的屈指可数，我想问一下各位跨性别者，你们不做变性手术的原因是什么？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-03T07:12:53.000Z",
+        "description": "成为女生：2008.4.15｜167cm 61～64kg BMI 22+｜指派男性 经验女性 性别酷儿｜青春期和成年期性别不一致｜GAHT：2026.7.9｜准家长党｜后室中文写手&基金会中分写手｜戒od 戒自伤 极少见证｜可以叫咱小琳 琳琳 琳酱 琳大王｜“化作余烬，鏖战到底”｜恒星版：@AAcer_Freilyns",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 160,
+                "start": 145,
+                "username": "AAcer_Freilyns"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "gaht-eridani.site",
+                "end": 23,
+                "expanded_url": "http://gaht-eridani.site",
+                "start": 0,
+                "url": "https://t.co/yaszlBTbHE"
+              }
+            ]
+          }
+        },
+        "id": "1929798380240465921",
+        "is_identity_verified": false,
+        "location": "金星 伊什塔高地",
+        "most_recent_tweet_id": "2115857949252006277",
+        "name": "🌙艾丝尔娜·芙蕾琳🌙ᴹᴷ⁻ᴱᵐᵇᵉʳ",
+        "pinned_tweet_id": "2115006050722267490",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929798380240465921/1786959116",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113196929442369536/nIhu5qWu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3844,
+          "following_count": 1076,
+          "like_count": 8348,
+          "listed_count": 1,
+          "media_count": 901,
+          "tweet_count": 4469
+        },
+        "url": "https://t.co/yaszlBTbHE",
+        "username": "AacerF59616",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-23T23:00:12.000Z",
+        "description": "我会珍惜每一丝从我身边走过的幸福。",
+        "id": "1882563916632666112",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115832315914187255",
+        "name": "顾云沫",
+        "pinned_tweet_id": "2031186524331716777",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1882563916632666112/1769488164",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101940795305496576/RGLG4PRh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1450,
+          "following_count": 1077,
+          "like_count": 693625,
+          "listed_count": 6,
+          "media_count": 936,
+          "tweet_count": 55570
+        },
+        "url": "",
+        "username": "hhjnjkoguyunmo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

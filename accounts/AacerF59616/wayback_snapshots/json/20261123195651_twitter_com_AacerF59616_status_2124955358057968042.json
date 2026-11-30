@@ -1,0 +1,139 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1929798380240465921",
+    "conversation_id": "2124955358057968042",
+    "created_at": "2026-11-23T19:56:51.000Z",
+    "display_text_range": [
+      0,
+      63
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T20:56:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2124955358057968042"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2124955358057968042",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {},
+      "text": "突然想起三年前的事情了，当时刚和初恋处上，身边不少人总爱在旁边起哄，说我是他女朋友，说我跟个女的一样，或者干脆说我就是个女生。\n\n本来多半只是大家在打趣，但我那时候心里却冒出一种很奇妙的感觉，就像是被说中了一样。回到宿舍之后，自己还会忍不住反复去想，我是女生诶……想着想着，整个人心里就特别开心。\n\n当时其实压根不知道自己为什么会有这种反应，也没往深处琢磨，只觉得被说是女生这件事让人既奇妙又高兴。现在回头看看，大概那时候心里就已经很诚实了吧。"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "突然想起三年前的事情了，当时刚和初恋处上，身边不少人总爱在旁边起哄，说我是他女朋友，说我跟个女的一样，或者干脆说我就是个女生。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1929798380240465921",
+        "conversation_id": "2124955358057968042",
+        "created_at": "2026-11-23T19:56:51.000Z",
+        "display_text_range": [
+          0,
+          63
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T20:56:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124955358057968042"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2124955358057968042",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "突然想起三年前的事情了，当时刚和初恋处上，身边不少人总爱在旁边起哄，说我是他女朋友，说我跟个女的一样，或者干脆说我就是个女生。\n\n本来多半只是大家在打趣，但我那时候心里却冒出一种很奇妙的感觉，就像是被说中了一样。回到宿舍之后，自己还会忍不住反复去想，我是女生诶……想着想着，整个人心里就特别开心。\n\n当时其实压根不知道自己为什么会有这种反应，也没往深处琢磨，只觉得被说是女生这件事让人既奇妙又高兴。现在回头看看，大概那时候心里就已经很诚实了吧。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "突然想起三年前的事情了，当时刚和初恋处上，身边不少人总爱在旁边起哄，说我是他女朋友，说我跟个女的一样，或者干脆说我就是个女生。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-03T07:12:53.000Z",
+        "description": "成为女生：2008.4.15｜167cm 60kg｜有Y染的女生 男的女孩子 小男女孩｜青春期和成年期性别不一致｜GAHT：2026.7.9｜小家长党｜肇庆第一药娘｜戒od 戒自伤 极少见证｜可以叫咱小琳 琳琳 琳酱 琳大王\n家兔：@AmanomiyaSakuya\n恒星版：@AAcer_Freilyns",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 132,
+                "start": 116,
+                "username": "AmanomiyaSakuya"
+              },
+              {
+                "end": 152,
+                "start": 137,
+                "username": "AAcer_Freilyns"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "GAHT-Eridani.site",
+                "end": 23,
+                "expanded_url": "https://GAHT-Eridani.site",
+                "start": 0,
+                "url": "https://t.co/z5zxiKFdc1"
+              }
+            ]
+          }
+        },
+        "id": "1929798380240465921",
+        "is_identity_verified": false,
+        "location": "金星 伊什塔高地",
+        "most_recent_tweet_id": "2124955358057968042",
+        "name": "🌙艾丝尔娜·芙蕾琳🌙ᴹᴷ⁻ᴱᵐᵇᵉʳ",
+        "pinned_tweet_id": "2115006050722267490",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929798380240465921/1794939997",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113196929442369536/nIhu5qWu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4527,
+          "following_count": 1106,
+          "like_count": 8500,
+          "listed_count": 1,
+          "media_count": 1137,
+          "tweet_count": 5057
+        },
+        "url": "https://t.co/z5zxiKFdc1",
+        "username": "AacerF59616",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

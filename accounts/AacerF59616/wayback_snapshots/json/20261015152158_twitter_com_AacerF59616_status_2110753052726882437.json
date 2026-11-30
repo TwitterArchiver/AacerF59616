@@ -1,0 +1,254 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1929798380240465921",
+    "conversation_id": "2110753052726882437",
+    "created_at": "2026-10-15T15:21:58.000Z",
+    "display_text_range": [
+      0,
+      130
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-15T16:21:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2110753052726882437"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/AmiyaArkCat/st…",
+          "end": 154,
+          "expanded_url": "https://twitter.com/AmiyaArkCat/status/2110739218687496695",
+          "start": 131,
+          "url": "https://t.co/7dAh0Ca08p"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110753052726882437",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110739218687496695",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "大概是20点那会有人发现并开始宣的，我买那会销量是300+，然后我买完之后帖子一发，洗个澡回来发现已经700+了\n\n一小时的时间销量直接往上翻了一倍，客服大概率已经忙翻天了，等一会吧，也可能是下班了什么的，至少我试的话是不需要电话回访的，问题不是很大，放轻松点 https://t.co/7dAh0Ca08p"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1929798380240465921",
+        "conversation_id": "2110753052726882437",
+        "created_at": "2026-10-15T15:21:58.000Z",
+        "display_text_range": [
+          0,
+          130
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T16:21:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110753052726882437"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/AmiyaArkCat/st…",
+              "end": 154,
+              "expanded_url": "https://twitter.com/AmiyaArkCat/status/2110739218687496695",
+              "start": 131,
+              "url": "https://t.co/7dAh0Ca08p"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110753052726882437",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110739218687496695",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "大概是20点那会有人发现并开始宣的，我买那会销量是300+，然后我买完之后帖子一发，洗个澡回来发现已经700+了\n\n一小时的时间销量直接往上翻了一倍，客服大概率已经忙翻天了，等一会吧，也可能是下班了什么的，至少我试的话是不需要电话回访的，问题不是很大，放轻松点 https://t.co/7dAh0Ca08p"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2086130299067637761",
+        "conversation_id": "2110736707406721057",
+        "created_at": "2026-10-15T14:27:00.000Z",
+        "display_text_range": [
+          13,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T15:27:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110739218687496695"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1929798380240465921",
+              "start": 0,
+              "username": "AacerF59616"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110739218687496695",
+        "in_reply_to_user_id": "1929798380240465921",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 138,
+          "like_count": 4,
+          "quote_count": 1,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110736707406721057",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AacerF59616 买了两盒，但是发了地址就没有回应了，还是有点慌🫠"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-03T07:12:53.000Z",
+        "description": "成为女生：2008.4.15｜167cm 61～64kg BMI 22+｜指派男性 经验女性 性别酷儿｜青春期和成年期性别不一致｜GAHT：2026.7.9｜准家长党｜后室中文写手&基金会中分写手｜戒od 戒自伤 极少见证｜可以叫咱小琳 琳琳 琳酱 琳大王｜“化作余烬，鏖战到底”｜恒星版：@AAcer_Freilyns",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 160,
+                "start": 145,
+                "username": "AAcer_Freilyns"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+DIuQ66cDwOwyM…",
+                "end": 23,
+                "expanded_url": "https://t.me/+DIuQ66cDwOwyMDZl",
+                "start": 0,
+                "url": "https://t.co/tjXQmF2PY3"
+              }
+            ]
+          }
+        },
+        "id": "1929798380240465921",
+        "is_identity_verified": false,
+        "location": "金星 伊什塔高地",
+        "most_recent_tweet_id": "2110753052726882437",
+        "name": "🌙艾丝尔娜·芙蕾琳🌙ᴹᴷ⁻ᴱᵐᵇᵉʳ",
+        "pinned_tweet_id": "2107414563687903697",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929798380240465921/1786959116",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096454504409669632/Tay42YQX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3593,
+          "following_count": 1074,
+          "like_count": 8322,
+          "listed_count": 1,
+          "media_count": 785,
+          "tweet_count": 4121
+        },
+        "url": "https://t.co/tjXQmF2PY3",
+        "username": "AacerF59616",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-08T16:42:54.000Z",
+        "description": "最好的姐姐：@KanoYumoe\nINFP-T║Pansexual🏳️‍🌈║MTF/X🍥║LGBTQ+全友好\n追逐的那个她到底是是真实的还是影子呢",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 16,
+                "start": 6,
+                "username": "KanoYumoe"
+              }
+            ]
+          }
+        },
+        "id": "2086130299067637761",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110752201287356706",
+        "name": "猫猫🍥ark🐱🏳️‍⚧️",
+        "pinned_tweet_id": "2107394636851638769",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103720915507044352/80k5dZvl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 540,
+          "following_count": 468,
+          "like_count": 2045,
+          "listed_count": 2,
+          "media_count": 35,
+          "tweet_count": 1201
+        },
+        "url": "",
+        "username": "AmiyaArkCat",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

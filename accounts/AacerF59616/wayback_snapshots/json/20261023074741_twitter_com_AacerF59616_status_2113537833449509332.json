@@ -1,0 +1,255 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1929798380240465921",
+    "conversation_id": "2113537833449509332",
+    "created_at": "2026-10-23T07:47:41.000Z",
+    "display_text_range": [
+      0,
+      60
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-23T08:47:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2113537833449509332"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Catseastar/sta…",
+          "end": 84,
+          "expanded_url": "https://twitter.com/Catseastar/status/2113454128408207816",
+          "start": 61,
+          "url": "https://t.co/ATEaP51K5H"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113537833449509332",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113454128408207816",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我不觉得这是缺陷，这是证据，证明我生来就是一个特殊的女生，也是我作为特殊女生的象征。也挺酷的，哪怕不说酷，其实也挺不错的 https://t.co/ATEaP51K5H"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1929798380240465921",
+        "conversation_id": "2113537833449509332",
+        "created_at": "2026-10-23T07:47:41.000Z",
+        "display_text_range": [
+          0,
+          60
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T08:47:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113537833449509332"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Catseastar/sta…",
+              "end": 84,
+              "expanded_url": "https://twitter.com/Catseastar/status/2113454128408207816",
+              "start": 61,
+              "url": "https://t.co/ATEaP51K5H"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113537833449509332",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113454128408207816",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我不觉得这是缺陷，这是证据，证明我生来就是一个特殊的女生，也是我作为特殊女生的象征。也挺酷的，哪怕不说酷，其实也挺不错的 https://t.co/ATEaP51K5H"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2052289348704534528",
+        "conversation_id": "2113246090745307311",
+        "created_at": "2026-10-23T02:15:04.000Z",
+        "display_text_range": [
+          13,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T03:15:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113454128408207816"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1929798380240465921",
+              "start": 0,
+              "username": "AacerF59616"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113454128408207816",
+        "in_reply_to_user_id": "1929798380240465921",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 31,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113246090745307311",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AacerF59616 傻逼免疫，这是缺陷"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-03T07:12:53.000Z",
+        "description": "成为女生：2008.4.15｜167cm 61～64kg BMI 22+｜指派男性 经验女性 性别酷儿｜青春期和成年期性别不一致｜GAHT：2026.7.9｜准家长党｜后室中文写手&基金会中分写手｜戒od 戒自伤 极少见证｜可以叫咱小琳 琳琳 琳酱 琳大王｜“化作余烬，鏖战到底”｜恒星版：@AAcer_Freilyns",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 160,
+                "start": 145,
+                "username": "AAcer_Freilyns"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+DIuQ66cDwOwyM…",
+                "end": 23,
+                "expanded_url": "https://t.me/+DIuQ66cDwOwyMDZl",
+                "start": 0,
+                "url": "https://t.co/tjXQmF2PY3"
+              }
+            ]
+          }
+        },
+        "id": "1929798380240465921",
+        "is_identity_verified": false,
+        "location": "金星 伊什塔高地",
+        "most_recent_tweet_id": "2113537833449509332",
+        "name": "🌙艾丝尔娜·芙蕾琳🌙ᴹᴷ⁻ᴱᵐᵇᵉʳ",
+        "pinned_tweet_id": "2107414563687903697",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929798380240465921/1786959116",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113196929442369536/nIhu5qWu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3720,
+          "following_count": 1073,
+          "like_count": 8320,
+          "listed_count": 1,
+          "media_count": 848,
+          "tweet_count": 4291
+        },
+        "url": "https://t.co/tjXQmF2PY3",
+        "username": "AacerF59616",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-07T07:28:34.000Z",
+        "description": "彝族跨汉族YTH，安娜其，女\n泛性恋偏直/hrt2023.5/本人郑州可面基\n东方众/mc玩家/生地史杂学/天文学/亚文化/\n\n老婆：@HChiba520",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 77,
+                "start": 67,
+                "username": "HChiba520"
+              }
+            ]
+          }
+        },
+        "id": "2052289348704534528",
+        "is_identity_verified": false,
+        "location": "云南省澄江市，阳宗海底化石",
+        "most_recent_tweet_id": "2113509667532140918",
+        "name": "雾雨阳海星",
+        "pinned_tweet_id": "2079357160652480678",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2052289348704534528/1778143922",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052310473853538304/-IUwMBGn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 216,
+          "following_count": 131,
+          "like_count": 3438,
+          "listed_count": 1,
+          "media_count": 69,
+          "tweet_count": 977
+        },
+        "url": "",
+        "username": "Catseastar",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

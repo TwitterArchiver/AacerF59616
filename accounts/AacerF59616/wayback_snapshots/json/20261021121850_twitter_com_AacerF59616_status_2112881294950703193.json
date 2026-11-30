@@ -1,0 +1,245 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1929798380240465921",
+    "conversation_id": "2112881294950703193",
+    "created_at": "2026-10-21T12:18:50.000Z",
+    "display_text_range": [
+      0,
+      82
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-21T13:18:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2112881294950703193"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Nevernessian/s…",
+          "end": 106,
+          "expanded_url": "https://twitter.com/Nevernessian/status/2112864001222950919",
+          "start": 83,
+          "url": "https://t.co/PMY8Wuk3Ip"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112881294950703193",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {},
+      "text": "是的呀，我们某些老资历就是喜欢这样，别人稍微提点相左的意见，转头就能给人按个干大事爱好者的名头。我到底要干什么大事情，我怎么自己都不知道，能不能劳烦您跟我说一下呀？\n\n被稍微揪出点问题来，正面回答是不敢的，只能在原帖下面悄摸声的打补丁，完了还要反咬一口说我在挑刺。你那套判断对方是不是软柿子的说法一直都是个未经论证的预设吧，所谓最软的柿子到底是基于什么判断出来的，真的可以像这样一拍脑袋就直接给人定性吗？软柿子又不是什么天然存在、直接打在某些人身上的出厂设置，它本来就是通过各种行为特质判断出来的啊。你要是连软柿子的判定范围和判断方式都没说清楚，把自以为的理解给当成默认公式说出来了又不给个注释，怎么好意思端着架子出来给别人上课的啊\n\n而且既然你没说成年人都很成熟很具备所谓的社会化，那你一开始特意强调缺乏社会化的青少年又是因为什么呢？如果主体在未成年人，那为什么不提社会化的未成年人？是在发散思维的时候没发散到这一角，还是自己本来就预设了一个靶子对着想象中的敌人作战，结果被发现了又不肯落下面子承认，于是着急忙慌地给自己刚发的话稍微修一下bug呢？哎呀这个我就不知道了，毕竟我又不会读心术。\n\n至于那句医闹是不是私人冲突的反问就更好笑了。我上一条为了避免误会，在后面专门说了不支持去医院闹事，你是跟睁眼瞎一样看不见呢，一手惯性思维发力给我扣个解读你反对抗争拥护现状的帽子，我寻思我也没支持抗争啊，你翻一下我过往的帖子看看有没有支持过抗争和医闹的呗\n\n我只是单纯看这种所谓的批评幼稚的言论不爽罢了，说难听点就是感觉你说话傻福所以怼一句，显得好像某些老资历很成熟稳重一样，有点先发优势还真给你当成叫嚣资本了"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112864001222950919",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "是的呀，我们某些老资历就是喜欢这样，别人稍微提点相左的意见，转头就能给人按个干大事爱好者的名头。我到底要干什么大事情，我怎么自己都不知道，能不能劳烦您跟我说一下呀？ https://t.co/PMY8Wuk3Ip"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1929798380240465921",
+        "conversation_id": "2112881294950703193",
+        "created_at": "2026-10-21T12:18:50.000Z",
+        "display_text_range": [
+          0,
+          82
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T13:18:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112881294950703193"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Nevernessian/s…",
+              "end": 106,
+              "expanded_url": "https://twitter.com/Nevernessian/status/2112864001222950919",
+              "start": 83,
+              "url": "https://t.co/PMY8Wuk3Ip"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112881294950703193",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "是的呀，我们某些老资历就是喜欢这样，别人稍微提点相左的意见，转头就能给人按个干大事爱好者的名头。我到底要干什么大事情，我怎么自己都不知道，能不能劳烦您跟我说一下呀？\n\n被稍微揪出点问题来，正面回答是不敢的，只能在原帖下面悄摸声的打补丁，完了还要反咬一口说我在挑刺。你那套判断对方是不是软柿子的说法一直都是个未经论证的预设吧，所谓最软的柿子到底是基于什么判断出来的，真的可以像这样一拍脑袋就直接给人定性吗？软柿子又不是什么天然存在、直接打在某些人身上的出厂设置，它本来就是通过各种行为特质判断出来的啊。你要是连软柿子的判定范围和判断方式都没说清楚，把自以为的理解给当成默认公式说出来了又不给个注释，怎么好意思端着架子出来给别人上课的啊\n\n而且既然你没说成年人都很成熟很具备所谓的社会化，那你一开始特意强调缺乏社会化的青少年又是因为什么呢？如果主体在未成年人，那为什么不提社会化的未成年人？是在发散思维的时候没发散到这一角，还是自己本来就预设了一个靶子对着想象中的敌人作战，结果被发现了又不肯落下面子承认，于是着急忙慌地给自己刚发的话稍微修一下bug呢？哎呀这个我就不知道了，毕竟我又不会读心术。\n\n至于那句医闹是不是私人冲突的反问就更好笑了。我上一条为了避免误会，在后面专门说了不支持去医院闹事，你是跟睁眼瞎一样看不见呢，一手惯性思维发力给我扣个解读你反对抗争拥护现状的帽子，我寻思我也没支持抗争啊，你翻一下我过往的帖子看看有没有支持过抗争和医闹的呗\n\n我只是单纯看这种所谓的批评幼稚的言论不爽罢了，说难听点就是感觉你说话傻福所以怼一句，显得好像某些老资历很成熟稳重一样，有点先发优势还真给你当成叫嚣资本了"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112864001222950919",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "是的呀，我们某些老资历就是喜欢这样，别人稍微提点相左的意见，转头就能给人按个干大事爱好者的名头。我到底要干什么大事情，我怎么自己都不知道，能不能劳烦您跟我说一下呀？ https://t.co/PMY8Wuk3Ip"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "906829343480938496",
+        "conversation_id": "2112864001222950919",
+        "created_at": "2026-10-21T11:10:07.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T12:10:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112864001222950919"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/AacerF59616/st…",
+              "end": 164,
+              "expanded_url": "https://twitter.com/AacerF59616/status/2112851485851844935",
+              "start": 141,
+              "url": "https://t.co/ljUptTKv9d"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112864001222950919",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 254,
+          "like_count": 1,
+          "quote_count": 2,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112851485851844935",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "如果你表现得难缠和不好惹一点，对方就算占着优势，动手前也得算算划不划算、会不会惹一身麻烦\n——————\n所以医闹是一种需要考虑这些的私人冲突吗？\n当然我确实爹味，因为我好好说话时你们干大事爱好者上来就自顾自解读出我反对抗争拥护现状，包括这一条也还在解读我反对抗争拥护现状🤷🏻‍♀️ https://t.co/ljUptTKv9d"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-03T07:12:53.000Z",
+        "description": "成为女生：2008.4.15｜167cm 61～64kg BMI 22+｜指派男性 经验女性 性别酷儿｜青春期和成年期性别不一致｜GAHT：2026.7.9｜准家长党｜后室中文写手&基金会中分写手｜戒od 戒自伤 极少见证｜可以叫咱小琳 琳琳 琳酱 琳大王｜“化作余烬，鏖战到底”｜恒星版：@AAcer_Freilyns",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 160,
+                "start": 145,
+                "username": "AAcer_Freilyns"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+DIuQ66cDwOwyM…",
+                "end": 23,
+                "expanded_url": "https://t.me/+DIuQ66cDwOwyMDZl",
+                "start": 0,
+                "url": "https://t.co/tjXQmF2PY3"
+              }
+            ]
+          }
+        },
+        "id": "1929798380240465921",
+        "is_identity_verified": false,
+        "location": "金星 伊什塔高地",
+        "most_recent_tweet_id": "2112881294950703193",
+        "name": "🌙艾丝尔娜·芙蕾琳🌙ᴹᴷ⁻ᴱᵐᵇᵉʳ",
+        "pinned_tweet_id": "2107414563687903697",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929798380240465921/1786959116",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096454504409669632/Tay42YQX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3710,
+          "following_count": 1071,
+          "like_count": 8317,
+          "listed_count": 1,
+          "media_count": 838,
+          "tweet_count": 4256
+        },
+        "url": "https://t.co/tjXQmF2PY3",
+        "username": "AacerF59616",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-09-10T10:38:58.000Z",
+        "description": "穷打工的👩‍💼不善良😈所以也不怎么焦虑🤷‍♀️没有社群联系🙅‍♀️性冷淡😐相关专业出身但不会coding⌨️掌勺但不懂美食🍚前电务但不懂铁路🚆更不懂民航✈️不懂数学🔢不懂语言学🔡不懂军武🔫也不会拍照📷不懂穿搭👗裤子比裙子多👖但是mtf🤔\n@nevernessian@m.cmx.im",
+        "id": "906829343480938496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112870810562281558",
+        "name": "魏淑淑淑芬芬芬",
+        "pinned_tweet_id": "2100500150196261299",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/906829343480938496/1510981599",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1486710720834117636/8z2GHsnQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2896,
+          "following_count": 95,
+          "like_count": 6658,
+          "listed_count": 7,
+          "media_count": 1044,
+          "tweet_count": 7873
+        },
+        "url": "",
+        "username": "Nevernessian",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

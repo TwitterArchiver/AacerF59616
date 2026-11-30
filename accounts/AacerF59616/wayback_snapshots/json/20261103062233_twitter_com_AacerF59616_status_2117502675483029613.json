@@ -1,0 +1,266 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1929798380240465921",
+    "conversation_id": "2117502675483029613",
+    "created_at": "2026-11-03T06:22:33.000Z",
+    "display_text_range": [
+      0,
+      53
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T07:22:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2117502675483029613"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/nanami_mua/sta…",
+          "end": 77,
+          "expanded_url": "https://twitter.com/nanami_mua/status/2117494359151218845",
+          "start": 54,
+          "url": "https://t.co/GILzg8pM2C"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117502675483029613",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {},
+      "text": "那你就不应该在我面前说而是应该找那些打算让自己皮肤更好或者觉得使用激素后可以让自己更像女生的某些含糖顺男。\n\n因为我在这方面可以说是相当保守，属于是那种有不懂的姐妹问我一些药效情况和具体效果我都要预先说明一大堆防御性言论然后把建议放进里面的，完事了100～200pg/ml和＜50ng/dL的推荐范围认死理，不管谁来说什么都撬不动的那种\n\n至于你接不接受那和我也没关系了，鉴我跨的多了去了，我也从来没有“要求”过谁承认我是一个女生，但你先开的头让我膈应了那我又为什么不能怼回去\n\n正如你自己所说的「她不是我要照顾的人，抱歉」，那其实你同样也不是我需要考虑和在乎的变量，你在我眼里又算什么东西？既然如此，你在零帧起手开团我的时候就应该明白会被我怼回去，一句抱歉就能把先手开团的问题给洗刷掉了？也太不把事当事看了吧"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117494359151218845",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "那你就不应该在我面前说而是应该找那些打算让自己皮肤更好或者觉得使用激素后可以让自己更像女生的某些含糖顺男。 https://t.co/GILzg8pM2C"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1929798380240465921",
+        "conversation_id": "2117502675483029613",
+        "created_at": "2026-11-03T06:22:33.000Z",
+        "display_text_range": [
+          0,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T07:22:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117502675483029613"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/nanami_mua/sta…",
+              "end": 77,
+              "expanded_url": "https://twitter.com/nanami_mua/status/2117494359151218845",
+              "start": 54,
+              "url": "https://t.co/GILzg8pM2C"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117502675483029613",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "那你就不应该在我面前说而是应该找那些打算让自己皮肤更好或者觉得使用激素后可以让自己更像女生的某些含糖顺男。\n\n因为我在这方面可以说是相当保守，属于是那种有不懂的姐妹问我一些药效情况和具体效果我都要预先说明一大堆防御性言论然后把建议放进里面的，完事了100～200pg/ml和＜50ng/dL的推荐范围认死理，不管谁来说什么都撬不动的那种\n\n至于你接不接受那和我也没关系了，鉴我跨的多了去了，我也从来没有“要求”过谁承认我是一个女生，但你先开的头让我膈应了那我又为什么不能怼回去\n\n正如你自己所说的「她不是我要照顾的人，抱歉」，那其实你同样也不是我需要考虑和在乎的变量，你在我眼里又算什么东西？既然如此，你在零帧起手开团我的时候就应该明白会被我怼回去，一句抱歉就能把先手开团的问题给洗刷掉了？也太不把事当事看了吧"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117494359151218845",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "那你就不应该在我面前说而是应该找那些打算让自己皮肤更好或者觉得使用激素后可以让自己更像女生的某些含糖顺男。 https://t.co/GILzg8pM2C"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1360522586317348865",
+        "conversation_id": "2117489196839612702",
+        "created_at": "2026-11-03T05:49:31.000Z",
+        "display_text_range": [
+          13,
+          57
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T06:49:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117494359151218845"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1929798380240465921",
+              "start": 0,
+              "username": "AacerF59616"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117494359151218845",
+        "in_reply_to_user_id": "1929798380240465921",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 31,
+          "like_count": 2,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117489196839612702",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AacerF59616 抱歉，我一开始的意思是反对娱乐为目的的激素使用，以及我不接受享受男性第一性征的所谓mtf"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-03T07:12:53.000Z",
+        "description": "成为女生：2008.4.15｜167cm 61～64kg BMI 22+｜指派男性 经验女性 性别酷儿｜青春期和成年期性别不一致｜GAHT：2026.7.9｜准家长党｜后室中文写手&基金会中分写手｜戒od 戒自伤 极少见证｜可以叫咱小琳 琳琳 琳酱 琳大王｜“化作余烬，鏖战到底”｜恒星版：@AAcer_Freilyns",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 160,
+                "start": 145,
+                "username": "AAcer_Freilyns"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "GAHT-Eridani.site",
+                "end": 23,
+                "expanded_url": "https://GAHT-Eridani.site",
+                "start": 0,
+                "url": "https://t.co/z5zxiKFL1z"
+              }
+            ]
+          }
+        },
+        "id": "1929798380240465921",
+        "is_identity_verified": false,
+        "location": "金星 伊什塔高地",
+        "most_recent_tweet_id": "2117502675483029613",
+        "name": "🌙艾丝尔娜·芙蕾琳🌙ᴹᴷ⁻ᴱᵐᵇᵉʳ",
+        "pinned_tweet_id": "2115006050722267490",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929798380240465921/1786959116",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113196929442369536/nIhu5qWu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3908,
+          "following_count": 1081,
+          "like_count": 8417,
+          "listed_count": 1,
+          "media_count": 936,
+          "tweet_count": 4561
+        },
+        "url": "https://t.co/z5zxiKFL1z",
+        "username": "AacerF59616",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-02-13T09:34:08.000Z",
+        "description": "这里是帆 小幽灵喵～🩵🩷🤍MtX&Non-Binary(she/they)🍥HRT 2025.1.11/思觉失调💊/经常发癫/偶尔键政/互联网生物/好姐姐 @barutan8964 @Magpieneko/好朋友😺 @YuChengBuChiYu",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 90,
+                "start": 78,
+                "username": "barutan8964"
+              },
+              {
+                "end": 102,
+                "start": 91,
+                "username": "Magpieneko"
+              },
+              {
+                "end": 123,
+                "start": 108,
+                "username": "YuChengBuChiYu"
+              }
+            ]
+          }
+        },
+        "id": "1360522586317348865",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117498031503561032",
+        "name": "Nanameow～",
+        "pinned_tweet_id": "2104863945928618103",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1360522586317348865/1764742642",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004949115835494400/OuSLocac_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1587,
+          "following_count": 547,
+          "like_count": 100785,
+          "listed_count": 8,
+          "media_count": 1032,
+          "tweet_count": 14433
+        },
+        "url": "",
+        "username": "nanami_mua",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

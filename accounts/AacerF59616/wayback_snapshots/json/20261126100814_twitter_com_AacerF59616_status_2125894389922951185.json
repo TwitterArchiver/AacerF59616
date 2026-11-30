@@ -1,0 +1,309 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1929798380240465921",
+    "conversation_id": "2125894389922951185",
+    "created_at": "2026-11-26T10:08:14.000Z",
+    "display_text_range": [
+      0,
+      98
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T11:08:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2125894389922951185"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Hyperglycemia2…",
+          "end": 122,
+          "expanded_url": "https://twitter.com/Hyperglycemia26/status/2125819882784879014",
+          "start": 99,
+          "url": "https://t.co/mRFHd81wML"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125894389922951185",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {},
+      "text": "一开始还以为是谁呢搞半天是沐桃，我就说为什么引用的帖子是“来自一个你已经屏蔽的账号”\n\n评价是想吃流量想疯了，看到岛娘火了然后就去鉴一下然后开始炒作，反正到最后流量没吃到多少还显得自己跟个傻福一样\n\n我最开始B掉它也是因为它很喜欢搁那炒作一些几十年前就争论过而且已经争出结果的话题，哦枣桐也是那样，双区姐妹"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125819882784879014",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "一开始还以为是谁呢搞半天是沐桃，我就说为什么引用的帖子是“来自一个你已经屏蔽的账号”\n\n评价是想吃流量想疯了，看到岛娘火了然后就去鉴一下然后开始炒作，反正到最后流量没吃到多少还显得自己跟个傻福一样 https://t.co/mRFHd81wML"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 341,
+        "media_key": "3_2125819869040111616",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYBt6GaacAAjKWB.jpg",
+        "width": 358
+      },
+      {
+        "height": 339,
+        "media_key": "3_2125819869040197632",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYBt6GabwAAH9Qq.jpg",
+        "width": 460
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1929798380240465921",
+        "conversation_id": "2125894389922951185",
+        "created_at": "2026-11-26T10:08:14.000Z",
+        "display_text_range": [
+          0,
+          98
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T11:08:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125894389922951185"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Hyperglycemia2…",
+              "end": 122,
+              "expanded_url": "https://twitter.com/Hyperglycemia26/status/2125819882784879014",
+              "start": 99,
+              "url": "https://t.co/mRFHd81wML"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125894389922951185",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "一开始还以为是谁呢搞半天是沐桃，我就说为什么引用的帖子是“来自一个你已经屏蔽的账号”\n\n评价是想吃流量想疯了，看到岛娘火了然后就去鉴一下然后开始炒作，反正到最后流量没吃到多少还显得自己跟个傻福一样\n\n我最开始B掉它也是因为它很喜欢搁那炒作一些几十年前就争论过而且已经争出结果的话题，哦枣桐也是那样，双区姐妹"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125819882784879014",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "一开始还以为是谁呢搞半天是沐桃，我就说为什么引用的帖子是“来自一个你已经屏蔽的账号”\n\n评价是想吃流量想疯了，看到岛娘火了然后就去鉴一下然后开始炒作，反正到最后流量没吃到多少还显得自己跟个傻福一样 https://t.co/mRFHd81wML"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125819869040111616",
+            "3_2125819869040197632"
+          ]
+        },
+        "author_id": "1271295081144696833",
+        "conversation_id": "2125819882784879014",
+        "created_at": "2026-11-26T05:12:10.000Z",
+        "display_text_range": [
+          0,
+          73
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T06:12:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125819882784879014"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/McoCBjqphx",
+              "end": 97,
+              "expanded_url": "https://x.com/Hyperglycemia26/status/2125819882784879014/photo/1",
+              "media_key": "3_2125819869040111616",
+              "start": 74,
+              "url": "https://t.co/McoCBjqphx"
+            },
+            {
+              "display_url": "pic.x.com/McoCBjqphx",
+              "end": 97,
+              "expanded_url": "https://x.com/Hyperglycemia26/status/2125819882784879014/photo/2",
+              "media_key": "3_2125819869040197632",
+              "start": 74,
+              "url": "https://t.co/McoCBjqphx"
+            },
+            {
+              "display_url": "x.com/xiey57828/stat…",
+              "end": 121,
+              "expanded_url": "https://twitter.com/xiey57828/status/2125681335859913071",
+              "start": 98,
+              "url": "https://t.co/rEzuYRQ651"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125819882784879014",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125819869040111616"
+          },
+          {
+            "media_key": "3_2125819869040197632"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1015,
+          "like_count": 18,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125681335859913071",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "跨中劳保来了\n二元跨必须要有想死的极致gd，必须一身精神疾病天天要死要活才行吗？\nsrs是可选项不是必须项。\n这种话在我看来，和劳保顺直有的一拼。 https://t.co/McoCBjqphx https://t.co/rEzuYRQ651"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-03T07:12:53.000Z",
+        "description": "成为女生：2008.4.15｜167cm 60kg｜有Y染的女生 男的女孩子 小男女孩｜青春期和成年期性别不一致｜GAHT：2026.7.9｜小家长党｜肇庆第一药娘｜戒od 戒自伤 极少见证｜可以叫咱小琳 琳琳 琳酱 琳大王\n家兔：@AmanomiyaSakuya\n恒星版：@AAcer_Freilyns",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 132,
+                "start": 116,
+                "username": "AmanomiyaSakuya"
+              },
+              {
+                "end": 152,
+                "start": 137,
+                "username": "AAcer_Freilyns"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "GAHT-Eridani.site",
+                "end": 23,
+                "expanded_url": "https://GAHT-Eridani.site",
+                "start": 0,
+                "url": "https://t.co/z5zxiKFdc1"
+              }
+            ]
+          }
+        },
+        "id": "1929798380240465921",
+        "is_identity_verified": false,
+        "location": "金星 伊什塔高地",
+        "most_recent_tweet_id": "2125894389922951185",
+        "name": "🌙艾丝尔娜·芙蕾琳🌙ᴹᴷ⁻ᴱᵐᵇᵉʳ",
+        "pinned_tweet_id": "2115006050722267490",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929798380240465921/1794939997",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113196929442369536/nIhu5qWu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4583,
+          "following_count": 1116,
+          "like_count": 8516,
+          "listed_count": 1,
+          "media_count": 1150,
+          "tweet_count": 5107
+        },
+        "url": "https://t.co/z5zxiKFdc1",
+        "username": "AacerF59616",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-06-12T04:15:49.000Z",
+        "description": "批判性使用雌激素的97年友跨顺男 hrt2023.11.28 117.5kg→65kg→83kg→80kg→74.2kg减肥中。 不踩雷的都会回fo哟 ❤@Hosiren1999 2024.7.8 日本語オッケー👌",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 89,
+                "start": 77,
+                "username": "Hosiren1999"
+              }
+            ]
+          }
+        },
+        "id": "1271295081144696833",
+        "is_identity_verified": false,
+        "location": "宛平南路600号",
+        "most_recent_tweet_id": "2125819882784879014",
+        "name": "Shizumi",
+        "pinned_tweet_id": "2041446729372074207",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1271295081144696833/1728653685",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092587682644033537/g-4ksSPG_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2404,
+          "following_count": 1584,
+          "like_count": 5134,
+          "listed_count": 7,
+          "media_count": 1115,
+          "tweet_count": 4621
+        },
+        "url": "",
+        "username": "Hyperglycemia26",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

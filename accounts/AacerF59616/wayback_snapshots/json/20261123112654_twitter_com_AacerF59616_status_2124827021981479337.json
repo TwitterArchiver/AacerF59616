@@ -1,0 +1,311 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2124825052084600833"
+      ]
+    },
+    "author_id": "1929798380240465921",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "1631434932688920576",
+          "name": "OpenAI"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Artificial Intelligence",
+          "id": "898262889378619392",
+          "name": "Artificial intelligence"
+        }
+      },
+      {
+        "domain": {
+          "description": "for individual and types of technology, e.g., food technology, 3D printing",
+          "id": "165",
+          "name": "Technology"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      },
+      {
+        "domain": {
+          "description": "for individual and types of technology, e.g., food technology, 3D printing",
+          "id": "165",
+          "name": "Technology"
+        },
+        "entity": {
+          "description": "Artificial Intelligence",
+          "id": "898262889378619392",
+          "name": "Artificial intelligence"
+        }
+      }
+    ],
+    "conversation_id": "2124827021981479337",
+    "created_at": "2026-11-23T11:26:54.000Z",
+    "display_text_range": [
+      0,
+      132
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T12:26:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2124827021981479337"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/YgqwIsUxU7",
+          "end": 156,
+          "expanded_url": "https://x.com/AacerF59616/status/2124827021981479337/photo/1",
+          "media_key": "3_2124825052084600833",
+          "start": 133,
+          "url": "https://t.co/YgqwIsUxU7"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124827021981479337",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2124825052084600833"
+      }
+    ],
+    "note_tweet": {
+      "entities": {},
+      "text": "把 OpenAI 这张历代基础模型的对数困惑度曲线汉化并倒置了一下，这样看着直观多了。线越高代表困惑度越低，也就是模型本身的预训练底子越强。注意这里测的是还没加后训练和思维链的纯基座，拼的是硬底子。\n\n简单说下什么是对数困惑度。大模型的底层任务说白了就是预测下一个 Token，困惑度衡量的就是它猜词时有多犹豫，可以理解成平均要在几个等概率的词里纠结。比如上文是“床前明月”，它几乎 100% 确定后面是“光”，困惑度就接近 1，要是觉得有 10 个词概率差不多，困惑度就是 10。数值越低，说明它对语言规律、知识和逻辑吃得越透。\n\n数学上，困惑度是交叉熵损失（Loss）的指数形式，取完对数其实就是测试集 Loss。所以别看图里数值只是从 1 降到 0.75 左右，日常对话很快就能拟合到头，越往下压啃的越是代码、严密推理和前沿数学这种硬骨头。在对数尺度上每压低 0.05，背后都是算力、数据或者架构的巨大提升，基本就对应一次能力质变。\n\n从 2026 年的走势来看，之前天天喊的预训练撞墙算是不攻自破了，因为曲线几乎是垂直拉升。GPT-5.6 Sol 跨过了网络安全专家的线，GPT-6 Astra 到 6.2 Astra 已经能解出千禧年大奖数学难题了，右上角没公开的内部模型更是压到了 0.73 附近，快贴到 0.70 那个未知的问号区了\n\n整张图最有意思的是 2025 年中间那段回撤，事实证明我们之前误会了 GPT-4.5 的能力，它在 2025 年初其实把基座拉高了一大截，几乎已经摸到了能在实际编程中帮忙的门槛。结果后面的 GPT-4.1 和 o3 单论基础模型对比 4.5 甚至是在倒吸牙膏，连后面的 GPT-5、5.1 和 5.2 基座底子都在 4.5 下面。\n\n这基本能看出从 4.1 到 5.2 这一年，OpenAI 把重心放到了成本更低的基座加上高强度后训练和强化学习，靠推理阶段多想一会儿来补预训练规模的回调。单纯拼基座底子的话，一直拖到 2026 年的 GPT-5.3-Codex 和 5.4 才终于追平了当年的 GPT-4.5。\n\n4.5 才是当年大力出奇迹提前亮出来的底牌，而一直到 5.3 之后，预训练这边才算重新拉起来，跟推理两边一起发力。"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "把 OpenAI 这张历代基础模型的对数困惑度曲线汉化并倒置了一下，这样看着直观多了。线越高代表困惑度越低，也就是模型本身的预训练底子越强。注意这里测的是还没加后训练和思维链的纯基座，拼的是硬底子。\n\n简单说下什么是对数困惑度。大模型的底层任务说白了就是预测下一个 https://t.co/YgqwIsUxU7"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1214,
+        "media_key": "3_2124825052084600833",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXzlIIdagAE_15N.jpg",
+        "width": 1936
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124825052084600833"
+          ]
+        },
+        "author_id": "1929798380240465921",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1631434932688920576",
+              "name": "OpenAI"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Artificial Intelligence",
+              "id": "898262889378619392",
+              "name": "Artificial intelligence"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "description": "Artificial Intelligence",
+              "id": "898262889378619392",
+              "name": "Artificial intelligence"
+            }
+          }
+        ],
+        "conversation_id": "2124827021981479337",
+        "created_at": "2026-11-23T11:26:54.000Z",
+        "display_text_range": [
+          0,
+          132
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T12:26:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124827021981479337"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/YgqwIsUxU7",
+              "end": 156,
+              "expanded_url": "https://x.com/AacerF59616/status/2124827021981479337/photo/1",
+              "media_key": "3_2124825052084600833",
+              "start": 133,
+              "url": "https://t.co/YgqwIsUxU7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124827021981479337",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124825052084600833"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "把 OpenAI 这张历代基础模型的对数困惑度曲线汉化并倒置了一下，这样看着直观多了。线越高代表困惑度越低，也就是模型本身的预训练底子越强。注意这里测的是还没加后训练和思维链的纯基座，拼的是硬底子。\n\n简单说下什么是对数困惑度。大模型的底层任务说白了就是预测下一个 Token，困惑度衡量的就是它猜词时有多犹豫，可以理解成平均要在几个等概率的词里纠结。比如上文是“床前明月”，它几乎 100% 确定后面是“光”，困惑度就接近 1，要是觉得有 10 个词概率差不多，困惑度就是 10。数值越低，说明它对语言规律、知识和逻辑吃得越透。\n\n数学上，困惑度是交叉熵损失（Loss）的指数形式，取完对数其实就是测试集 Loss。所以别看图里数值只是从 1 降到 0.75 左右，日常对话很快就能拟合到头，越往下压啃的越是代码、严密推理和前沿数学这种硬骨头。在对数尺度上每压低 0.05，背后都是算力、数据或者架构的巨大提升，基本就对应一次能力质变。\n\n从 2026 年的走势来看，之前天天喊的预训练撞墙算是不攻自破了，因为曲线几乎是垂直拉升。GPT-5.6 Sol 跨过了网络安全专家的线，GPT-6 Astra 到 6.2 Astra 已经能解出千禧年大奖数学难题了，右上角没公开的内部模型更是压到了 0.73 附近，快贴到 0.70 那个未知的问号区了\n\n整张图最有意思的是 2025 年中间那段回撤，事实证明我们之前误会了 GPT-4.5 的能力，它在 2025 年初其实把基座拉高了一大截，几乎已经摸到了能在实际编程中帮忙的门槛。结果后面的 GPT-4.1 和 o3 单论基础模型对比 4.5 甚至是在倒吸牙膏，连后面的 GPT-5、5.1 和 5.2 基座底子都在 4.5 下面。\n\n这基本能看出从 4.1 到 5.2 这一年，OpenAI 把重心放到了成本更低的基座加上高强度后训练和强化学习，靠推理阶段多想一会儿来补预训练规模的回调。单纯拼基座底子的话，一直拖到 2026 年的 GPT-5.3-Codex 和 5.4 才终于追平了当年的 GPT-4.5。\n\n4.5 才是当年大力出奇迹提前亮出来的底牌，而一直到 5.3 之后，预训练这边才算重新拉起来，跟推理两边一起发力。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "把 OpenAI 这张历代基础模型的对数困惑度曲线汉化并倒置了一下，这样看着直观多了。线越高代表困惑度越低，也就是模型本身的预训练底子越强。注意这里测的是还没加后训练和思维链的纯基座，拼的是硬底子。\n\n简单说下什么是对数困惑度。大模型的底层任务说白了就是预测下一个 https://t.co/YgqwIsUxU7"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-03T07:12:53.000Z",
+        "description": "成为女生：2008.4.15｜167cm 60kg｜有Y染的女生 男的女孩子 小男女孩｜青春期和成年期性别不一致｜GAHT：2026.7.9｜小家长党｜肇庆第一药娘｜戒od 戒自伤 极少见证｜可以叫咱小琳 琳琳 琳酱 琳大王\n家兔：@AmanomiyaSakuya\n恒星版：@AAcer_Freilyns",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 132,
+                "start": 116,
+                "username": "AmanomiyaSakuya"
+              },
+              {
+                "end": 152,
+                "start": 137,
+                "username": "AAcer_Freilyns"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "GAHT-Eridani.site",
+                "end": 23,
+                "expanded_url": "https://GAHT-Eridani.site",
+                "start": 0,
+                "url": "https://t.co/z5zxiKFdc1"
+              }
+            ]
+          }
+        },
+        "id": "1929798380240465921",
+        "is_identity_verified": false,
+        "location": "金星 伊什塔高地",
+        "most_recent_tweet_id": "2124827021981479337",
+        "name": "🌙艾丝尔娜·芙蕾琳🌙ᴹᴷ⁻ᴱᵐᵇᵉʳ",
+        "pinned_tweet_id": "2115006050722267490",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929798380240465921/1794939997",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113196929442369536/nIhu5qWu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4521,
+          "following_count": 1106,
+          "like_count": 8500,
+          "listed_count": 2,
+          "media_count": 1133,
+          "tweet_count": 5046
+        },
+        "url": "https://t.co/z5zxiKFdc1",
+        "username": "AacerF59616",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

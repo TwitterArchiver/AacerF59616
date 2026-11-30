@@ -1,0 +1,246 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1929798380240465921",
+    "conversation_id": "2112574657593528400",
+    "created_at": "2026-10-20T16:00:22.000Z",
+    "display_text_range": [
+      0,
+      118
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-20T17:00:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2112574657593528400"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/IIIJohnWiki/st…",
+          "end": 142,
+          "expanded_url": "https://twitter.com/IIIJohnWiki/status/2112513003849765039",
+          "start": 119,
+          "url": "https://t.co/yp4eedtxXM"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112574657593528400",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {},
+      "text": "其实我觉得 Stealth 是很正常的个人选择，她们未必是出于自恨或保守，更多时候是为了自我保护。这属于个人自由的范畴，我们不应该去规定谁为了后来者就必须勇于出柜和抗争。\n\n真正令我高度反感的，是以下这几类人：\n\n第一类是在完成 SRS 后，因为术前没有建立对性别肯定医疗的正确预期而产生心理落差，随后便把所有问题归咎于医疗和性别肯定本身。她们热衷于发布长篇大论去劝退新人，直接导致许多人可能因此错失早期干预的机会。\n\n第二类是盲目强调单线式的性别肯定过程。她们将从 GAHT 到 RLE 到 SRS 再到改证并最终 Stealth 的路径奉为唯一圭臬，完全忽视个体在性别表达和生命经验上的多样性。她们试图用一个固定的容器塞下所有人，一旦遇到塞不下的情况，就直接判定是对方的存在有问题。\n\n第三类则是把 GAHT、RLE、SRS 等性别肯定措施的实现程度与持续时间当成度量衡和个人资历。她们无视个体差异，将自己的片面观点唯一化，并以此居高临下地去审视和评价其他姐妹。\n\n这群人明明已经占据了医疗资源的优势，实现了自己对经验性别的追求，回过头却试图去阻碍其他姐妹。这种过了河就想拆桥的人，有一个算一个都是彻头彻尾的出生，我极端讨厌这些行为。"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112513003849765039",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "其实我觉得 Stealth 是很正常的个人选择，她们未必是出于自恨或保守，更多时候是为了自我保护。这属于个人自由的范畴，我们不应该去规定谁为了后来者就必须勇于出柜和抗争。\n\n真正令我高度反感的，是以下这几类人：\n\n第一类是在完成 SRS https://t.co/yp4eedtxXM"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1929798380240465921",
+        "conversation_id": "2112574657593528400",
+        "created_at": "2026-10-20T16:00:22.000Z",
+        "display_text_range": [
+          0,
+          118
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T17:00:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112574657593528400"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/IIIJohnWiki/st…",
+              "end": 142,
+              "expanded_url": "https://twitter.com/IIIJohnWiki/status/2112513003849765039",
+              "start": 119,
+              "url": "https://t.co/yp4eedtxXM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112574657593528400",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "其实我觉得 Stealth 是很正常的个人选择，她们未必是出于自恨或保守，更多时候是为了自我保护。这属于个人自由的范畴，我们不应该去规定谁为了后来者就必须勇于出柜和抗争。\n\n真正令我高度反感的，是以下这几类人：\n\n第一类是在完成 SRS 后，因为术前没有建立对性别肯定医疗的正确预期而产生心理落差，随后便把所有问题归咎于医疗和性别肯定本身。她们热衷于发布长篇大论去劝退新人，直接导致许多人可能因此错失早期干预的机会。\n\n第二类是盲目强调单线式的性别肯定过程。她们将从 GAHT 到 RLE 到 SRS 再到改证并最终 Stealth 的路径奉为唯一圭臬，完全忽视个体在性别表达和生命经验上的多样性。她们试图用一个固定的容器塞下所有人，一旦遇到塞不下的情况，就直接判定是对方的存在有问题。\n\n第三类则是把 GAHT、RLE、SRS 等性别肯定措施的实现程度与持续时间当成度量衡和个人资历。她们无视个体差异，将自己的片面观点唯一化，并以此居高临下地去审视和评价其他姐妹。\n\n这群人明明已经占据了医疗资源的优势，实现了自己对经验性别的追求，回过头却试图去阻碍其他姐妹。这种过了河就想拆桥的人，有一个算一个都是彻头彻尾的出生，我极端讨厌这些行为。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112513003849765039",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "其实我觉得 Stealth 是很正常的个人选择，她们未必是出于自恨或保守，更多时候是为了自我保护。这属于个人自由的范畴，我们不应该去规定谁为了后来者就必须勇于出柜和抗争。\n\n真正令我高度反感的，是以下这几类人：\n\n第一类是在完成 SRS https://t.co/yp4eedtxXM"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1937451480325455872",
+        "conversation_id": "2112513003849765039",
+        "created_at": "2026-10-20T11:55:23.000Z",
+        "display_text_range": [
+          0,
+          120
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T12:55:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112513003849765039"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/interr_x/statu…",
+              "end": 144,
+              "expanded_url": "https://twitter.com/interr_x/status/2112412271137956174",
+              "start": 121,
+              "url": "https://t.co/1GmoG9Dbhx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112513003849765039",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 818,
+          "like_count": 22,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112412271137956174",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "已术跨尽可能伪装成顺性别，会让跨性别群体更不可见，也让后来者更不敢做自己\n\n如果我在意识到自己是跨性别者时，能经常听到身边人谈论跨性别者，或许就不会在深柜和自恨中挣扎多年，直到不想活了才鼓起勇气做自己\n\n跨性别者的可见度，能让后来者看见希望 https://t.co/1GmoG9Dbhx"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-03T07:12:53.000Z",
+        "description": "成为女生：2008.4.15｜167cm 61～64kg BMI 22+｜指派男性 经验女性 性别酷儿｜青春期和成年期性别不一致｜GAHT：2026.7.9｜准家长党｜后室中文写手&基金会中分写手｜戒od 戒自伤 极少见证｜可以叫咱小琳 琳琳 琳酱 琳大王｜“化作余烬，鏖战到底”｜恒星版：@AAcer_Freilyns",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 160,
+                "start": 145,
+                "username": "AAcer_Freilyns"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+DIuQ66cDwOwyM…",
+                "end": 23,
+                "expanded_url": "https://t.me/+DIuQ66cDwOwyMDZl",
+                "start": 0,
+                "url": "https://t.co/tjXQmF2PY3"
+              }
+            ]
+          }
+        },
+        "id": "1929798380240465921",
+        "is_identity_verified": false,
+        "location": "金星 伊什塔高地",
+        "most_recent_tweet_id": "2112574657593528400",
+        "name": "🌙艾丝尔娜·芙蕾琳🌙ᴹᴷ⁻ᴱᵐᵇᵉʳ",
+        "pinned_tweet_id": "2107414563687903697",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929798380240465921/1786959116",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096454504409669632/Tay42YQX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3706,
+          "following_count": 1069,
+          "like_count": 8315,
+          "listed_count": 1,
+          "media_count": 829,
+          "tweet_count": 4228
+        },
+        "url": "https://t.co/tjXQmF2PY3",
+        "username": "AacerF59616",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-24T10:04:21.000Z",
+        "description": "",
+        "id": "1937451480325455872",
+        "is_identity_verified": false,
+        "location": "TJC",
+        "most_recent_tweet_id": "2112571641196904762",
+        "name": "🍥鱼板木桶饭🍚",
+        "pinned_tweet_id": "1948064539334910301",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1937451480325455872/1787124077",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108564131481886721/LKiSlg0v_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 48,
+          "following_count": 116,
+          "like_count": 1439,
+          "listed_count": 1,
+          "media_count": 20,
+          "tweet_count": 224
+        },
+        "url": "",
+        "username": "IIIJohnWiki",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

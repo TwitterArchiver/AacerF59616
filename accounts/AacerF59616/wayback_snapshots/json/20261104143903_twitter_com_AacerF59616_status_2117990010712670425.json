@@ -1,0 +1,259 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1929798380240465921",
+    "conversation_id": "2117990010712670425",
+    "created_at": "2026-11-04T14:39:03.000Z",
+    "display_text_range": [
+      0,
+      68
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T15:39:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2117990010712670425"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/AmiyaArkCat/st…",
+          "end": 92,
+          "expanded_url": "https://twitter.com/AmiyaArkCat/status/2117970694193688689",
+          "start": 69,
+          "url": "https://t.co/i7xHPQlEYW"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117990010712670425",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117970694193688689",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "那还不如直接让4argon来做，拿6.1sol来进行vibe coding不是说不行而是很容易被它搞红温，真搞过的应该不会有人觉得它好用 https://t.co/i7xHPQlEYW"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1929798380240465921",
+        "conversation_id": "2117990010712670425",
+        "created_at": "2026-11-04T14:39:03.000Z",
+        "display_text_range": [
+          0,
+          68
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T15:39:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117990010712670425"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/AmiyaArkCat/st…",
+              "end": 92,
+              "expanded_url": "https://twitter.com/AmiyaArkCat/status/2117970694193688689",
+              "start": 69,
+              "url": "https://t.co/i7xHPQlEYW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117990010712670425",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117970694193688689",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "那还不如直接让4argon来做，拿6.1sol来进行vibe coding不是说不行而是很容易被它搞红温，真搞过的应该不会有人觉得它好用 https://t.co/i7xHPQlEYW"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2086130299067637761",
+        "conversation_id": "2117970694193688689",
+        "created_at": "2026-11-04T13:22:18.000Z",
+        "display_text_range": [
+          0,
+          63
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T14:22:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117970694193688689"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2117970694193688689",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 87,
+          "like_count": 3,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "话说让codex在每次任务开始时直接操作反重力让gemini4argon给出一套完整的的方案再让gpt6.1sol执行可行吗🤔"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-03T07:12:53.000Z",
+        "description": "成为女生：2008.4.15｜167cm 59～62kg｜指派男性 经验女性 性别酷儿｜青春期和成年期性别不一致｜GAHT：2026.7.9｜小家长党｜后室中文写手&基金会中分写手｜戒od 戒自伤 极少见证｜可以叫咱小琳 琳琳 琳酱 琳大王\n恒星版：@AAcer_Freilyns｜自动版：@AAcerF59617",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 140,
+                "start": 125,
+                "username": "AAcer_Freilyns"
+              },
+              {
+                "end": 157,
+                "start": 145,
+                "username": "AAcerF59617"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "GAHT-Eridani.site",
+                "end": 23,
+                "expanded_url": "https://GAHT-Eridani.site",
+                "start": 0,
+                "url": "https://t.co/z5zxiKFL1z"
+              }
+            ]
+          }
+        },
+        "id": "1929798380240465921",
+        "is_identity_verified": false,
+        "location": "金星 伊什塔高地",
+        "most_recent_tweet_id": "2117990010712670425",
+        "name": "🌙艾丝尔娜·芙蕾琳🌙ᴹᴷ⁻ᴱᵐᵇᵉʳ",
+        "pinned_tweet_id": "2115006050722267490",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929798380240465921/1786959116",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113196929442369536/nIhu5qWu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3921,
+          "following_count": 1085,
+          "like_count": 8432,
+          "listed_count": 1,
+          "media_count": 953,
+          "tweet_count": 4599
+        },
+        "url": "https://t.co/z5zxiKFL1z",
+        "username": "AacerF59616",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-08T16:42:54.000Z",
+        "description": "家人：最好最温柔的风铃姐姐@KanoYumoe\n闺蜜：超级可爱的雪穗姐姐@Yukiho_910\nshe/her║INFP-T║Pansexual🏳️‍🌈\nMTF🍥║LGBTQ+全友好\n追逐的那个她到底是是真实的还是影子呢\n绝对不能忘记的日子：08/27",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 23,
+                "start": 13,
+                "username": "KanoYumoe"
+              },
+              {
+                "end": 47,
+                "start": 36,
+                "username": "Yukiho_910"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/amiyaark01061/…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/amiyaark01061/pt",
+                "start": 0,
+                "url": "https://t.co/btkZjBj0Hb"
+              }
+            ]
+          }
+        },
+        "id": "2086130299067637761",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117986290897719754",
+        "name": "猫猫🍥ark🐱🏳️‍⚧️",
+        "pinned_tweet_id": "2116208850579951632",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2086130299067637761/1792231888",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103720915507044352/80k5dZvl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 812,
+          "following_count": 679,
+          "like_count": 4711,
+          "listed_count": 1,
+          "media_count": 111,
+          "tweet_count": 2723
+        },
+        "url": "https://t.co/btkZjBj0Hb",
+        "username": "AmiyaArkCat",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

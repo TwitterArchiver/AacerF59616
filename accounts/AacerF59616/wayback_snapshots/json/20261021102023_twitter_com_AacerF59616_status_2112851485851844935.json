@@ -1,0 +1,347 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1929798380240465921",
+    "conversation_id": "2112851485851844935",
+    "created_at": "2026-10-21T10:20:23.000Z",
+    "display_text_range": [
+      0,
+      138
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-21T11:18:33.000Z",
+      "edits_remaining": 3,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2112851024486797579",
+      "2112851265562812575",
+      "2112851485851844935"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Nevernessian/s…",
+          "end": 162,
+          "expanded_url": "https://twitter.com/Nevernessian/status/2112841279856087280",
+          "start": 139,
+          "url": "https://t.co/7pn9GjOV70"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112851485851844935",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {},
+      "text": "既然你也说了解决问题的人只想着挑最软的柿子捏，那他们核心图的就是怎么最省事。家长闹的时候靠治你能解决，是因为那时候顺着家长来、把你按下去最省事。可如果你自己也开始闹了，那继续治你就不再是一个能消停的方案了。治你解决不了问题，反而还会闹出新麻烦，对方又怎么可能一点反应都没有呢。\n\n至于说软柿子还是那个软柿子，闹不闹有什么区别，那很简单。谁也不是天生脑门上就写着软柿子三个字，很多时候对方觉得你好拿捏，单纯是因为之前按住你不需要付出代价。你不闹，别人零成本就把事平了；你闹了，至少能让他们知道捏你会比较棘手和麻烦，真要处理的时候自然就得换个掂量方式。\n\n虽然说客观条件确实决定了底气，这没什么好否认的，但也没必要把表现得硬气和难说话全都归结成所谓的青少年幻想，这俩难道存在什么直接关联性吗？那成年人里装硬气的也不见得少啊，怎么又不说了。你要这样说的话，那这样做的成年人其实也算是社会化不足了？还是说你觉得不同年龄段的人做同一种行为，必然带有不同的性质呢？那又为什么会得出这种结论呢，以年龄来进行行为性质划分的理由又是什么。\n\n如果你表现得难缠和不好惹一点，对方就算占着优势，动手前也得算算划不划算、会不会惹一身麻烦，需要考量的东西其实就变多了。要是连这种最基本的确立边界都觉得没用，那遇到事除了直接认栽还能怎么办呢。\n\n当然了，我不是鼓励去医院闹、去和谁谁谁作对，我只是觉得这种一味反对闹事的说法，除了显得你自己一股爹味说教、站在高处散播习得性无助之外没有任何用处，只会显得你像个居高临下的老不死，我言尽于此。"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112841279856087280",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "既然你也说了解决问题的人只想着挑最软的柿子捏，那他们核心图的就是怎么最省事。家长闹的时候靠治你能解决，是因为那时候顺着家长来、把你按下去最省事。可如果你自己也开始闹了，那继续治你就不再是一个能消停的方案了。治你解决不了问题，反而还会闹出新麻烦，对方又怎么可能一点反应都没有呢。 https://t.co/7pn9GjOV70"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1929798380240465921",
+        "conversation_id": "2112851024486797579",
+        "created_at": "2026-10-21T10:18:33.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T11:18:33.000Z",
+          "edits_remaining": 3,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112851024486797579",
+          "2112851265562812575",
+          "2112851485851844935"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Nevernessian/s…",
+              "end": 164,
+              "expanded_url": "https://twitter.com/Nevernessian/status/2112841279856087280",
+              "start": 141,
+              "url": "https://t.co/7pn9GjOV70"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112851024486797579",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "既然你也说了解决问题的人只想着挑最软的柿子捏，那他们核心图的就是怎么最省事。家长闹的时候靠治你能解决，是因为那时候顺着家长来、把你按下去最省事。\n\n可如果你自己也开始闹了，那继续治你就不再是一个能消停的方案了。治你解决不了问题，反而还会闹出新麻烦，对方又怎么可能一点反应都没有呢。\n\n至于说软柿子还是那个软柿子，闹不闹有什么区别，那很简单。谁也不是天生脑门上就写着软柿子三个字，很多时候对方觉得你好拿捏，单纯是因为之前按住你不需要付出代价。\n\n你不闹，别人零成本就把事平了；你闹了，至少能让他们知道捏你会比较棘手和麻烦，真要处理的时候自然就得换个掂量方式。\n\n虽然说客观条件确实决定了底气，这没什么好否认的，但也没必要把表现得硬气和难说话全都归结成所谓的青少年幻想，这俩难道存在什么直接关联性吗？\n\n那成年人里装硬气的也不见得少啊，怎么又不说了。你要这样说的话，那这样做的成年人其实也算是社会化不足了？还是说你觉得不同年龄段的人做同一种行为，必然带有不同的性质呢？那又为什么会得出这种结论呢，以年龄来进行行为性质划分的理由又是什么。\n\n如果你表现得难缠和不好惹一点，对方就算占着优势，动手前也得算算划不划算、会不会惹一身麻烦，需要考量的东西其实就变多了。要是连这种最基本的确立边界都觉得没用，那遇到事除了直接认栽还能怎么办呢。\n\n当然了，我不是鼓励去医院闹、去和谁谁谁作对，我只是觉得这种一味反对闹事的说法，除了显得你自己一股爹味说教、站在高处散播习得性无助之外没有任何用处，只会显得你像个居高临下的老不死。我言尽于此。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112841279856087280",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "既然你也说了解决问题的人只想着挑最软的柿子捏，那他们核心图的就是怎么最省事。家长闹的时候靠治你能解决，是因为那时候顺着家长来、把你按下去最省事。\n\n可如果你自己也开始闹了，那继续治你就不再是一个能消停的方案了。治你解决不了问题，反而还会闹出新麻烦，对方又怎么可能一点反应都没有呢。 https://t.co/7pn9GjOV70"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1929798380240465921",
+        "conversation_id": "2112851265562812575",
+        "created_at": "2026-10-21T10:19:31.000Z",
+        "display_text_range": [
+          0,
+          138
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T11:18:33.000Z",
+          "edits_remaining": 3,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112851024486797579",
+          "2112851265562812575",
+          "2112851485851844935"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Nevernessian/s…",
+              "end": 162,
+              "expanded_url": "https://twitter.com/Nevernessian/status/2112841279856087280",
+              "start": 139,
+              "url": "https://t.co/7pn9GjOV70"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112851265562812575",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "既然你也说了解决问题的人只想着挑最软的柿子捏，那他们核心图的就是怎么最省事。家长闹的时候靠治你能解决，是因为那时候顺着家长来、把你按下去最省事。可如果你自己也开始闹了，那继续治你就不再是一个能消停的方案了。治你解决不了问题，反而还会闹出新麻烦，对方又怎么可能一点反应都没有呢。\n\n至于说软柿子还是那个软柿子，闹不闹有什么区别，那很简单。谁也不是天生脑门上就写着软柿子三个字，很多时候对方觉得你好拿捏，单纯是因为之前按住你不需要付出代价。你不闹，别人零成本就把事平了；你闹了，至少能让他们知道捏你会比较棘手和麻烦，真要处理的时候自然就得换个掂量方式。\n\n虽然说客观条件确实决定了底气，这没什么好否认的，但也没必要把表现得硬气和难说话全都归结成所谓的青少年幻想，这俩难道存在什么直接关联性吗？那成年人里装硬气的也不见得少啊，怎么又不说了。你要这样说的话，那这样做的成年人其实也算是社会化不足了？还是说你觉得不同年龄段的人做同一种行为，必然带有不同的性质呢？那又为什么会得出这种结论呢，以年龄来进行行为性质划分的理由又是什么。\n\n如果你表现得难缠和不好惹一点，对方就算占着优势，动手前也得算算划不划算、会不会惹一身麻烦，需要考量的东西其实就变多了。要是连这种最基本的确立边界都觉得没用，那遇到事除了直接认栽还能怎么办呢。\n\n当然了，我不是鼓励去医院闹、去和谁谁谁作对，我只是觉得这种一味反对闹事的说法，除了显得你自己一股爹味说教、站在高处散播习得性无助之外没有任何用处，只会显得你像个居高临下的老不死。我言尽于此。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112841279856087280",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "既然你也说了解决问题的人只想着挑最软的柿子捏，那他们核心图的就是怎么最省事。家长闹的时候靠治你能解决，是因为那时候顺着家长来、把你按下去最省事。可如果你自己也开始闹了，那继续治你就不再是一个能消停的方案了。治你解决不了问题，反而还会闹出新麻烦，对方又怎么可能一点反应都没有呢。 https://t.co/7pn9GjOV70"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1929798380240465921",
+        "conversation_id": "2112851485851844935",
+        "created_at": "2026-10-21T10:20:23.000Z",
+        "display_text_range": [
+          0,
+          138
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T11:18:33.000Z",
+          "edits_remaining": 3,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112851024486797579",
+          "2112851265562812575",
+          "2112851485851844935"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Nevernessian/s…",
+              "end": 162,
+              "expanded_url": "https://twitter.com/Nevernessian/status/2112841279856087280",
+              "start": 139,
+              "url": "https://t.co/7pn9GjOV70"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112851485851844935",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "既然你也说了解决问题的人只想着挑最软的柿子捏，那他们核心图的就是怎么最省事。家长闹的时候靠治你能解决，是因为那时候顺着家长来、把你按下去最省事。可如果你自己也开始闹了，那继续治你就不再是一个能消停的方案了。治你解决不了问题，反而还会闹出新麻烦，对方又怎么可能一点反应都没有呢。\n\n至于说软柿子还是那个软柿子，闹不闹有什么区别，那很简单。谁也不是天生脑门上就写着软柿子三个字，很多时候对方觉得你好拿捏，单纯是因为之前按住你不需要付出代价。你不闹，别人零成本就把事平了；你闹了，至少能让他们知道捏你会比较棘手和麻烦，真要处理的时候自然就得换个掂量方式。\n\n虽然说客观条件确实决定了底气，这没什么好否认的，但也没必要把表现得硬气和难说话全都归结成所谓的青少年幻想，这俩难道存在什么直接关联性吗？那成年人里装硬气的也不见得少啊，怎么又不说了。你要这样说的话，那这样做的成年人其实也算是社会化不足了？还是说你觉得不同年龄段的人做同一种行为，必然带有不同的性质呢？那又为什么会得出这种结论呢，以年龄来进行行为性质划分的理由又是什么。\n\n如果你表现得难缠和不好惹一点，对方就算占着优势，动手前也得算算划不划算、会不会惹一身麻烦，需要考量的东西其实就变多了。要是连这种最基本的确立边界都觉得没用，那遇到事除了直接认栽还能怎么办呢。\n\n当然了，我不是鼓励去医院闹、去和谁谁谁作对，我只是觉得这种一味反对闹事的说法，除了显得你自己一股爹味说教、站在高处散播习得性无助之外没有任何用处，只会显得你像个居高临下的老不死，我言尽于此。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112841279856087280",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "既然你也说了解决问题的人只想着挑最软的柿子捏，那他们核心图的就是怎么最省事。家长闹的时候靠治你能解决，是因为那时候顺着家长来、把你按下去最省事。可如果你自己也开始闹了，那继续治你就不再是一个能消停的方案了。治你解决不了问题，反而还会闹出新麻烦，对方又怎么可能一点反应都没有呢。 https://t.co/7pn9GjOV70"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "906829343480938496",
+        "conversation_id": "2112841279856087280",
+        "created_at": "2026-10-21T09:39:50.000Z",
+        "display_text_range": [
+          0,
+          137
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T10:39:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112841279856087280"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2112841279856087280",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 205,
+          "like_count": 4,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "想起来可能需要再解释一个问题：为什么家长闹就管用，跨儿闹就不管用呢？因为需要解决“闹”的对方关心的不是满足闹事者的需求，而是在所有解决方案里挑一个最软的柿子捏，那么最软的柿子是谁呢？家长闹的结果已经给过你很明确的答案了。既然家长闹靠治你解决了，那你闹凭什么不能靠治你解决呢？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-03T07:12:53.000Z",
+        "description": "成为女生：2008.4.15｜167cm 61～64kg BMI 22+｜指派男性 经验女性 性别酷儿｜青春期和成年期性别不一致｜GAHT：2026.7.9｜准家长党｜后室中文写手&基金会中分写手｜戒od 戒自伤 极少见证｜可以叫咱小琳 琳琳 琳酱 琳大王｜“化作余烬，鏖战到底”｜恒星版：@AAcer_Freilyns",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 160,
+                "start": 145,
+                "username": "AAcer_Freilyns"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+DIuQ66cDwOwyM…",
+                "end": 23,
+                "expanded_url": "https://t.me/+DIuQ66cDwOwyMDZl",
+                "start": 0,
+                "url": "https://t.co/tjXQmF2PY3"
+              }
+            ]
+          }
+        },
+        "id": "1929798380240465921",
+        "is_identity_verified": false,
+        "location": "金星 伊什塔高地",
+        "most_recent_tweet_id": "2112851485851844935",
+        "name": "🌙艾丝尔娜·芙蕾琳🌙ᴹᴷ⁻ᴱᵐᵇᵉʳ",
+        "pinned_tweet_id": "2107414563687903697",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929798380240465921/1786959116",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096454504409669632/Tay42YQX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3710,
+          "following_count": 1071,
+          "like_count": 8317,
+          "listed_count": 1,
+          "media_count": 837,
+          "tweet_count": 4254
+        },
+        "url": "https://t.co/tjXQmF2PY3",
+        "username": "AacerF59616",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-09-10T10:38:58.000Z",
+        "description": "穷打工的👩‍💼不善良😈所以也不怎么焦虑🤷‍♀️没有社群联系🙅‍♀️性冷淡😐相关专业出身但不会coding⌨️掌勺但不懂美食🍚前电务但不懂铁路🚆更不懂民航✈️不懂数学🔢不懂语言学🔡不懂军武🔫也不会拍照📷不懂穿搭👗裤子比裙子多👖但是mtf🤔\n@nevernessian@m.cmx.im",
+        "id": "906829343480938496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112841724427178170",
+        "name": "魏淑淑淑芬芬芬",
+        "pinned_tweet_id": "2100500150196261299",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/906829343480938496/1510981599",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1486710720834117636/8z2GHsnQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2895,
+          "following_count": 95,
+          "like_count": 6658,
+          "listed_count": 7,
+          "media_count": 1044,
+          "tweet_count": 7867
+        },
+        "url": "",
+        "username": "Nevernessian",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,243 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2112593228059013120"
+      ]
+    },
+    "author_id": "1929798380240465921",
+    "conversation_id": "2112593500944646293",
+    "created_at": "2026-10-20T17:15:15.000Z",
+    "display_text_range": [
+      0,
+      39
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-20T18:14:30.000Z",
+      "edits_remaining": 4,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2112593310946853055",
+      "2112593500944646293"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/CxJfyLrFEw",
+          "end": 63,
+          "expanded_url": "https://x.com/AacerF59616/status/2112593500944646293/photo/1",
+          "media_key": "3_2112593228059013120",
+          "start": 40,
+          "url": "https://t.co/CxJfyLrFEw"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112593500944646293",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2112593228059013120"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "GAHT-Eridani的一个拓展更新——灵动副岛，可能会在过两天慢慢更新完善 https://t.co/CxJfyLrFEw"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 255,
+        "media_key": "3_2112593228059013120",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVFwWRFacAAIS5O.jpg",
+        "width": 1149
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112593228059013120"
+          ]
+        },
+        "author_id": "1929798380240465921",
+        "conversation_id": "2112593310946853055",
+        "created_at": "2026-10-20T17:14:30.000Z",
+        "display_text_range": [
+          0,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T18:14:30.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112593310946853055",
+          "2112593500944646293"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/YYulIW1PDe",
+              "end": 42,
+              "expanded_url": "https://x.com/AacerF59616/status/2112593310946853055/photo/1",
+              "media_key": "3_2112593228059013120",
+              "start": 19,
+              "url": "https://t.co/YYulIW1PDe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112593310946853055",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112593228059013120"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "灵动副岛，可能会在过两天慢慢更新完善 https://t.co/YYulIW1PDe"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112593228059013120"
+          ]
+        },
+        "author_id": "1929798380240465921",
+        "conversation_id": "2112593500944646293",
+        "created_at": "2026-10-20T17:15:15.000Z",
+        "display_text_range": [
+          0,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T18:14:30.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112593310946853055",
+          "2112593500944646293"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/CxJfyLrFEw",
+              "end": 63,
+              "expanded_url": "https://x.com/AacerF59616/status/2112593500944646293/photo/1",
+              "media_key": "3_2112593228059013120",
+              "start": 40,
+              "url": "https://t.co/CxJfyLrFEw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112593500944646293",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112593228059013120"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "GAHT-Eridani的一个拓展更新——灵动副岛，可能会在过两天慢慢更新完善 https://t.co/CxJfyLrFEw"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-03T07:12:53.000Z",
+        "description": "成为女生：2008.4.15｜167cm 61～64kg BMI 22+｜指派男性 经验女性 性别酷儿｜青春期和成年期性别不一致｜GAHT：2026.7.9｜准家长党｜后室中文写手&基金会中分写手｜戒od 戒自伤 极少见证｜可以叫咱小琳 琳琳 琳酱 琳大王｜“化作余烬，鏖战到底”｜恒星版：@AAcer_Freilyns",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 160,
+                "start": 145,
+                "username": "AAcer_Freilyns"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+DIuQ66cDwOwyM…",
+                "end": 23,
+                "expanded_url": "https://t.me/+DIuQ66cDwOwyMDZl",
+                "start": 0,
+                "url": "https://t.co/tjXQmF2PY3"
+              }
+            ]
+          }
+        },
+        "id": "1929798380240465921",
+        "is_identity_verified": false,
+        "location": "金星 伊什塔高地",
+        "most_recent_tweet_id": "2112593500944646293",
+        "name": "🌙艾丝尔娜·芙蕾琳🌙ᴹᴷ⁻ᴱᵐᵇᵉʳ",
+        "pinned_tweet_id": "2107414563687903697",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929798380240465921/1786959116",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096454504409669632/Tay42YQX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3707,
+          "following_count": 1069,
+          "like_count": 8315,
+          "listed_count": 1,
+          "media_count": 831,
+          "tweet_count": 4234
+        },
+        "url": "https://t.co/tjXQmF2PY3",
+        "username": "AacerF59616",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

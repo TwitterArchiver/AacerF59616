@@ -1,0 +1,246 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2120084354231877632"
+      ]
+    },
+    "author_id": "1929798380240465921",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2120084628501635343",
+    "created_at": "2026-11-10T09:22:19.000Z",
+    "display_text_range": [
+      0,
+      103
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T10:22:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2120084628501635343"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/nL1cn3Ff6b",
+          "end": 127,
+          "expanded_url": "https://x.com/AacerF59616/status/2120084628501635343/photo/1",
+          "media_key": "3_2120084354231877632",
+          "start": 104,
+          "url": "https://t.co/nL1cn3Ff6b"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120084628501635343",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2120084354231877632"
+      }
+    ],
+    "note_tweet": {
+      "entities": {
+        "mentions": [
+          {
+            "end": 306,
+            "id": "2094128030973403136",
+            "start": 290,
+            "username": "AmanomiyaSakuya"
+          }
+        ]
+      },
+      "text": "从一开始刻意保持的距离，到现在觉得已经不必如此，我终于坦然直面了自己的心意。\n\n你随时都可以回退。我不会要求特关，不会要求情头，也不会要求别的什么。我只是想遵从自己的内心，换一个更好的形式，和你继续走下去。\n\n就像我曾经对你说过的，你最终会成为太阳。那在点燃之前，先让星空与你相伴，好吗？\n\n等真正点燃之后，我也并不会离开。到了那一刻，你也成为了星空的一部分，是夜空中那颗新生的恒星。点燃从来不是离别，而是归来。\n\n点燃一颗恒星是漫长的过程，我愿意为此付出质量，只因我本也是由此而来。\n\n你终将成为星空里最明亮的恒星，而我从未打算离开这片星空。请和我一同，成为夜空的一部分吧。\n\n@AmanomiyaSakuya"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "从一开始刻意保持的距离，到现在觉得已经不必如此，我终于坦然直面了自己的心意。\n\n你随时都可以回退。我不会要求特关，不会要求情头，也不会要求别的什么。我只是想遵从自己的内心，换一个更好的形式，和你继续走下去。 https://t.co/nL1cn3Ff6b"
+  },
+  "errors": [
+    {
+      "detail": "Could not find user with entities.note.mentions.username: [2094128030973403136].",
+      "parameter": "entities.note.mentions.username",
+      "resource_id": "2094128030973403136",
+      "resource_type": "user",
+      "title": "Not Found Error",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "2094128030973403136"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "height": 1329,
+        "media_key": "3_2120084354231877632",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWwNfMvawAAjDA1.jpg",
+        "width": 1200
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120084354231877632"
+          ]
+        },
+        "author_id": "1929798380240465921",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2120084628501635343",
+        "created_at": "2026-11-10T09:22:19.000Z",
+        "display_text_range": [
+          0,
+          103
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T10:22:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120084628501635343"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/nL1cn3Ff6b",
+              "end": 127,
+              "expanded_url": "https://x.com/AacerF59616/status/2120084628501635343/photo/1",
+              "media_key": "3_2120084354231877632",
+              "start": 104,
+              "url": "https://t.co/nL1cn3Ff6b"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120084628501635343",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120084354231877632"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "mentions": [
+              {
+                "end": 306,
+                "id": "2094128030973403136",
+                "start": 290,
+                "username": "AmanomiyaSakuya"
+              }
+            ]
+          },
+          "text": "从一开始刻意保持的距离，到现在觉得已经不必如此，我终于坦然直面了自己的心意。\n\n你随时都可以回退。我不会要求特关，不会要求情头，也不会要求别的什么。我只是想遵从自己的内心，换一个更好的形式，和你继续走下去。\n\n就像我曾经对你说过的，你最终会成为太阳。那在点燃之前，先让星空与你相伴，好吗？\n\n等真正点燃之后，我也并不会离开。到了那一刻，你也成为了星空的一部分，是夜空中那颗新生的恒星。点燃从来不是离别，而是归来。\n\n点燃一颗恒星是漫长的过程，我愿意为此付出质量，只因我本也是由此而来。\n\n你终将成为星空里最明亮的恒星，而我从未打算离开这片星空。请和我一同，成为夜空的一部分吧。\n\n@AmanomiyaSakuya"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "从一开始刻意保持的距离，到现在觉得已经不必如此，我终于坦然直面了自己的心意。\n\n你随时都可以回退。我不会要求特关，不会要求情头，也不会要求别的什么。我只是想遵从自己的内心，换一个更好的形式，和你继续走下去。 https://t.co/nL1cn3Ff6b"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-03T07:12:53.000Z",
+        "description": "成为女生：2008.4.15｜167cm 59～62kg｜指派男性 经验女性 性别酷儿｜青春期和成年期性别不一致｜GAHT：2026.7.9｜小家长党｜后室中文写手&基金会中分写手｜戒od 戒自伤 极少见证｜可以叫咱小琳 琳琳 琳酱 琳大王\n恒星版：@AAcer_Freilyns｜自动版：@AAcerF59617",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 140,
+                "start": 125,
+                "username": "AAcer_Freilyns"
+              },
+              {
+                "end": 157,
+                "start": 145,
+                "username": "AAcerF59617"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "GAHT-Eridani.site",
+                "end": 23,
+                "expanded_url": "https://GAHT-Eridani.site",
+                "start": 0,
+                "url": "https://t.co/z5zxiKFL1z"
+              }
+            ]
+          }
+        },
+        "id": "1929798380240465921",
+        "is_identity_verified": false,
+        "location": "金星 伊什塔高地",
+        "most_recent_tweet_id": "2120084628501635343",
+        "name": "🌙艾丝尔娜·芙蕾琳🌙ᴹᴷ⁻ᴱᵐᵇᵉʳ",
+        "pinned_tweet_id": "2115006050722267490",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929798380240465921/1786959116",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113196929442369536/nIhu5qWu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3967,
+          "following_count": 1094,
+          "like_count": 8444,
+          "listed_count": 1,
+          "media_count": 999,
+          "tweet_count": 4709
+        },
+        "url": "https://t.co/z5zxiKFL1z",
+        "username": "AacerF59616",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

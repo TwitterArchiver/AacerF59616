@@ -1,0 +1,327 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2118599813768126464",
+        "3_2118599813751349249",
+        "3_2118599813805887489"
+      ]
+    },
+    "author_id": "1929798380240465921",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1237004504219828224",
+          "name": "Computer hardware"
+        }
+      }
+    ],
+    "conversation_id": "2118599945242759649",
+    "created_at": "2026-11-06T07:02:43.000Z",
+    "display_text_range": [
+      0,
+      155
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T08:02:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2118599945242759649"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/4B2cnkmSb4",
+          "end": 179,
+          "expanded_url": "https://x.com/AacerF59616/status/2118599945242759649/photo/1",
+          "media_key": "3_2118599813768126464",
+          "start": 156,
+          "url": "https://t.co/4B2cnkmSb4"
+        },
+        {
+          "display_url": "pic.x.com/4B2cnkmSb4",
+          "end": 179,
+          "expanded_url": "https://x.com/AacerF59616/status/2118599945242759649/photo/1",
+          "media_key": "3_2118599813751349249",
+          "start": 156,
+          "url": "https://t.co/4B2cnkmSb4"
+        },
+        {
+          "display_url": "pic.x.com/4B2cnkmSb4",
+          "end": 179,
+          "expanded_url": "https://x.com/AacerF59616/status/2118599945242759649/photo/1",
+          "media_key": "3_2118599813805887489",
+          "start": 156,
+          "url": "https://t.co/4B2cnkmSb4"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118599945242759649",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2118599813768126464"
+      },
+      {
+        "media_key": "3_2118599813751349249"
+      },
+      {
+        "media_key": "3_2118599813805887489"
+      }
+    ],
+    "note_tweet": {
+      "entities": {},
+      "text": "今年旗舰芯片横评一出来，骁龙 8 Elite Extreme Gen 6，也就是 8 EE6，直接被推上了风口浪尖。\n\n很多人都在问它到底翻车在哪？先直接给结论：\n\n8 EE6 的问题，集中在部分 CPU 频段能效倒退、高压重载游戏拉胯，以及同频测试波动大得离谱。但它并不是所有性能指标和所有游戏都在全面倒退。\n\n为什么这颗芯片极限跑分看着不低，实际体验却容易崩？这得先分清四个平时很容易混着说的概念：\n\n同频性能\n就像两个人用同样的步频走路，看谁一步跨得更远，拼的是架构本身的硬效率。\n\n峰值性能\n是不管喝多少水、喘多大气，把步频拉到极限，看全力冲刺能跑多快。\n\n能效\n是看花同样的电量能干多少活，或者干同样的活谁更省电，直接决定手机日常烫不烫。\n\n整机功耗\n则是手机跑起来之后，把芯片、屏幕、内存和主板损耗全算上，整台机器一共吃掉多少电。\n\n把这四个概念拆开，8 EE6 的处境就很好懂了。\n\n它靠冲上 5.0GHz 的超高主频撑住了极限峰值跑分，但中核实测同频性能比上一代 8E5 倒退了约 11%，超大核在中频段的能效也在往回退。说白了就是架构底子效率降了，到了中高负载就得靠多砸电来硬撑。\n\n架构效率一降，进到高压游戏里就彻底藏不住了。\n\n看统一渲染分辨率下的零售机实测，拿这代安卓阵营能效很顶的天玑 9600 Pro，和表现较好的 8 EE6 机型 A 放一起比：\n\n明日方舟：终末地 1036P 武陵城跑图\n天玑 9600 Pro：平均 58.7 帧，整机功耗 6.8W，折算 8.63 FPS/W\n8 EE6 机型 A：平均 54.6 帧，整机功耗 7.0W，折算 7.80 FPS/W\n\n鸣潮 732P 玄方城摩托跑图\n天玑 9600 Pro：平均 56.5 帧，整机功耗 5.9W，折算 9.58 FPS/W\n8 EE6 机型 A：平均 53.6 帧，整机功耗 7.0W，折算 7.66 FPS/W\n\n在这两款高压游戏里，8 EE6 整机功耗都顶到 7W 了，帧率反而还慢了一截。原资料只提到这两项比前代 8E5 退步，并在鸣潮里顺带记录了 8E5 是 6.7W，没给全两款游戏的 8E5 帧率和功耗，这里就不硬算具体的代际跌幅了。\n\n那 8 EE6 是所有游戏都拉了吗？也不是，原神就是个反例。\n\n原神 770P 须弥城跑图 60 帧上限\n天玑 9600 Pro：平均 59.9 帧，整机功耗 3.3W，折算 18.15 FPS/W\n8 EE6 机型 A：平均 59.9 帧，整机功耗 3.7W，折算 16.19 FPS/W\n\n资料里明确提到，8 EE6 在原神这一项上比前代 8E5 是有所改善的。\n\n不过游戏实测里还有个很扎眼的现象：同为 8 EE6 的另一台零售机 B，在终末地掉到了 49.3 帧、功耗 7.1W，在鸣潮掉到了 48.5 帧、功耗 7.0W，比机型 A 低了足足 5 帧以上。\n\n评测方的分析认为，这是部分手机厂商为了掩盖高功耗，把电压曲线下调得太激进，碰上体质偏弱的芯片就容易降频，甚至在高负载下黑屏死机。但话得说严谨，两台不同型号的手机之间，本身就有散热堆料、温控墙和固件调度的差异，单凭两台机型的帧率差，并不能单独证明唯一原因就是芯片体质。\n\n好端端的一代旗舰，底层到底改出了什么毛病？这里咱们把实测看到的现象、评测方的机制分析，以及还没定论的推测分开看：\n\n第一，TLB 地址转译缓存异常\n\nCPU 每次去内存读写数据，都得先把虚拟地址翻译成物理地址。TLB 就是放在手边记近道的小抄本，小抄上查不到，就得去翻慢得多的主内存页表。\n\n实测现象是：在微基准测试里，8 EE6 免查页表的覆盖范围，从上代 8E5 的 16 至 32 MB 暴跌到了约 1 MB，查一次表耗时 77ns，L2 TLB 命中延迟也从 13.4ns 恶化到了 20.0ns，慢了 49%。反映到 SPEC 跑分上，777 子项查表次数暴增 10 倍，709 子项同频跑分更是跟着内存页状态剧烈摇摆，波动高达 74%。\n\n这里得先澄清一个误区，测试里的约 1 MB 只是特定微基准下的免查表窗口，绝对不代表所有程序只要超过 1 MB 就会变慢。\n\n按评测方的机制分析，根源是 8 EE6 改用了 32KB 八页合并 TLB，但合页条件太苛刻，导致同一个区块里的连续页面反而互相挤占，像终末地这种采用紧凑连续内存布局的游戏受影响最深。至于高通是不是为了强行迎合未来安卓 16KB 页表才改成这样，目前还只是待验证的推测。\n\n第二，全核共享 L2 与供电联动\n\n实测现象是：当中核高强度干活时，旁边明明空载休息的超大核，会凭空多出 50mW 到 700mW 的额外耗电。\n\n评测方排查出的机制分析是，8 EE6 取消了各自独立的 L2 缓存，改成了全核共享 L2，却把共享 L2 和超大核绑在了同一套时钟与电源轨上。中核一旦发力拉高 L2 频率，就会把正在休眠的超大核强行唤醒跟着白耗电；可中核要是不拉高 L2，自己的访存延迟又会飙升。\n\n第三，系统内存函数路径问题\n\n在安卓的 Bionic C 标准库里，针对 Oryon 架构写的内存优化分支，判断条件设成了 variant 大于或等于 1，结果 8 EE6 超大核的硬件标识偏偏是 variant 0。\n\n暗号没对上，系统就没走这个专属分支，退回去走了通用路径。不过这只是个别标准库函数路径没命中，不能夸大成全部系统优化都失效了。"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "今年旗舰芯片横评一出来，骁龙 8 Elite Extreme Gen 6，也就是 8 EE6，直接被推上了风口浪尖。\n\n很多人都在问它到底翻车在哪？先直接给结论：\n\n8 EE6 的问题，集中在部分 CPU 频段能效倒退、高压重载游戏拉胯，以及同频测试波动大得离谱。但它并不是所有性能指标和所有游戏都在全面倒退。 https://t.co/4B2cnkmSb4"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2118599813768126464",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWbHTkjboAA1FJK.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2118599813751349249",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWbHTkfboAElnnQ.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2118599813805887489",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWbHTksb0AEQVXJ.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118599813768126464",
+            "3_2118599813751349249",
+            "3_2118599813805887489"
+          ]
+        },
+        "author_id": "1929798380240465921",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1237004504219828224",
+              "name": "Computer hardware"
+            }
+          }
+        ],
+        "conversation_id": "2118599945242759649",
+        "created_at": "2026-11-06T07:02:43.000Z",
+        "display_text_range": [
+          0,
+          155
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T08:02:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118599945242759649"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/4B2cnkmSb4",
+              "end": 179,
+              "expanded_url": "https://x.com/AacerF59616/status/2118599945242759649/photo/1",
+              "media_key": "3_2118599813768126464",
+              "start": 156,
+              "url": "https://t.co/4B2cnkmSb4"
+            },
+            {
+              "display_url": "pic.x.com/4B2cnkmSb4",
+              "end": 179,
+              "expanded_url": "https://x.com/AacerF59616/status/2118599945242759649/photo/1",
+              "media_key": "3_2118599813751349249",
+              "start": 156,
+              "url": "https://t.co/4B2cnkmSb4"
+            },
+            {
+              "display_url": "pic.x.com/4B2cnkmSb4",
+              "end": 179,
+              "expanded_url": "https://x.com/AacerF59616/status/2118599945242759649/photo/1",
+              "media_key": "3_2118599813805887489",
+              "start": 156,
+              "url": "https://t.co/4B2cnkmSb4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118599945242759649",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2118599813768126464"
+          },
+          {
+            "media_key": "3_2118599813751349249"
+          },
+          {
+            "media_key": "3_2118599813805887489"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "今年旗舰芯片横评一出来，骁龙 8 Elite Extreme Gen 6，也就是 8 EE6，直接被推上了风口浪尖。\n\n很多人都在问它到底翻车在哪？先直接给结论：\n\n8 EE6 的问题，集中在部分 CPU 频段能效倒退、高压重载游戏拉胯，以及同频测试波动大得离谱。但它并不是所有性能指标和所有游戏都在全面倒退。\n\n为什么这颗芯片极限跑分看着不低，实际体验却容易崩？这得先分清四个平时很容易混着说的概念：\n\n同频性能\n就像两个人用同样的步频走路，看谁一步跨得更远，拼的是架构本身的硬效率。\n\n峰值性能\n是不管喝多少水、喘多大气，把步频拉到极限，看全力冲刺能跑多快。\n\n能效\n是看花同样的电量能干多少活，或者干同样的活谁更省电，直接决定手机日常烫不烫。\n\n整机功耗\n则是手机跑起来之后，把芯片、屏幕、内存和主板损耗全算上，整台机器一共吃掉多少电。\n\n把这四个概念拆开，8 EE6 的处境就很好懂了。\n\n它靠冲上 5.0GHz 的超高主频撑住了极限峰值跑分，但中核实测同频性能比上一代 8E5 倒退了约 11%，超大核在中频段的能效也在往回退。说白了就是架构底子效率降了，到了中高负载就得靠多砸电来硬撑。\n\n架构效率一降，进到高压游戏里就彻底藏不住了。\n\n看统一渲染分辨率下的零售机实测，拿这代安卓阵营能效很顶的天玑 9600 Pro，和表现较好的 8 EE6 机型 A 放一起比：\n\n明日方舟：终末地 1036P 武陵城跑图\n天玑 9600 Pro：平均 58.7 帧，整机功耗 6.8W，折算 8.63 FPS/W\n8 EE6 机型 A：平均 54.6 帧，整机功耗 7.0W，折算 7.80 FPS/W\n\n鸣潮 732P 玄方城摩托跑图\n天玑 9600 Pro：平均 56.5 帧，整机功耗 5.9W，折算 9.58 FPS/W\n8 EE6 机型 A：平均 53.6 帧，整机功耗 7.0W，折算 7.66 FPS/W\n\n在这两款高压游戏里，8 EE6 整机功耗都顶到 7W 了，帧率反而还慢了一截。原资料只提到这两项比前代 8E5 退步，并在鸣潮里顺带记录了 8E5 是 6.7W，没给全两款游戏的 8E5 帧率和功耗，这里就不硬算具体的代际跌幅了。\n\n那 8 EE6 是所有游戏都拉了吗？也不是，原神就是个反例。\n\n原神 770P 须弥城跑图 60 帧上限\n天玑 9600 Pro：平均 59.9 帧，整机功耗 3.3W，折算 18.15 FPS/W\n8 EE6 机型 A：平均 59.9 帧，整机功耗 3.7W，折算 16.19 FPS/W\n\n资料里明确提到，8 EE6 在原神这一项上比前代 8E5 是有所改善的。\n\n不过游戏实测里还有个很扎眼的现象：同为 8 EE6 的另一台零售机 B，在终末地掉到了 49.3 帧、功耗 7.1W，在鸣潮掉到了 48.5 帧、功耗 7.0W，比机型 A 低了足足 5 帧以上。\n\n评测方的分析认为，这是部分手机厂商为了掩盖高功耗，把电压曲线下调得太激进，碰上体质偏弱的芯片就容易降频，甚至在高负载下黑屏死机。但话得说严谨，两台不同型号的手机之间，本身就有散热堆料、温控墙和固件调度的差异，单凭两台机型的帧率差，并不能单独证明唯一原因就是芯片体质。\n\n好端端的一代旗舰，底层到底改出了什么毛病？这里咱们把实测看到的现象、评测方的机制分析，以及还没定论的推测分开看：\n\n第一，TLB 地址转译缓存异常\n\nCPU 每次去内存读写数据，都得先把虚拟地址翻译成物理地址。TLB 就是放在手边记近道的小抄本，小抄上查不到，就得去翻慢得多的主内存页表。\n\n实测现象是：在微基准测试里，8 EE6 免查页表的覆盖范围，从上代 8E5 的 16 至 32 MB 暴跌到了约 1 MB，查一次表耗时 77ns，L2 TLB 命中延迟也从 13.4ns 恶化到了 20.0ns，慢了 49%。反映到 SPEC 跑分上，777 子项查表次数暴增 10 倍，709 子项同频跑分更是跟着内存页状态剧烈摇摆，波动高达 74%。\n\n这里得先澄清一个误区，测试里的约 1 MB 只是特定微基准下的免查表窗口，绝对不代表所有程序只要超过 1 MB 就会变慢。\n\n按评测方的机制分析，根源是 8 EE6 改用了 32KB 八页合并 TLB，但合页条件太苛刻，导致同一个区块里的连续页面反而互相挤占，像终末地这种采用紧凑连续内存布局的游戏受影响最深。至于高通是不是为了强行迎合未来安卓 16KB 页表才改成这样，目前还只是待验证的推测。\n\n第二，全核共享 L2 与供电联动\n\n实测现象是：当中核高强度干活时，旁边明明空载休息的超大核，会凭空多出 50mW 到 700mW 的额外耗电。\n\n评测方排查出的机制分析是，8 EE6 取消了各自独立的 L2 缓存，改成了全核共享 L2，却把共享 L2 和超大核绑在了同一套时钟与电源轨上。中核一旦发力拉高 L2 频率，就会把正在休眠的超大核强行唤醒跟着白耗电；可中核要是不拉高 L2，自己的访存延迟又会飙升。\n\n第三，系统内存函数路径问题\n\n在安卓的 Bionic C 标准库里，针对 Oryon 架构写的内存优化分支，判断条件设成了 variant 大于或等于 1，结果 8 EE6 超大核的硬件标识偏偏是 variant 0。\n\n暗号没对上，系统就没走这个专属分支，退回去走了通用路径。不过这只是个别标准库函数路径没命中，不能夸大成全部系统优化都失效了。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "今年旗舰芯片横评一出来，骁龙 8 Elite Extreme Gen 6，也就是 8 EE6，直接被推上了风口浪尖。\n\n很多人都在问它到底翻车在哪？先直接给结论：\n\n8 EE6 的问题，集中在部分 CPU 频段能效倒退、高压重载游戏拉胯，以及同频测试波动大得离谱。但它并不是所有性能指标和所有游戏都在全面倒退。 https://t.co/4B2cnkmSb4"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-03T07:12:53.000Z",
+        "description": "成为女生：2008.4.15｜167cm 59～62kg｜指派男性 经验女性 性别酷儿｜青春期和成年期性别不一致｜GAHT：2026.7.9｜小家长党｜后室中文写手&基金会中分写手｜戒od 戒自伤 极少见证｜可以叫咱小琳 琳琳 琳酱 琳大王\n恒星版：@AAcer_Freilyns｜自动版：@AAcerF59617",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 140,
+                "start": 125,
+                "username": "AAcer_Freilyns"
+              },
+              {
+                "end": 157,
+                "start": 145,
+                "username": "AAcerF59617"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "GAHT-Eridani.site",
+                "end": 23,
+                "expanded_url": "https://GAHT-Eridani.site",
+                "start": 0,
+                "url": "https://t.co/z5zxiKFL1z"
+              }
+            ]
+          }
+        },
+        "id": "1929798380240465921",
+        "is_identity_verified": false,
+        "location": "金星 伊什塔高地",
+        "most_recent_tweet_id": "2118599945242759649",
+        "name": "🌙艾丝尔娜·芙蕾琳🌙ᴹᴷ⁻ᴱᵐᵇᵉʳ",
+        "pinned_tweet_id": "2115006050722267490",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929798380240465921/1786959116",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113196929442369536/nIhu5qWu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3937,
+          "following_count": 1088,
+          "like_count": 8432,
+          "listed_count": 1,
+          "media_count": 966,
+          "tweet_count": 4624
+        },
+        "url": "https://t.co/z5zxiKFL1z",
+        "username": "AacerF59616",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

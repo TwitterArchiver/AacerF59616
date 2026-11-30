@@ -1,0 +1,259 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1929798380240465921",
+    "conversation_id": "2110428922257244301",
+    "created_at": "2026-10-14T17:53:59.000Z",
+    "display_text_range": [
+      0,
+      83
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-14T18:53:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2110428922257244301"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/today_is_foggy…",
+          "end": 107,
+          "expanded_url": "https://twitter.com/today_is_foggy/status/2110403112364388692",
+          "start": 84,
+          "url": "https://t.co/bN1Jj77Y9a"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110428922257244301",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {},
+      "text": "可以说说是哪些发言看一眼就觉得神的不行，自以为是的飞起来吗？我并不知道，我的发言除了一些情绪化言论之外剩下的不少时候都会侧重一下进行对齐调整以保证能让尽可能多的人接受\n\n如果你认为我没对齐到位的话，那你大可直接说的，丢下两句模棱两可、不知来由的话然后走了，空留我一人不知所措。现在我追问一下反而显得跟我要夸夸然后你说了句别的导致我给你挂上来了，显得我理亏了倒是"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110403112364388692",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "可以说说是哪些发言看一眼就觉得神的不行，自以为是的飞起来吗？我并不知道，我的发言除了一些情绪化言论之外剩下的不少时候都会侧重一下进行对齐调整以保证能让尽可能多的人接受 https://t.co/bN1Jj77Y9a"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1929798380240465921",
+        "conversation_id": "2110428922257244301",
+        "created_at": "2026-10-14T17:53:59.000Z",
+        "display_text_range": [
+          0,
+          83
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T18:53:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110428922257244301"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/today_is_foggy…",
+              "end": 107,
+              "expanded_url": "https://twitter.com/today_is_foggy/status/2110403112364388692",
+              "start": 84,
+              "url": "https://t.co/bN1Jj77Y9a"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110428922257244301",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "可以说说是哪些发言看一眼就觉得神的不行，自以为是的飞起来吗？我并不知道，我的发言除了一些情绪化言论之外剩下的不少时候都会侧重一下进行对齐调整以保证能让尽可能多的人接受\n\n如果你认为我没对齐到位的话，那你大可直接说的，丢下两句模棱两可、不知来由的话然后走了，空留我一人不知所措。现在我追问一下反而显得跟我要夸夸然后你说了句别的导致我给你挂上来了，显得我理亏了倒是"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110403112364388692",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "可以说说是哪些发言看一眼就觉得神的不行，自以为是的飞起来吗？我并不知道，我的发言除了一些情绪化言论之外剩下的不少时候都会侧重一下进行对齐调整以保证能让尽可能多的人接受 https://t.co/bN1Jj77Y9a"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2053864757329817600",
+        "conversation_id": "2110294236453282072",
+        "created_at": "2026-10-14T16:11:26.000Z",
+        "display_text_range": [
+          13,
+          73
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T17:11:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110403112364388692"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1929798380240465921",
+              "start": 0,
+              "username": "AacerF59616"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110403112364388692",
+        "in_reply_to_user_id": "1929798380240465921",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 7,
+          "like_count": 0,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110294236453282072",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AacerF59616 点开主页，有的发言看一眼就觉得神的不行，自以为是的飞起来，偶尔几个帖子还算让人顺眼，总结为不反感刷到但是有些言论看着烧心"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-03T07:12:53.000Z",
+        "description": "成为女生：2008.4.15｜167cm 61～64kg BMI 22+｜指派男性 经验女性 性别酷儿｜青春期和成年期性别不一致｜GAHT：2026.7.9｜准家长党｜后室中文写手&基金会中分写手｜戒od 戒自伤 极少见证｜可以叫咱小琳 琳琳 琳酱 琳大王｜“化作余烬，鏖战到底”｜恒星版：@AAcer_Freilyns",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 160,
+                "start": 145,
+                "username": "AAcer_Freilyns"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+DIuQ66cDwOwyM…",
+                "end": 23,
+                "expanded_url": "https://t.me/+DIuQ66cDwOwyMDZl",
+                "start": 0,
+                "url": "https://t.co/tjXQmF2PY3"
+              }
+            ]
+          }
+        },
+        "id": "1929798380240465921",
+        "is_identity_verified": false,
+        "location": "金星 伊什塔高地",
+        "most_recent_tweet_id": "2110428922257244301",
+        "name": "🌙艾丝尔娜·芙蕾琳🌙ᴹᴷ⁻ᴱᵐᵇᵉʳ",
+        "pinned_tweet_id": "2107414563687903697",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929798380240465921/1786959116",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096454504409669632/Tay42YQX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3569,
+          "following_count": 1068,
+          "like_count": 8321,
+          "listed_count": 1,
+          "media_count": 771,
+          "tweet_count": 4085
+        },
+        "url": "https://t.co/tjXQmF2PY3",
+        "username": "AacerF59616",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-11T15:48:30.000Z",
+        "description": "友情从不区分国籍、人种和性别🏳️‍⚧️\n希望和ta人的关系，可以变得很纯粹\n愿和每一位期待明天会更好的人一起走到世界尽头。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "spacex.com",
+                "end": 23,
+                "expanded_url": "http://spacex.com",
+                "start": 0,
+                "url": "https://t.co/xiWmsdOb78"
+              }
+            ]
+          }
+        },
+        "id": "2053864757329817600",
+        "is_identity_verified": false,
+        "location": "月球 坎帕努斯环形山",
+        "most_recent_tweet_id": "2110413309296165124",
+        "name": "今天是大雾！",
+        "pinned_tweet_id": "2098800668991717614",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2053864757329817600/1788919022",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105656857566363648/9Z9afh0k_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 852,
+          "following_count": 159,
+          "like_count": 2541,
+          "listed_count": 1,
+          "media_count": 168,
+          "tweet_count": 1746
+        },
+        "url": "https://t.co/xiWmsdOb78",
+        "username": "today_is_foggy",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

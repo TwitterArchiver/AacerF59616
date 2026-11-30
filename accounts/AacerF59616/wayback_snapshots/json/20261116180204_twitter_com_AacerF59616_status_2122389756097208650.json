@@ -1,0 +1,340 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1929798380240465921",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "781974596752842752",
+          "name": "Services"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10026378521",
+          "name": "Google "
+        }
+      },
+      {
+        "domain": {
+          "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+          "id": "48",
+          "name": "Product"
+        },
+        "entity": {
+          "id": "1395474411180892160",
+          "name": "Google brand conversation"
+        }
+      }
+    ],
+    "conversation_id": "2122389756097208650",
+    "created_at": "2026-11-16T18:02:04.000Z",
+    "display_text_range": [
+      0,
+      122
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T19:02:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2122389756097208650"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Shioochicqwq/s…",
+          "end": 146,
+          "expanded_url": "https://twitter.com/Shioochicqwq/status/2122383812462367056",
+          "start": 123,
+          "url": "https://t.co/NuszETtACb"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122389756097208650",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {},
+      "text": "谷谷歌歌现在的免费用户不是可以用4Hydrogen嘛，但是实测下来因为免费用户不能自己定思考强度所以其实也就是一个风格更好的3.8flash，因为4Hydrogen是一个非常依赖高思考强度的模型，在思考强度不高的情况下表现并没有那么令人震惊瘫坐\n\nOpenAI的话免费用户使用的模型其实也换了，而且还有传奇文字游戏，对外都只管chat的那个模型叫GPT6，实际上免费和GO用户的所谓GPT6是由6Luna驱动的（5.6Luna换成6Luna相当于牙膏倒吸）而且现在似乎上下文窗口限的很死以至于一个话题只有10条上下文窗口，到第11条就告诉你窗口不足了要么开GO/Plus要么受着\n\n有一说一我自己作为GPT4时代就了解并且开始尝试使用LLM的OAI老粉只能说AI厂变了，23到24年那会的GPT3.5是可以一直聊天的，哪怕是GPT5时期也可以让用户每天白嫖几次然后再切换到5mini，现在只能说等级森严了"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122383812462367056",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "谷谷歌歌现在的免费用户不是可以用4Hydrogen嘛，但是实测下来因为免费用户不能自己定思考强度所以其实也就是一个风格更好的3.8flash，因为4Hydrogen是一个非常依赖高思考强度的模型，在思考强度不高的情况下表现并没有那么令人震惊瘫坐 https://t.co/NuszETtACb"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1929798380240465921",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026378521",
+              "name": "Google "
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1395474411180892160",
+              "name": "Google brand conversation"
+            }
+          }
+        ],
+        "conversation_id": "2122389756097208650",
+        "created_at": "2026-11-16T18:02:04.000Z",
+        "display_text_range": [
+          0,
+          122
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T19:02:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122389756097208650"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Shioochicqwq/s…",
+              "end": 146,
+              "expanded_url": "https://twitter.com/Shioochicqwq/status/2122383812462367056",
+              "start": 123,
+              "url": "https://t.co/NuszETtACb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122389756097208650",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "谷谷歌歌现在的免费用户不是可以用4Hydrogen嘛，但是实测下来因为免费用户不能自己定思考强度所以其实也就是一个风格更好的3.8flash，因为4Hydrogen是一个非常依赖高思考强度的模型，在思考强度不高的情况下表现并没有那么令人震惊瘫坐\n\nOpenAI的话免费用户使用的模型其实也换了，而且还有传奇文字游戏，对外都只管chat的那个模型叫GPT6，实际上免费和GO用户的所谓GPT6是由6Luna驱动的（5.6Luna换成6Luna相当于牙膏倒吸）而且现在似乎上下文窗口限的很死以至于一个话题只有10条上下文窗口，到第11条就告诉你窗口不足了要么开GO/Plus要么受着\n\n有一说一我自己作为GPT4时代就了解并且开始尝试使用LLM的OAI老粉只能说AI厂变了，23到24年那会的GPT3.5是可以一直聊天的，哪怕是GPT5时期也可以让用户每天白嫖几次然后再切换到5mini，现在只能说等级森严了"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122383812462367056",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "谷谷歌歌现在的免费用户不是可以用4Hydrogen嘛，但是实测下来因为免费用户不能自己定思考强度所以其实也就是一个风格更好的3.8flash，因为4Hydrogen是一个非常依赖高思考强度的模型，在思考强度不高的情况下表现并没有那么令人震惊瘫坐 https://t.co/NuszETtACb"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2060050991370891265",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026378521",
+              "name": "Google "
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1395474411180892160",
+              "name": "Google brand conversation"
+            }
+          }
+        ],
+        "conversation_id": "2122383812462367056",
+        "created_at": "2026-11-16T17:38:27.000Z",
+        "display_text_range": [
+          0,
+          178
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T18:38:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122383812462367056"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2122383812462367056",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "作为 deepseek 的忠实粉丝，R1 还没发布，大部分人还不知道的时候，我就注册了 deepseek\n对于这次限额，我只能说好限。让你导出数据了还想怎么样，deepseek 果然是「国人的第一款 AI」，就是给你们惯的。\n免费用户在隔壁 GPT 可是只能用 5.6 luna，在 Google 可是只能用 3.5 flash lite，在 claude 可是只能用 sonnet，而 deepseek 新模型刚上就给 C 端最新的最好的模型，甚至是 1 M 上下文。\n至于说 API 不好弄的，不会你问 AI 啊，用这么久 deepseek 不知道不会就问 AI 吗"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 85,
+          "like_count": 3,
+          "quote_count": 2,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "作为 deepseek 的忠实粉丝，R1 还没发布，大部分人还不知道的时候，我就注册了 deepseek\n对于这次限额，我只能说好限。让你导出数据了还想怎么样，deepseek 果然是「国人的第一款 AI」，就是给你们惯的。\n免费用户在隔壁 GPT 可是只能用 5.6 luna，在 Google 可是只能用 3.5 flash lite，在 claude"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-03T07:12:53.000Z",
+        "description": "成为女生：2008.4.15｜167cm 59～62kg｜指派男性 经验女性 性别酷儿｜青春期和成年期性别不一致｜GAHT：2026.7.9｜小家长党｜后室中文写手&基金会中分写手｜戒od 戒自伤 极少见证｜可以叫咱小琳 琳琳 琳酱 琳大王\n恒星版：@AAcer_Freilyns｜自动版：@AAcerF59617",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 140,
+                "start": 125,
+                "username": "AAcer_Freilyns"
+              },
+              {
+                "end": 157,
+                "start": 145,
+                "username": "AAcerF59617"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "GAHT-Eridani.site",
+                "end": 23,
+                "expanded_url": "https://GAHT-Eridani.site",
+                "start": 0,
+                "url": "https://t.co/z5zxiKFL1z"
+              }
+            ]
+          }
+        },
+        "id": "1929798380240465921",
+        "is_identity_verified": false,
+        "location": "金星 伊什塔高地",
+        "most_recent_tweet_id": "2122389756097208650",
+        "name": "🌙艾丝尔娜·芙蕾琳🌙ᴹᴷ⁻ᴱᵐᵇᵉʳ",
+        "pinned_tweet_id": "2115006050722267490",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929798380240465921/1786959116",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113196929442369536/nIhu5qWu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4106,
+          "following_count": 1097,
+          "like_count": 8481,
+          "listed_count": 1,
+          "media_count": 1065,
+          "tweet_count": 4849
+        },
+        "url": "https://t.co/z5zxiKFL1z",
+        "username": "AacerF59616",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-28T17:32:35.000Z",
+        "description": "0819阻止了那一天的到来，所以我要努力找回去",
+        "id": "2060050991370891265",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122384506267345297",
+        "name": "汐落",
+        "pinned_tweet_id": "2096454987463197004",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2060050991370891265/1789803040",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2060051875358261249/Bpop1uMR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1245,
+          "following_count": 1024,
+          "like_count": 2421,
+          "listed_count": 2,
+          "media_count": 214,
+          "tweet_count": 2590
+        },
+        "url": "",
+        "username": "Shioochicqwq",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

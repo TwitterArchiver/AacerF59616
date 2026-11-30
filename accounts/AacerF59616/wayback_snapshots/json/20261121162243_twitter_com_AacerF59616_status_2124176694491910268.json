@@ -1,0 +1,208 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1929798380240465921",
+    "conversation_id": "2124176694491910268",
+    "created_at": "2026-11-21T16:22:43.000Z",
+    "display_text_range": [
+      0,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T17:22:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2124176694491910268"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/AacerF59616/st…",
+          "end": 36,
+          "expanded_url": "https://twitter.com/AacerF59616/status/2124152199261659264",
+          "start": 13,
+          "url": "https://t.co/OOqoI6Q59u"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124176694491910268",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124152199261659264",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "不对孩子们，我是不是火了 https://t.co/OOqoI6Q59u"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1929798380240465921",
+        "conversation_id": "2124176694491910268",
+        "created_at": "2026-11-21T16:22:43.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T17:22:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124176694491910268"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/AacerF59616/st…",
+              "end": 36,
+              "expanded_url": "https://twitter.com/AacerF59616/status/2124152199261659264",
+              "start": 13,
+              "url": "https://t.co/OOqoI6Q59u"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124176694491910268",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124152199261659264",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "不对孩子们，我是不是火了 https://t.co/OOqoI6Q59u"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1929798380240465921",
+        "conversation_id": "2124152199261659264",
+        "created_at": "2026-11-21T14:45:23.000Z",
+        "display_text_range": [
+          0,
+          65
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T15:45:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124152199261659264"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2124152199261659264",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "完犊子我妈发现我假阳具了，她就笑我，问我是不是拿来捅屁股的，我自己也绷不住了，然后她就说“你那下面不是也有一根吗，咋还要再买个呢”\n\n甚至她还说看到那个润滑液了，问我好几次是不是拿来捅屁股的还说让我自己告诉她一下是拿来干嘛的，搁那笑我，就说怎么玩这种东西，然后说你怎么还真的把自己身体也当作女孩子来看了呢"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 9,
+          "impression_count": 9701,
+          "like_count": 82,
+          "quote_count": 1,
+          "reply_count": 10,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "完犊子我妈发现我假阳具了，她就笑我，问我是不是拿来捅屁股的，我自己也绷不住了，然后她就说“你那下面不是也有一根吗，咋还要再买个呢”"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-03T07:12:53.000Z",
+        "description": "成为女生：2008.4.15｜167cm 60kg｜有Y染的女生 男的女孩子 小男女孩｜青春期和成年期性别不一致｜GAHT：2026.7.9｜小家长党｜肇庆第一药娘｜戒od 戒自伤 极少见证｜可以叫咱小琳 琳琳 琳酱 琳大王\n家兔：@AmanomiyaSakuya\n恒星版：@AAcer_Freilyns",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 132,
+                "start": 116,
+                "username": "AmanomiyaSakuya"
+              },
+              {
+                "end": 152,
+                "start": 137,
+                "username": "AAcer_Freilyns"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "GAHT-Eridani.site",
+                "end": 23,
+                "expanded_url": "https://GAHT-Eridani.site",
+                "start": 0,
+                "url": "https://t.co/z5zxiKFdc1"
+              }
+            ]
+          }
+        },
+        "id": "1929798380240465921",
+        "is_identity_verified": false,
+        "location": "金星 伊什塔高地",
+        "most_recent_tweet_id": "2124176694491910268",
+        "name": "🌙艾丝尔娜·芙蕾琳🌙ᴹᴷ⁻ᴱᵐᵇᵉʳ",
+        "pinned_tweet_id": "2115006050722267490",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929798380240465921/1794939997",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113196929442369536/nIhu5qWu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4285,
+          "following_count": 1103,
+          "like_count": 8491,
+          "listed_count": 1,
+          "media_count": 1122,
+          "tweet_count": 5002
+        },
+        "url": "https://t.co/z5zxiKFdc1",
+        "username": "AacerF59616",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

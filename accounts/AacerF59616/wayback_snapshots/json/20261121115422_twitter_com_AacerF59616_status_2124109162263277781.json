@@ -1,0 +1,247 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1929798380240465921",
+    "conversation_id": "2124109162263277781",
+    "created_at": "2026-11-21T11:54:22.000Z",
+    "display_text_range": [
+      0,
+      64
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T12:54:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2124109162263277781"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/poupee_de_lune…",
+          "end": 88,
+          "expanded_url": "https://twitter.com/poupee_de_lune/status/2124025295393169643",
+          "start": 65,
+          "url": "https://t.co/BaOzcgabz2"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124109162263277781",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124025295393169643",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "要不我们还是先想想多元化和脱跨入顺什么时候能把架吵完再考虑其他的吧，一堆所谓派系来来去去不还是围绕着那几个已经吵了几十年的问题吗 https://t.co/BaOzcgabz2"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1929798380240465921",
+        "conversation_id": "2124109162263277781",
+        "created_at": "2026-11-21T11:54:22.000Z",
+        "display_text_range": [
+          0,
+          64
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T12:54:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124109162263277781"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/poupee_de_lune…",
+              "end": 88,
+              "expanded_url": "https://twitter.com/poupee_de_lune/status/2124025295393169643",
+              "start": 65,
+              "url": "https://t.co/BaOzcgabz2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124109162263277781",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124025295393169643",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "要不我们还是先想想多元化和脱跨入顺什么时候能把架吵完再考虑其他的吧，一堆所谓派系来来去去不还是围绕着那几个已经吵了几十年的问题吗 https://t.co/BaOzcgabz2"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2068620609744183296",
+        "conversation_id": "2124025295393169643",
+        "created_at": "2026-11-21T06:21:07.000Z",
+        "display_text_range": [
+          0,
+          146
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T07:21:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124025295393169643"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/EScanlon95354/…",
+              "end": 170,
+              "expanded_url": "https://twitter.com/EScanlon95354/status/2124009988398158045",
+              "start": 147,
+              "url": "https://t.co/gmpO3MOlN5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124025295393169643",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 12,
+          "impression_count": 1642,
+          "like_count": 70,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 6
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124009988398158045",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "跨圈经典一直送，mtf 一直叫自己图灵派，男娘，穿女装的好兄弟，“当男孩子穿上 lolita”之类的，然后掌握流量密码\n\n现在的跨圈已经俨然分成了几个派系，我看至少有纯神人派，男娘叙事派，xyn 随地贴贴睡觉派，不同派系之间已经差别大到不是一个物种了，而顺直会把自己最想看到的那一派当成所有人 https://t.co/gmpO3MOlN5"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-03T07:12:53.000Z",
+        "description": "成为女生：2008.4.15｜167cm 60kg｜有Y染的女生 男的女孩子 小男女孩｜青春期和成年期性别不一致｜GAHT：2026.7.9｜小家长党｜肇庆第一药娘｜戒od 戒自伤 极少见证｜可以叫咱小琳 琳琳 琳酱 琳大王\n家兔：@AmanomiyaSakuya\n恒星版：@AAcer_Freilyns",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 132,
+                "start": 116,
+                "username": "AmanomiyaSakuya"
+              },
+              {
+                "end": 152,
+                "start": 137,
+                "username": "AAcer_Freilyns"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "GAHT-Eridani.site",
+                "end": 23,
+                "expanded_url": "https://GAHT-Eridani.site",
+                "start": 0,
+                "url": "https://t.co/z5zxiKFdc1"
+              }
+            ]
+          }
+        },
+        "id": "1929798380240465921",
+        "is_identity_verified": false,
+        "location": "金星 伊什塔高地",
+        "most_recent_tweet_id": "2124109162263277781",
+        "name": "🌙艾丝尔娜·芙蕾琳🌙ᴹᴷ⁻ᴱᵐᵇᵉʳ",
+        "pinned_tweet_id": "2115006050722267490",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929798380240465921/1794939997",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113196929442369536/nIhu5qWu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4268,
+          "following_count": 1103,
+          "like_count": 8489,
+          "listed_count": 1,
+          "media_count": 1118,
+          "tweet_count": 4984
+        },
+        "url": "https://t.co/z5zxiKFdc1",
+        "username": "AacerF59616",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-21T09:03:29.000Z",
+        "description": "游荡在互联网上的不知名神秘浮游生物",
+        "id": "2068620609744183296",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124025295393169643",
+        "name": "发条人偶🎀",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099521573401317376/pFoLVARH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 69,
+          "following_count": 5,
+          "like_count": 99,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 114
+        },
+        "url": "",
+        "username": "poupee_de_lune",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

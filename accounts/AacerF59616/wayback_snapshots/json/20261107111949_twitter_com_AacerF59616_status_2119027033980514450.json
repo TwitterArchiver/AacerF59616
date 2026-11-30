@@ -1,0 +1,316 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1929798380240465921",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Twitter generated Trends that occur on a daily, weekly, monthly, or yearly basis such as Monday motivation.",
+          "id": "109",
+          "name": "Reoccurring Trends"
+        },
+        "entity": {
+          "description": "#HappyFriday",
+          "id": "913872208669302784",
+          "name": "#HappyFriday"
+        }
+      }
+    ],
+    "conversation_id": "2119027033980514450",
+    "created_at": "2026-11-07T11:19:49.000Z",
+    "display_text_range": [
+      0,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-07T12:19:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2119027033980514450"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/BiteMeAnarchy/…",
+          "end": 46,
+          "expanded_url": "https://twitter.com/BiteMeAnarchy/status/2118715202711752799",
+          "start": 23,
+          "url": "https://t.co/FBsFRrTeVB"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119027033980514450",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118715202711752799",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "周末快乐，你床上也有一个鲨鲨吗？看起来很不错 https://t.co/FBsFRrTeVB"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1079,
+        "media_key": "3_2118715200442679296",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWcwP9abQAA2cLu.jpg",
+        "width": 1079
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1929798380240465921",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Twitter generated Trends that occur on a daily, weekly, monthly, or yearly basis such as Monday motivation.",
+              "id": "109",
+              "name": "Reoccurring Trends"
+            },
+            "entity": {
+              "description": "#HappyFriday",
+              "id": "913872208669302784",
+              "name": "#HappyFriday"
+            }
+          }
+        ],
+        "conversation_id": "2119027033980514450",
+        "created_at": "2026-11-07T11:19:49.000Z",
+        "display_text_range": [
+          0,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T12:19:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119027033980514450"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/BiteMeAnarchy/…",
+              "end": 46,
+              "expanded_url": "https://twitter.com/BiteMeAnarchy/status/2118715202711752799",
+              "start": 23,
+              "url": "https://t.co/FBsFRrTeVB"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119027033980514450",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118715202711752799",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "周末快乐，你床上也有一个鲨鲨吗？看起来很不错 https://t.co/FBsFRrTeVB"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118715200442679296"
+          ]
+        },
+        "author_id": "2081015122185863168",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Twitter generated Trends that occur on a daily, weekly, monthly, or yearly basis such as Monday motivation.",
+              "id": "109",
+              "name": "Reoccurring Trends"
+            },
+            "entity": {
+              "description": "#HappyFriday",
+              "id": "913872208669302784",
+              "name": "#HappyFriday"
+            }
+          }
+        ],
+        "conversation_id": "2118715202711752799",
+        "created_at": "2026-11-06T14:40:42.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T15:40:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118715202711752799"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/QUmXYFYJnx",
+              "end": 37,
+              "expanded_url": "https://x.com/BiteMeAnarchy/status/2118715202711752799/photo/1",
+              "media_key": "3_2118715200442679296",
+              "start": 14,
+              "url": "https://t.co/QUmXYFYJnx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118715202711752799",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2118715200442679296"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 382,
+          "impression_count": 25559,
+          "like_count": 3439,
+          "quote_count": 18,
+          "reply_count": 19,
+          "retweet_count": 182
+        },
+        "reply_settings": "everyone",
+        "text": "Happy friday! https://t.co/QUmXYFYJnx"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-03T07:12:53.000Z",
+        "description": "成为女生：2008.4.15｜167cm 59～62kg｜指派男性 经验女性 性别酷儿｜青春期和成年期性别不一致｜GAHT：2026.7.9｜小家长党｜后室中文写手&基金会中分写手｜戒od 戒自伤 极少见证｜可以叫咱小琳 琳琳 琳酱 琳大王\n恒星版：@AAcer_Freilyns｜自动版：@AAcerF59617",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 140,
+                "start": 125,
+                "username": "AAcer_Freilyns"
+              },
+              {
+                "end": 157,
+                "start": 145,
+                "username": "AAcerF59617"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "GAHT-Eridani.site",
+                "end": 23,
+                "expanded_url": "https://GAHT-Eridani.site",
+                "start": 0,
+                "url": "https://t.co/z5zxiKFL1z"
+              }
+            ]
+          }
+        },
+        "id": "1929798380240465921",
+        "is_identity_verified": false,
+        "location": "金星 伊什塔高地",
+        "most_recent_tweet_id": "2119027033980514450",
+        "name": "🌙艾丝尔娜·芙蕾琳🌙ᴹᴷ⁻ᴱᵐᵇᵉʳ",
+        "pinned_tweet_id": "2115006050722267490",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929798380240465921/1786959116",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113196929442369536/nIhu5qWu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3950,
+          "following_count": 1090,
+          "like_count": 8429,
+          "listed_count": 1,
+          "media_count": 976,
+          "tweet_count": 4655
+        },
+        "url": "https://t.co/z5zxiKFL1z",
+        "username": "AacerF59616",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-25T13:57:18.000Z",
+        "description": "| 22 | She/They | HRT 8/14/26 | Priv @DarkBiteMeAn |",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 37,
+                "username": "DarkBiteMeAn"
+              }
+            ]
+          }
+        },
+        "id": "2081015122185863168",
+        "is_identity_verified": false,
+        "location": "Cascadia",
+        "most_recent_tweet_id": "2118935336260874664",
+        "name": "𝔅𝔦𝔱𝔢 𝔐𝔢",
+        "pinned_tweet_id": "2114813776658936267",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2081015122185863168/1793988199",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118763760638910464/b0TPSh3K_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1228,
+          "following_count": 921,
+          "like_count": 31689,
+          "listed_count": 25,
+          "media_count": 305,
+          "tweet_count": 7576
+        },
+        "url": "",
+        "username": "BiteMeAnarchy",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

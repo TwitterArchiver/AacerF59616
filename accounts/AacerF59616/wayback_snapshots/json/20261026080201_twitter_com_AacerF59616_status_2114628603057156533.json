@@ -1,0 +1,300 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1929798380240465921",
+    "conversation_id": "2114628603057156533",
+    "created_at": "2026-10-26T08:02:01.000Z",
+    "display_text_range": [
+      0,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T09:00:28.000Z",
+      "edits_remaining": 4,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2114628214043922469",
+      "2114628603057156533"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/McFlurry_0105/…",
+          "end": 68,
+          "expanded_url": "https://twitter.com/McFlurry_0105/status/2114626361696641440",
+          "start": 45,
+          "url": "https://t.co/3gxVD5mSxf"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114628603057156533",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114626361696641440",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "那你又几把是什么东西啊，谁家路边来了在我面前进行一个大狗叫，是谁先进行撕咬的呢？好难猜啊 https://t.co/3gxVD5mSxf"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1929798380240465921",
+        "conversation_id": "2114628214043922469",
+        "created_at": "2026-10-26T08:00:28.000Z",
+        "display_text_range": [
+          0,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T09:00:28.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114628214043922469",
+          "2114628603057156533"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/McFlurry_0105/…",
+              "end": 42,
+              "expanded_url": "https://twitter.com/McFlurry_0105/status/2114626361696641440",
+              "start": 19,
+              "url": "https://t.co/3gxVD5mSxf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114628214043922469",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114626361696641440",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "那你又几把是什么东西啊，谁家路边来了 https://t.co/3gxVD5mSxf"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1929798380240465921",
+        "conversation_id": "2114628603057156533",
+        "created_at": "2026-10-26T08:02:01.000Z",
+        "display_text_range": [
+          0,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T09:00:28.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114628214043922469",
+          "2114628603057156533"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/McFlurry_0105/…",
+              "end": 68,
+              "expanded_url": "https://twitter.com/McFlurry_0105/status/2114626361696641440",
+              "start": 45,
+              "url": "https://t.co/3gxVD5mSxf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114628603057156533",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114626361696641440",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "那你又几把是什么东西啊，谁家路边来了在我面前进行一个大狗叫，是谁先进行撕咬的呢？好难猜啊 https://t.co/3gxVD5mSxf"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1378376814389694468",
+        "conversation_id": "2114626361696641440",
+        "created_at": "2026-10-26T07:53:07.000Z",
+        "display_text_range": [
+          0,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T08:53:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114626361696641440"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/AacerF59616/st…",
+              "end": 43,
+              "expanded_url": "https://twitter.com/AacerF59616/status/2114620009670680896",
+              "start": 20,
+              "url": "https://t.co/VXq3syzCbR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114626361696641440",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 37,
+          "like_count": 2,
+          "quote_count": 2,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114620009670680896",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "你鸡巴是谁啊，死全家顺直男谁让你说话了 https://t.co/VXq3syzCbR"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-03T07:12:53.000Z",
+        "description": "成为女生：2008.4.15｜167cm 61～64kg BMI 22+｜指派男性 经验女性 性别酷儿｜青春期和成年期性别不一致｜GAHT：2026.7.9｜准家长党｜后室中文写手&基金会中分写手｜戒od 戒自伤 极少见证｜可以叫咱小琳 琳琳 琳酱 琳大王｜“化作余烬，鏖战到底”｜恒星版：@AAcer_Freilyns",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 160,
+                "start": 145,
+                "username": "AAcer_Freilyns"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+DIuQ66cDwOwyM…",
+                "end": 23,
+                "expanded_url": "https://t.me/+DIuQ66cDwOwyMDZl",
+                "start": 0,
+                "url": "https://t.co/tjXQmF2PY3"
+              }
+            ]
+          }
+        },
+        "id": "1929798380240465921",
+        "is_identity_verified": false,
+        "location": "金星 伊什塔高地",
+        "most_recent_tweet_id": "2114628603057156533",
+        "name": "🌙艾丝尔娜·芙蕾琳🌙ᴹᴷ⁻ᴱᵐᵇᵉʳ",
+        "pinned_tweet_id": "2107414563687903697",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929798380240465921/1786959116",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113196929442369536/nIhu5qWu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3745,
+          "following_count": 1071,
+          "like_count": 8333,
+          "listed_count": 1,
+          "media_count": 874,
+          "tweet_count": 4391
+        },
+        "url": "https://t.co/tjXQmF2PY3",
+        "username": "AacerF59616",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-04-03T16:00:47.000Z",
+        "description": "Genderqueer/Bi/They Them",
+        "id": "1378376814389694468",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114628447834353966",
+        "name": "Albireo",
+        "pinned_tweet_id": "2107964100554916342",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1378376814389694468/1790357152",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114612033765474304/1hfMfL29_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 670,
+          "following_count": 6176,
+          "like_count": 195916,
+          "listed_count": 3,
+          "media_count": 855,
+          "tweet_count": 33642
+        },
+        "url": "",
+        "username": "McFlurry_0105",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

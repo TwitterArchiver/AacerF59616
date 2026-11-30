@@ -1,0 +1,224 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1929798380240465921",
+    "conversation_id": "2124211755564011642",
+    "created_at": "2026-11-21T18:42:03.000Z",
+    "display_text_range": [
+      0,
+      101
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T19:42:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2124211755564011642"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/AacerF59616/st…",
+          "end": 125,
+          "expanded_url": "https://twitter.com/AacerF59616/status/2124209210414272620",
+          "start": 102,
+          "url": "https://t.co/cxLqHw8eAr"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124211755564011642",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124209210414272620",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "顺带一提，受到纯洁性审查言论影响的人并不止我一个，有多少人曾经自我质疑或被别人质疑“到底是不是一个跨儿”，因为她们“不够跨”，最终又有多少的人白走了一大段弯路才回到原点的呢？\n\n没人说又不代表没有，对吧 https://t.co/cxLqHw8eAr"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1929798380240465921",
+        "conversation_id": "2124211755564011642",
+        "created_at": "2026-11-21T18:42:03.000Z",
+        "display_text_range": [
+          0,
+          101
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T19:42:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124211755564011642"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/AacerF59616/st…",
+              "end": 125,
+              "expanded_url": "https://twitter.com/AacerF59616/status/2124209210414272620",
+              "start": 102,
+              "url": "https://t.co/cxLqHw8eAr"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124211755564011642",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124209210414272620",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "顺带一提，受到纯洁性审查言论影响的人并不止我一个，有多少人曾经自我质疑或被别人质疑“到底是不是一个跨儿”，因为她们“不够跨”，最终又有多少的人白走了一大段弯路才回到原点的呢？\n\n没人说又不代表没有，对吧 https://t.co/cxLqHw8eAr"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1929798380240465921",
+        "conversation_id": "2124209210414272620",
+        "created_at": "2026-11-21T18:31:56.000Z",
+        "display_text_range": [
+          0,
+          93
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T19:31:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124209210414272620"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/s4l1114153/sta…",
+              "end": 117,
+              "expanded_url": "https://twitter.com/s4l1114153/status/2124206641587556711",
+              "start": 94,
+              "url": "https://t.co/nUs81NOYmV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124209210414272620",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "你看，只要我一说那就立马会有人预设我体验到的性别是什么了，因为你不像跨女所以你体验到的性别并非女性，所以我有说过自己的经验性别并非女性吗……似乎并没有，我只是表达上比较倾向于滑动变阻器吧\n\n就像我的鱼竿上附魔了饵钓三那样，总是有人看到就立马上钩，觉得是我不对，是我跟风，是我挪用跨女标签……那我又能说些什么呢？继续自证我是一个Mtf？"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 103,
+          "like_count": 2,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124206641587556711",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "你看，只要我一说那就立马会有人预设我体验到的性别是什么了，因为你不像跨女所以你体验到的性别并非女性，所以我有说过自己的经验性别并非女性吗……似乎并没有，我只是表达上比较倾向于滑动变阻器吧 https://t.co/nUs81NOYmV"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-03T07:12:53.000Z",
+        "description": "成为女生：2008.4.15｜167cm 60kg｜有Y染的女生 男的女孩子 小男女孩｜青春期和成年期性别不一致｜GAHT：2026.7.9｜小家长党｜肇庆第一药娘｜戒od 戒自伤 极少见证｜可以叫咱小琳 琳琳 琳酱 琳大王\n家兔：@AmanomiyaSakuya\n恒星版：@AAcer_Freilyns",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 132,
+                "start": 116,
+                "username": "AmanomiyaSakuya"
+              },
+              {
+                "end": 152,
+                "start": 137,
+                "username": "AAcer_Freilyns"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "GAHT-Eridani.site",
+                "end": 23,
+                "expanded_url": "https://GAHT-Eridani.site",
+                "start": 0,
+                "url": "https://t.co/z5zxiKFdc1"
+              }
+            ]
+          }
+        },
+        "id": "1929798380240465921",
+        "is_identity_verified": false,
+        "location": "金星 伊什塔高地",
+        "most_recent_tweet_id": "2124211755564011642",
+        "name": "🌙艾丝尔娜·芙蕾琳🌙ᴹᴷ⁻ᴱᵐᵇᵉʳ",
+        "pinned_tweet_id": "2115006050722267490",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929798380240465921/1794939997",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113196929442369536/nIhu5qWu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4332,
+          "following_count": 1104,
+          "like_count": 8493,
+          "listed_count": 1,
+          "media_count": 1123,
+          "tweet_count": 5008
+        },
+        "url": "https://t.co/z5zxiKFdc1",
+        "username": "AacerF59616",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,221 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2123891879708413952",
+        "3_2123891879708364800"
+      ]
+    },
+    "author_id": "1929798380240465921",
+    "conversation_id": "2123891896317890897",
+    "created_at": "2026-11-20T21:31:02.000Z",
+    "display_text_range": [
+      0,
+      150
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-20T22:31:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2123891896317890897"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/xWF8tUndCu",
+          "end": 174,
+          "expanded_url": "https://x.com/AacerF59616/status/2123891896317890897/photo/1",
+          "media_key": "3_2123891879708413952",
+          "start": 151,
+          "url": "https://t.co/xWF8tUndCu"
+        },
+        {
+          "display_url": "pic.x.com/xWF8tUndCu",
+          "end": 174,
+          "expanded_url": "https://x.com/AacerF59616/status/2123891896317890897/photo/2",
+          "media_key": "3_2123891879708364800",
+          "start": 151,
+          "url": "https://t.co/xWF8tUndCu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123891896317890897",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2123891879708413952"
+      },
+      {
+        "media_key": "3_2123891879708364800"
+      }
+    ],
+    "note_tweet": {
+      "entities": {},
+      "text": "介绍GAHT-Eridani的实验性功能：E2 显示参考下限。\n\n在常规的药代动力学估算中，外源给药曲线在末期会持续衰减并趋近于零。但人体本身就存在一定的雌二醇基底，强行向零拟合不仅偏离生理实际，也容易在后续拟合中引入误差。作为这一方向的初步尝试，我们在当前版本中先引入了视图层的参考下限控制：\n\n- 灵活的参考来源：支持直接从历史「给药后校准记录」中选用，也可以切换至「手动设置」自定义数值，并随时一键清除。\n- 更合理的尾部呈现：当估算值低于设定参考值时，图表按该值进行显示截断，在保持 E2 与 CPA 双轴可读性的同时，避免曲线末期失真贴零。\n\n出于谨慎性考虑，现阶段的实验性功能仅作用于显示层，不会直接重新拟合底层模型，也不会改动任何用药记录或安全审查结果。它代表的是「用户选定的显示参考」，而非严格的内源分泌估计，同样不是实测值或用药建议；图上的模型估算曲线与化验实测标记依然保持严格区分。\n\n该功能现已在实验性选项中开放，欢迎开启体验并反馈你的使用感受。"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "介绍GAHT-Eridani的实验性功能：E2 显示参考下限。\n\n在常规的药代动力学估算中，外源给药曲线在末期会持续衰减并趋近于零。但人体本身就存在一定的雌二醇基底，强行向零拟合不仅偏离生理实际，也容易在后续拟合中引入误差。作为这一方向的初步尝试，我们在当前版本中先引入了视图层的参考下限控制：\n\n- https://t.co/xWF8tUndCu"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2135,
+        "media_key": "3_2123891879708413952",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXmUaWdbUAAQeHw.jpg",
+        "width": 1264
+      },
+      {
+        "height": 1135,
+        "media_key": "3_2123891879708364800",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXmUaWdakAA917D.jpg",
+        "width": 1133
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123891879708413952",
+            "3_2123891879708364800"
+          ]
+        },
+        "author_id": "1929798380240465921",
+        "conversation_id": "2123891896317890897",
+        "created_at": "2026-11-20T21:31:02.000Z",
+        "display_text_range": [
+          0,
+          150
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T22:31:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123891896317890897"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/xWF8tUndCu",
+              "end": 174,
+              "expanded_url": "https://x.com/AacerF59616/status/2123891896317890897/photo/1",
+              "media_key": "3_2123891879708413952",
+              "start": 151,
+              "url": "https://t.co/xWF8tUndCu"
+            },
+            {
+              "display_url": "pic.x.com/xWF8tUndCu",
+              "end": 174,
+              "expanded_url": "https://x.com/AacerF59616/status/2123891896317890897/photo/2",
+              "media_key": "3_2123891879708364800",
+              "start": 151,
+              "url": "https://t.co/xWF8tUndCu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123891896317890897",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123891879708413952"
+          },
+          {
+            "media_key": "3_2123891879708364800"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "介绍GAHT-Eridani的实验性功能：E2 显示参考下限。\n\n在常规的药代动力学估算中，外源给药曲线在末期会持续衰减并趋近于零。但人体本身就存在一定的雌二醇基底，强行向零拟合不仅偏离生理实际，也容易在后续拟合中引入误差。作为这一方向的初步尝试，我们在当前版本中先引入了视图层的参考下限控制：\n\n- 灵活的参考来源：支持直接从历史「给药后校准记录」中选用，也可以切换至「手动设置」自定义数值，并随时一键清除。\n- 更合理的尾部呈现：当估算值低于设定参考值时，图表按该值进行显示截断，在保持 E2 与 CPA 双轴可读性的同时，避免曲线末期失真贴零。\n\n出于谨慎性考虑，现阶段的实验性功能仅作用于显示层，不会直接重新拟合底层模型，也不会改动任何用药记录或安全审查结果。它代表的是「用户选定的显示参考」，而非严格的内源分泌估计，同样不是实测值或用药建议；图上的模型估算曲线与化验实测标记依然保持严格区分。\n\n该功能现已在实验性选项中开放，欢迎开启体验并反馈你的使用感受。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "介绍GAHT-Eridani的实验性功能：E2 显示参考下限。\n\n在常规的药代动力学估算中，外源给药曲线在末期会持续衰减并趋近于零。但人体本身就存在一定的雌二醇基底，强行向零拟合不仅偏离生理实际，也容易在后续拟合中引入误差。作为这一方向的初步尝试，我们在当前版本中先引入了视图层的参考下限控制：\n\n- https://t.co/xWF8tUndCu"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-03T07:12:53.000Z",
+        "description": "成为女生：2008.4.15｜167cm 60kg｜有Y染的女生 男的女孩子 小男女孩｜青春期和成年期性别不一致｜GAHT：2026.7.9｜小家长党｜肇庆第一药娘｜戒od 戒自伤 极少见证｜可以叫咱小琳 琳琳 琳酱 琳大王\n家兔：@AmanomiyaSakuya\n恒星版：@AAcer_Freilyns",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 132,
+                "start": 116,
+                "username": "AmanomiyaSakuya"
+              },
+              {
+                "end": 152,
+                "start": 137,
+                "username": "AAcer_Freilyns"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "GAHT-Eridani.site",
+                "end": 23,
+                "expanded_url": "https://GAHT-Eridani.site",
+                "start": 0,
+                "url": "https://t.co/z5zxiKFdc1"
+              }
+            ]
+          }
+        },
+        "id": "1929798380240465921",
+        "is_identity_verified": false,
+        "location": "金星 伊什塔高地",
+        "most_recent_tweet_id": "2123891896317890897",
+        "name": "🌙艾丝尔娜·芙蕾琳🌙ᴹᴷ⁻ᴱᵐᵇᵉʳ",
+        "pinned_tweet_id": "2115006050722267490",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929798380240465921/1794939997",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113196929442369536/nIhu5qWu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4259,
+          "following_count": 1101,
+          "like_count": 8502,
+          "listed_count": 1,
+          "media_count": 1113,
+          "tweet_count": 4972
+        },
+        "url": "https://t.co/z5zxiKFdc1",
+        "username": "AacerF59616",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

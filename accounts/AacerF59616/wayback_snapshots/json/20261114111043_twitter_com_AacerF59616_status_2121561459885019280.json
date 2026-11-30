@@ -1,0 +1,139 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1929798380240465921",
+    "conversation_id": "2121561459885019280",
+    "created_at": "2026-11-14T11:10:43.000Z",
+    "display_text_range": [
+      0,
+      136
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T12:10:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2121561459885019280"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2121561459885019280",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {},
+      "text": "谷歌前几天刚发布的 Gemini 4 Hydrogen 实测能飙到 200～300 TPS，在一些情况下甚至有人测出了 1.2k 的 TPS，也就是 1200 token/s。不知道是怎么做到这么快的，可能这个模型本身就是那种几百 B 的吧。\n\n而且 4 Hydrogen 实测下来是个非常依赖高思考强度的模型，也就是说它本身的能力没有这么强，可能本体只是一个三四百 B、激活只有几十 B 的 MoE。\n\n这样既能解释它为什么可以这么快，也可以解释为什么只有它有 xhigh。因为谷谷歌歌自己也知道 4 Hydrogen 本身就是个很轻的模型，能做到那种很厉害的效果全靠雷霆大思考，只是它思考得足够快罢了。其他模型要 10 秒想完的东西它只需要 3 秒，看着就显得很厉害。\n\n这同样可以解释为什么谷谷歌歌看着这么大方，甚至免费用户都能用。既然依赖高思考强度，那给你把思考强度限死了不就行了，还能让下面的用户觉得自己在发福利。\n\n昨晚专门测试了一下 4 Hydrogen low，事实证明这个模型在思考强度跟不上的情况下非常拉胯。"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "谷歌前几天刚发布的 Gemini 4 Hydrogen 实测能飙到 200～300 TPS，在一些情况下甚至有人测出了 1.2k 的 TPS，也就是 1200 token/s。不知道是怎么做到这么快的，可能这个模型本身就是那种几百 B 的吧。\n\n而且 4 Hydrogen"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1929798380240465921",
+        "conversation_id": "2121561459885019280",
+        "created_at": "2026-11-14T11:10:43.000Z",
+        "display_text_range": [
+          0,
+          136
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T12:10:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121561459885019280"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2121561459885019280",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "谷歌前几天刚发布的 Gemini 4 Hydrogen 实测能飙到 200～300 TPS，在一些情况下甚至有人测出了 1.2k 的 TPS，也就是 1200 token/s。不知道是怎么做到这么快的，可能这个模型本身就是那种几百 B 的吧。\n\n而且 4 Hydrogen 实测下来是个非常依赖高思考强度的模型，也就是说它本身的能力没有这么强，可能本体只是一个三四百 B、激活只有几十 B 的 MoE。\n\n这样既能解释它为什么可以这么快，也可以解释为什么只有它有 xhigh。因为谷谷歌歌自己也知道 4 Hydrogen 本身就是个很轻的模型，能做到那种很厉害的效果全靠雷霆大思考，只是它思考得足够快罢了。其他模型要 10 秒想完的东西它只需要 3 秒，看着就显得很厉害。\n\n这同样可以解释为什么谷谷歌歌看着这么大方，甚至免费用户都能用。既然依赖高思考强度，那给你把思考强度限死了不就行了，还能让下面的用户觉得自己在发福利。\n\n昨晚专门测试了一下 4 Hydrogen low，事实证明这个模型在思考强度跟不上的情况下非常拉胯。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "谷歌前几天刚发布的 Gemini 4 Hydrogen 实测能飙到 200～300 TPS，在一些情况下甚至有人测出了 1.2k 的 TPS，也就是 1200 token/s。不知道是怎么做到这么快的，可能这个模型本身就是那种几百 B 的吧。\n\n而且 4 Hydrogen"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-03T07:12:53.000Z",
+        "description": "成为女生：2008.4.15｜167cm 59～62kg｜指派男性 经验女性 性别酷儿｜青春期和成年期性别不一致｜GAHT：2026.7.9｜小家长党｜后室中文写手&基金会中分写手｜戒od 戒自伤 极少见证｜可以叫咱小琳 琳琳 琳酱 琳大王\n恒星版：@AAcer_Freilyns｜自动版：@AAcerF59617",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 140,
+                "start": 125,
+                "username": "AAcer_Freilyns"
+              },
+              {
+                "end": 157,
+                "start": 145,
+                "username": "AAcerF59617"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "GAHT-Eridani.site",
+                "end": 23,
+                "expanded_url": "https://GAHT-Eridani.site",
+                "start": 0,
+                "url": "https://t.co/z5zxiKFL1z"
+              }
+            ]
+          }
+        },
+        "id": "1929798380240465921",
+        "is_identity_verified": false,
+        "location": "金星 伊什塔高地",
+        "most_recent_tweet_id": "2121561459885019280",
+        "name": "🌙艾丝尔娜·芙蕾琳🌙ᴹᴷ⁻ᴱᵐᵇᵉʳ",
+        "pinned_tweet_id": "2115006050722267490",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929798380240465921/1786959116",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113196929442369536/nIhu5qWu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4065,
+          "following_count": 1097,
+          "like_count": 8483,
+          "listed_count": 1,
+          "media_count": 1045,
+          "tweet_count": 4807
+        },
+        "url": "https://t.co/z5zxiKFL1z",
+        "username": "AacerF59616",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

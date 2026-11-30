@@ -1,0 +1,211 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2116795862810824705"
+      ]
+    },
+    "author_id": "1929798380240465921",
+    "conversation_id": "2116796379335106678",
+    "created_at": "2026-11-01T07:35:59.000Z",
+    "display_text_range": [
+      0,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T08:35:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2116796379335106678"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/uurb8Lh9Th",
+          "end": 45,
+          "expanded_url": "https://x.com/AacerF59616/status/2116796379335106678/video/1",
+          "media_key": "13_2116795862810824705",
+          "start": 22,
+          "url": "https://t.co/uurb8Lh9Th"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116796379335106678",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2116795862810824705"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "6.1Terra在云浏览器里帮我发帖子实录 https://t.co/uurb8Lh9Th"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 167445,
+        "height": 1080,
+        "media_key": "13_2116795862810824705",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2116795862810824705/img/RV0RbJsPRAWdY2oT.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116795862810824705/vid/avc1/508x360/rRA1LwClrsfWVpre.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2116795862810824705/pl/CWDxM6sVHakhqmS_.m3u8"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116795862810824705/vid/avc1/1018x720/4nVwGF4dOPYCYl6w.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116795862810824705/vid/avc1/1528x1080/wDWPhKnBkO0jsCpH.mp4"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116795862810824705/vid/avc1/382x270/lK-ENV9DWEDMlhEV.mp4"
+          }
+        ],
+        "width": 1528
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2116795862810824705"
+          ]
+        },
+        "author_id": "1929798380240465921",
+        "conversation_id": "2116796379335106678",
+        "created_at": "2026-11-01T07:35:59.000Z",
+        "display_text_range": [
+          0,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T08:35:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116796379335106678"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/uurb8Lh9Th",
+              "end": 45,
+              "expanded_url": "https://x.com/AacerF59616/status/2116796379335106678/video/1",
+              "media_key": "13_2116795862810824705",
+              "start": 22,
+              "url": "https://t.co/uurb8Lh9Th"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116796379335106678",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2116795862810824705"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "6.1Terra在云浏览器里帮我发帖子实录 https://t.co/uurb8Lh9Th"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-03T07:12:53.000Z",
+        "description": "成为女生：2008.4.15｜167cm 61～64kg BMI 22+｜指派男性 经验女性 性别酷儿｜青春期和成年期性别不一致｜GAHT：2026.7.9｜准家长党｜后室中文写手&基金会中分写手｜戒od 戒自伤 极少见证｜可以叫咱小琳 琳琳 琳酱 琳大王｜“化作余烬，鏖战到底”｜恒星版：@AAcer_Freilyns",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 160,
+                "start": 145,
+                "username": "AAcer_Freilyns"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "GAHT-Eridani.site",
+                "end": 23,
+                "expanded_url": "https://GAHT-Eridani.site",
+                "start": 0,
+                "url": "https://t.co/z5zxiKFL1z"
+              }
+            ]
+          }
+        },
+        "id": "1929798380240465921",
+        "is_identity_verified": false,
+        "location": "金星 伊什塔高地",
+        "most_recent_tweet_id": "2116796379335106678",
+        "name": "🌙艾丝尔娜·芙蕾琳🌙ᴹᴷ⁻ᴱᵐᵇᵉʳ",
+        "pinned_tweet_id": "2115006050722267490",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929798380240465921/1786959116",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113196929442369536/nIhu5qWu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3875,
+          "following_count": 1080,
+          "like_count": 8353,
+          "listed_count": 1,
+          "media_count": 920,
+          "tweet_count": 4517
+        },
+        "url": "https://t.co/z5zxiKFL1z",
+        "username": "AacerF59616",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

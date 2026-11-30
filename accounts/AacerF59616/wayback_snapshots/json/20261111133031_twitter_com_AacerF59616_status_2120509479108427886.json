@@ -1,0 +1,383 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2120505779342241793",
+        "3_2120505779640008704",
+        "3_2120505779308593152",
+        "3_2120505779312906241"
+      ]
+    },
+    "author_id": "1929798380240465921",
+    "conversation_id": "2120509479108427886",
+    "created_at": "2026-11-11T13:30:31.000Z",
+    "display_text_range": [
+      0,
+      147
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-11T14:30:09.000Z",
+      "edits_remaining": 4,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2120509386074558957",
+      "2120509479108427886"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/DjJJ8HpOPu",
+          "end": 171,
+          "expanded_url": "https://x.com/AacerF59616/status/2120509479108427886/photo/1",
+          "media_key": "3_2120505779342241793",
+          "start": 148,
+          "url": "https://t.co/DjJJ8HpOPu"
+        },
+        {
+          "display_url": "pic.x.com/DjJJ8HpOPu",
+          "end": 171,
+          "expanded_url": "https://x.com/AacerF59616/status/2120509479108427886/photo/1",
+          "media_key": "3_2120505779640008704",
+          "start": 148,
+          "url": "https://t.co/DjJJ8HpOPu"
+        },
+        {
+          "display_url": "pic.x.com/DjJJ8HpOPu",
+          "end": 171,
+          "expanded_url": "https://x.com/AacerF59616/status/2120509479108427886/photo/1",
+          "media_key": "3_2120505779308593152",
+          "start": 148,
+          "url": "https://t.co/DjJJ8HpOPu"
+        },
+        {
+          "display_url": "pic.x.com/DjJJ8HpOPu",
+          "end": 171,
+          "expanded_url": "https://x.com/AacerF59616/status/2120509479108427886/photo/1",
+          "media_key": "3_2120505779312906241",
+          "start": 148,
+          "url": "https://t.co/DjJJ8HpOPu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120509479108427886",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2120505779342241793"
+      },
+      {
+        "media_key": "3_2120505779640008704"
+      },
+      {
+        "media_key": "3_2120505779308593152"
+      },
+      {
+        "media_key": "3_2120505779312906241"
+      }
+    ],
+    "note_tweet": {
+      "entities": {},
+      "text": "药物速查目录现已更新，重新设计了不同的按键，同时为全部药物设计了相关的小logo以便于可视化，你现在可以更为直观的查找所需药物了\n\n另外再次重点强调，不要使用包括达英-35在内的各种短效避孕药来进行GAHT，如果已经在使用请尽快停用并换用为现行照护标准（WPATH SOC8）推荐的GAHT用药\n\n祝所有姐妹可以安全用药，健康的进行GAHT，健康的继续生活，都能被当成小姑娘\n\n——来自GAHT-Eridani v26.11.4"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "药物速查目录现已更新，重新设计了不同的按键，同时为全部药物设计了相关的小logo以便于可视化，你现在可以更为直观的查找所需药物了\n\n另外再次重点强调，不要使用包括达英-35在内的各种短效避孕药来进行GAHT，如果已经在使用请尽快停用并换用为现行照护标准（WPATH SOC8）推荐的GAHT用药 https://t.co/DjJJ8HpOPu"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1277,
+        "media_key": "3_2120505779342241793",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW2MxXnbcAE4EfT.jpg",
+        "width": 1175
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2120505779640008704",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW2MxYubAAACGgg.jpg",
+        "width": 890
+      },
+      {
+        "height": 1804,
+        "media_key": "3_2120505779308593152",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW2MxXfaAAAxj8t.jpg",
+        "width": 1033
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2120505779312906241",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW2MxXgb0AEY-3o.jpg",
+        "width": 866
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120505779342241793",
+            "3_2120505779640008704",
+            "3_2120505779308593152",
+            "3_2120505779312906241"
+          ]
+        },
+        "author_id": "1929798380240465921",
+        "conversation_id": "2120509386074558957",
+        "created_at": "2026-11-11T13:30:09.000Z",
+        "display_text_range": [
+          0,
+          147
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T14:30:09.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120509386074558957",
+          "2120509479108427886"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/iX1AOtx8Kv",
+              "end": 171,
+              "expanded_url": "https://x.com/AacerF59616/status/2120509386074558957/photo/1",
+              "media_key": "3_2120505779342241793",
+              "start": 148,
+              "url": "https://t.co/iX1AOtx8Kv"
+            },
+            {
+              "display_url": "pic.x.com/iX1AOtx8Kv",
+              "end": 171,
+              "expanded_url": "https://x.com/AacerF59616/status/2120509386074558957/photo/1",
+              "media_key": "3_2120505779640008704",
+              "start": 148,
+              "url": "https://t.co/iX1AOtx8Kv"
+            },
+            {
+              "display_url": "pic.x.com/iX1AOtx8Kv",
+              "end": 171,
+              "expanded_url": "https://x.com/AacerF59616/status/2120509386074558957/photo/1",
+              "media_key": "3_2120505779308593152",
+              "start": 148,
+              "url": "https://t.co/iX1AOtx8Kv"
+            },
+            {
+              "display_url": "pic.x.com/iX1AOtx8Kv",
+              "end": 171,
+              "expanded_url": "https://x.com/AacerF59616/status/2120509386074558957/photo/1",
+              "media_key": "3_2120505779312906241",
+              "start": 148,
+              "url": "https://t.co/iX1AOtx8Kv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120509386074558957",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120505779342241793"
+          },
+          {
+            "media_key": "3_2120505779640008704"
+          },
+          {
+            "media_key": "3_2120505779308593152"
+          },
+          {
+            "media_key": "3_2120505779312906241"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "药物速查目录现已更新，重新设计了不同的按键，同时为全部药物设计了相关的小logo以便于可视化，你现在可以更为直观的查找所需药物了\n\n另外再次重点强调，不要使用包括达英-35在内的各种短效避孕药来进行GAHT，如果已经在使用请尽快停用并换用为现行照护标准（WPATH SOC8）推荐的GAHT用药\n\n祝所有姐妹可以安全用药，健康的进行GAHT，健康的继续生活，都能被当成小姑娘\n\n——来自GAHT Eridani v26.11.4"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "药物速查目录现已更新，重新设计了不同的按键，同时为全部药物设计了相关的小logo以便于可视化，你现在可以更为直观的查找所需药物了\n\n另外再次重点强调，不要使用包括达英-35在内的各种短效避孕药来进行GAHT，如果已经在使用请尽快停用并换用为现行照护标准（WPATH SOC8）推荐的GAHT用药 https://t.co/iX1AOtx8Kv"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120505779342241793",
+            "3_2120505779640008704",
+            "3_2120505779308593152",
+            "3_2120505779312906241"
+          ]
+        },
+        "author_id": "1929798380240465921",
+        "conversation_id": "2120509479108427886",
+        "created_at": "2026-11-11T13:30:31.000Z",
+        "display_text_range": [
+          0,
+          147
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T14:30:09.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120509386074558957",
+          "2120509479108427886"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/DjJJ8HpOPu",
+              "end": 171,
+              "expanded_url": "https://x.com/AacerF59616/status/2120509479108427886/photo/1",
+              "media_key": "3_2120505779342241793",
+              "start": 148,
+              "url": "https://t.co/DjJJ8HpOPu"
+            },
+            {
+              "display_url": "pic.x.com/DjJJ8HpOPu",
+              "end": 171,
+              "expanded_url": "https://x.com/AacerF59616/status/2120509479108427886/photo/1",
+              "media_key": "3_2120505779640008704",
+              "start": 148,
+              "url": "https://t.co/DjJJ8HpOPu"
+            },
+            {
+              "display_url": "pic.x.com/DjJJ8HpOPu",
+              "end": 171,
+              "expanded_url": "https://x.com/AacerF59616/status/2120509479108427886/photo/1",
+              "media_key": "3_2120505779308593152",
+              "start": 148,
+              "url": "https://t.co/DjJJ8HpOPu"
+            },
+            {
+              "display_url": "pic.x.com/DjJJ8HpOPu",
+              "end": 171,
+              "expanded_url": "https://x.com/AacerF59616/status/2120509479108427886/photo/1",
+              "media_key": "3_2120505779312906241",
+              "start": 148,
+              "url": "https://t.co/DjJJ8HpOPu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120509479108427886",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120505779342241793"
+          },
+          {
+            "media_key": "3_2120505779640008704"
+          },
+          {
+            "media_key": "3_2120505779308593152"
+          },
+          {
+            "media_key": "3_2120505779312906241"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "药物速查目录现已更新，重新设计了不同的按键，同时为全部药物设计了相关的小logo以便于可视化，你现在可以更为直观的查找所需药物了\n\n另外再次重点强调，不要使用包括达英-35在内的各种短效避孕药来进行GAHT，如果已经在使用请尽快停用并换用为现行照护标准（WPATH SOC8）推荐的GAHT用药\n\n祝所有姐妹可以安全用药，健康的进行GAHT，健康的继续生活，都能被当成小姑娘\n\n——来自GAHT-Eridani v26.11.4"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "药物速查目录现已更新，重新设计了不同的按键，同时为全部药物设计了相关的小logo以便于可视化，你现在可以更为直观的查找所需药物了\n\n另外再次重点强调，不要使用包括达英-35在内的各种短效避孕药来进行GAHT，如果已经在使用请尽快停用并换用为现行照护标准（WPATH SOC8）推荐的GAHT用药 https://t.co/DjJJ8HpOPu"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-03T07:12:53.000Z",
+        "description": "成为女生：2008.4.15｜167cm 59～62kg｜指派男性 经验女性 性别酷儿｜青春期和成年期性别不一致｜GAHT：2026.7.9｜小家长党｜后室中文写手&基金会中分写手｜戒od 戒自伤 极少见证｜可以叫咱小琳 琳琳 琳酱 琳大王\n恒星版：@AAcer_Freilyns｜自动版：@AAcerF59617",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 140,
+                "start": 125,
+                "username": "AAcer_Freilyns"
+              },
+              {
+                "end": 157,
+                "start": 145,
+                "username": "AAcerF59617"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "GAHT-Eridani.site",
+                "end": 23,
+                "expanded_url": "https://GAHT-Eridani.site",
+                "start": 0,
+                "url": "https://t.co/z5zxiKFL1z"
+              }
+            ]
+          }
+        },
+        "id": "1929798380240465921",
+        "is_identity_verified": false,
+        "location": "金星 伊什塔高地",
+        "most_recent_tweet_id": "2120509479108427886",
+        "name": "🌙艾丝尔娜·芙蕾琳🌙ᴹᴷ⁻ᴱᵐᵇᵉʳ",
+        "pinned_tweet_id": "2115006050722267490",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929798380240465921/1786959116",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113196929442369536/nIhu5qWu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3983,
+          "following_count": 1094,
+          "like_count": 8469,
+          "listed_count": 1,
+          "media_count": 1015,
+          "tweet_count": 4750
+        },
+        "url": "https://t.co/z5zxiKFL1z",
+        "username": "AacerF59616",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

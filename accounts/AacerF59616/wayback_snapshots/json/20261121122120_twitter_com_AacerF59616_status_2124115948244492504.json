@@ -1,0 +1,315 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1929798380240465921",
+    "conversation_id": "2124115948244492504",
+    "created_at": "2026-11-21T12:21:20.000Z",
+    "display_text_range": [
+      0,
+      143
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T13:11:14.000Z",
+      "edits_remaining": 4,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2124113403308622261",
+      "2124115948244492504"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/mikumi_huihui5…",
+          "end": 167,
+          "expanded_url": "https://twitter.com/mikumi_huihui5/status/2124084656010088519",
+          "start": 144,
+          "url": "https://t.co/jsdD2C8TfH"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124115948244492504",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {},
+      "text": "答案是都不对，这俩压根就没有什么直接关联，问题本身就是个非此即彼的伪命题。我一直对社群里那种“GAHT 会导致精神状态变差、甚至引发精神疾病”的说法持否定态度。GAHT 本质上就是一种治疗措施，但现在很多人要么把它过度理想化，要么又把它妖魔化。\n\n先说前半句，精神疾病并不会导致一个人去 GAHT。抑郁、焦虑这些精神问题压根不会凭空制造出性别不一致。现实里不少人在开始 GAHT 之前确实就已经有精神困扰了，但那往往是因为长期的性别不安，加上家庭和环境的压迫共同引发的——它们最多是同时出现的共病关系，或者干脆就是同一个根源长出来的两件事，而不是因为先有了精神疾病才跑去吃药。\n\n再说后半句，GAHT 同样不会直接导致精神疾病。虽然外源性激素波动确实会带来 PMS-like，让跨女在某些时候情绪不稳定、容易疲惫低落，部分抗雄药或者不合理的用药方案、剂量剧烈波动也确实可能影响情绪，但这些充其量只是治疗的副作用或者方案没调好，跟“吃药吃出精神疾病”完全是两码事。把可控的生理副作用直接扣成精神疾病，本来就很不严谨。\n\n真正把很多跨儿拖进精神问题里的，更多是现实生活里受到的次生伤害：原生家庭的冲突、经济和就业压力、社会恶意、医疗壁垒，以及开始过渡后随之而来的出柜压力和各种现实摩擦。还有一点就是前面说的“过度理想化”——有些人以为吃上药人生就能一键重启，结果发现药只能缓解一部分性别不安，解决不了现实生活的烂摊子，期望落空后的心理落差反而让人更崩溃。\n\n除此之外，社群里长期弥漫的压抑氛围，以及负面情绪的不断传播和共振，影响也大得离谱。一个人本来在现实里就已经被消耗得够呛了，天天再泡在充满绝望、内耗和焦虑的信息流里互相放大，精神状态怎么可能不越来越差？\n\n说到底，我们很多时候其实是在错误归因，把时间上的先后顺序直接理解成了因果关系。因为开始 GAHT 的这个时间节点，往往正好也是一个人开始直面现实阻力、承受家庭矛盾、深度进入跨圈社群的节点。结果现实的毒打和环境的消耗全都被算在了药片上。"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124084656010088519",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "答案是都不对，这俩压根就没有什么直接关联，问题本身就是个非此即彼的伪命题。我一直对社群里那种“GAHT 会导致精神状态变差、甚至引发精神疾病”的说法持否定态度。GAHT 本质上就是一种治疗措施，但现在很多人要么把它过度理想化，要么又把它妖魔化。\n\n先说前半句，精神疾病并不会导致一个人去 https://t.co/jsdD2C8TfH"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1929798380240465921",
+        "conversation_id": "2124113403308622261",
+        "created_at": "2026-11-21T12:11:14.000Z",
+        "display_text_range": [
+          0,
+          98
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T13:11:14.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124113403308622261",
+          "2124115948244492504"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/mikumi_huihui5…",
+              "end": 122,
+              "expanded_url": "https://twitter.com/mikumi_huihui5/status/2124084656010088519",
+              "start": 99,
+              "url": "https://t.co/jsdD2C8TfH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124113403308622261",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 27,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124084656010088519",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "答案是都不对，这俩没有什么直接关联，我对社群里所谓的“GAHT会导致精神状态变差导致精神疾病”始终持否定态度，因为GAHT本质上是一种治疗措施，但现在看来很多人都或多或少的把它给妖魔化或者理想化了 https://t.co/jsdD2C8TfH"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1929798380240465921",
+        "conversation_id": "2124115948244492504",
+        "created_at": "2026-11-21T12:21:20.000Z",
+        "display_text_range": [
+          0,
+          143
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T13:11:14.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124113403308622261",
+          "2124115948244492504"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/mikumi_huihui5…",
+              "end": 167,
+              "expanded_url": "https://twitter.com/mikumi_huihui5/status/2124084656010088519",
+              "start": 144,
+              "url": "https://t.co/jsdD2C8TfH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124115948244492504",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "答案是都不对，这俩压根就没有什么直接关联，问题本身就是个非此即彼的伪命题。我一直对社群里那种“GAHT 会导致精神状态变差、甚至引发精神疾病”的说法持否定态度。GAHT 本质上就是一种治疗措施，但现在很多人要么把它过度理想化，要么又把它妖魔化。\n\n先说前半句，精神疾病并不会导致一个人去 GAHT。抑郁、焦虑这些精神问题压根不会凭空制造出性别不一致。现实里不少人在开始 GAHT 之前确实就已经有精神困扰了，但那往往是因为长期的性别不安，加上家庭和环境的压迫共同引发的——它们最多是同时出现的共病关系，或者干脆就是同一个根源长出来的两件事，而不是因为先有了精神疾病才跑去吃药。\n\n再说后半句，GAHT 同样不会直接导致精神疾病。虽然外源性激素波动确实会带来 PMS-like，让跨女在某些时候情绪不稳定、容易疲惫低落，部分抗雄药或者不合理的用药方案、剂量剧烈波动也确实可能影响情绪，但这些充其量只是治疗的副作用或者方案没调好，跟“吃药吃出精神疾病”完全是两码事。把可控的生理副作用直接扣成精神疾病，本来就很不严谨。\n\n真正把很多跨儿拖进精神问题里的，更多是现实生活里受到的次生伤害：原生家庭的冲突、经济和就业压力、社会恶意、医疗壁垒，以及开始过渡后随之而来的出柜压力和各种现实摩擦。还有一点就是前面说的“过度理想化”——有些人以为吃上药人生就能一键重启，结果发现药只能缓解一部分性别不安，解决不了现实生活的烂摊子，期望落空后的心理落差反而让人更崩溃。\n\n除此之外，社群里长期弥漫的压抑氛围，以及负面情绪的不断传播和共振，影响也大得离谱。一个人本来在现实里就已经被消耗得够呛了，天天再泡在充满绝望、内耗和焦虑的信息流里互相放大，精神状态怎么可能不越来越差？\n\n说到底，我们很多时候其实是在错误归因，把时间上的先后顺序直接理解成了因果关系。因为开始 GAHT 的这个时间节点，往往正好也是一个人开始直面现实阻力、承受家庭矛盾、深度进入跨圈社群的节点。结果现实的毒打和环境的消耗全都被算在了药片上。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124084656010088519",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "答案是都不对，这俩压根就没有什么直接关联，问题本身就是个非此即彼的伪命题。我一直对社群里那种“GAHT 会导致精神状态变差、甚至引发精神疾病”的说法持否定态度。GAHT 本质上就是一种治疗措施，但现在很多人要么把它过度理想化，要么又把它妖魔化。\n\n先说前半句，精神疾病并不会导致一个人去 https://t.co/jsdD2C8TfH"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1845674780416208897",
+        "conversation_id": "2124084656010088519",
+        "created_at": "2026-11-21T10:17:00.000Z",
+        "display_text_range": [
+          0,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T11:17:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124084656010088519"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2124084656010088519",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 597,
+          "like_count": 9,
+          "quote_count": 1,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "究竟是精神疾病导致了hrt，还是hrt导致了精神疾病？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-03T07:12:53.000Z",
+        "description": "成为女生：2008.4.15｜167cm 60kg｜有Y染的女生 男的女孩子 小男女孩｜青春期和成年期性别不一致｜GAHT：2026.7.9｜小家长党｜肇庆第一药娘｜戒od 戒自伤 极少见证｜可以叫咱小琳 琳琳 琳酱 琳大王\n家兔：@AmanomiyaSakuya\n恒星版：@AAcer_Freilyns",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 132,
+                "start": 116,
+                "username": "AmanomiyaSakuya"
+              },
+              {
+                "end": 152,
+                "start": 137,
+                "username": "AAcer_Freilyns"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "GAHT-Eridani.site",
+                "end": 23,
+                "expanded_url": "https://GAHT-Eridani.site",
+                "start": 0,
+                "url": "https://t.co/z5zxiKFdc1"
+              }
+            ]
+          }
+        },
+        "id": "1929798380240465921",
+        "is_identity_verified": false,
+        "location": "金星 伊什塔高地",
+        "most_recent_tweet_id": "2124115948244492504",
+        "name": "🌙艾丝尔娜·芙蕾琳🌙ᴹᴷ⁻ᴱᵐᵇᵉʳ",
+        "pinned_tweet_id": "2115006050722267490",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929798380240465921/1794939997",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113196929442369536/nIhu5qWu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4268,
+          "following_count": 1103,
+          "like_count": 8490,
+          "listed_count": 1,
+          "media_count": 1118,
+          "tweet_count": 4987
+        },
+        "url": "https://t.co/z5zxiKFdc1",
+        "username": "AacerF59616",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-10-14T03:55:43.000Z",
+        "description": "同类互fo\n买糖🍬/药物咨询🍥/扩列\nTG消息秒回：https://t.co/mhMUnF6GNe\n微信：mikumi22334\nqq:2198850363\n21|心理委员|依存症|mtf|xyn|二次元|特别粘人|不可以欺负我|特别害羞|杂鱼|腹黑|病娇|缺爱|抖M/S|重抑",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/mikumi_huihui",
+                "end": 49,
+                "expanded_url": "http://t.me/mikumi_huihui",
+                "start": 26,
+                "url": "https://t.co/mhMUnF6GNe"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/mikumi_huihui",
+                "end": 23,
+                "expanded_url": "http://t.me/mikumi_huihui",
+                "start": 0,
+                "url": "https://t.co/mhMUnF6GNe"
+              }
+            ]
+          }
+        },
+        "id": "1845674780416208897",
+        "is_identity_verified": false,
+        "location": "東亞",
+        "most_recent_tweet_id": "2124114855175016492",
+        "name": "惠惠(糖🍥商)🏳️‍⚧️（中二病也要mtf）",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1845674780416208897/1793421305",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116388405701693440/9u0klEbP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8655,
+          "following_count": 1163,
+          "like_count": 5777,
+          "listed_count": 8,
+          "media_count": 411,
+          "tweet_count": 2399
+        },
+        "url": "https://t.co/mhMUnF6GNe",
+        "username": "mikumi_huihui5",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

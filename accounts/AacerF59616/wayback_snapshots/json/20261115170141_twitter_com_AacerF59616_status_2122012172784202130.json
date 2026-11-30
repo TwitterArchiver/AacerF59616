@@ -1,0 +1,253 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1929798380240465921",
+    "conversation_id": "2122012172784202130",
+    "created_at": "2026-11-15T17:01:41.000Z",
+    "display_text_range": [
+      0,
+      40
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T18:01:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2122012172784202130"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/LOVE0622Y/stat…",
+          "end": 64,
+          "expanded_url": "https://twitter.com/LOVE0622Y/status/2121872452464886077",
+          "start": 41,
+          "url": "https://t.co/rcAWKpLDmE"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122012172784202130",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121872452464886077",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "逗逗你的呀，你不跟着gd的话会拉着你gd哦，大家都要先gd难受想死然后互相救赎嘛 https://t.co/rcAWKpLDmE"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1929798380240465921",
+        "conversation_id": "2122012172784202130",
+        "created_at": "2026-11-15T17:01:41.000Z",
+        "display_text_range": [
+          0,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T18:01:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122012172784202130"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/LOVE0622Y/stat…",
+              "end": 64,
+              "expanded_url": "https://twitter.com/LOVE0622Y/status/2121872452464886077",
+              "start": 41,
+              "url": "https://t.co/rcAWKpLDmE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122012172784202130",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121872452464886077",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "逗逗你的呀，你不跟着gd的话会拉着你gd哦，大家都要先gd难受想死然后互相救赎嘛 https://t.co/rcAWKpLDmE"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2116695533574348800",
+        "conversation_id": "2121872452464886077",
+        "created_at": "2026-11-15T07:46:29.000Z",
+        "display_text_range": [
+          0,
+          137
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T08:46:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121872452464886077"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2121872452464886077",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 57,
+          "impression_count": 10472,
+          "like_count": 366,
+          "quote_count": 6,
+          "reply_count": 17,
+          "retweet_count": 30
+        },
+        "reply_settings": "everyone",
+        "text": "跨圈真的每天都在上演这些：\n晚吃糖羡慕早吃糖\n家暴党羡慕家长党\n身高高羡慕身高矮\n天残党羡慕天赋党\n没钱的羡慕有钱的\n未术的羡慕已术的\n没有一个跨是知足当下的，哪怕让你同时拥有家长支持、吃糖早、身高矮、长得漂亮、家里有矿、已经完成手术，你也会gd为什么自己不是生来就是女孩子"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-03T07:12:53.000Z",
+        "description": "成为女生：2008.4.15｜167cm 59～62kg｜指派男性 经验女性 性别酷儿｜青春期和成年期性别不一致｜GAHT：2026.7.9｜小家长党｜后室中文写手&基金会中分写手｜戒od 戒自伤 极少见证｜可以叫咱小琳 琳琳 琳酱 琳大王\n恒星版：@AAcer_Freilyns｜自动版：@AAcerF59617",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 140,
+                "start": 125,
+                "username": "AAcer_Freilyns"
+              },
+              {
+                "end": 157,
+                "start": 145,
+                "username": "AAcerF59617"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "GAHT-Eridani.site",
+                "end": 23,
+                "expanded_url": "https://GAHT-Eridani.site",
+                "start": 0,
+                "url": "https://t.co/z5zxiKFL1z"
+              }
+            ]
+          }
+        },
+        "id": "1929798380240465921",
+        "is_identity_verified": false,
+        "location": "金星 伊什塔高地",
+        "most_recent_tweet_id": "2122012172784202130",
+        "name": "🌙艾丝尔娜·芙蕾琳🌙ᴹᴷ⁻ᴱᵐᵇᵉʳ",
+        "pinned_tweet_id": "2115006050722267490",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929798380240465921/1786959116",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113196929442369536/nIhu5qWu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4076,
+          "following_count": 1094,
+          "like_count": 8479,
+          "listed_count": 1,
+          "media_count": 1058,
+          "tweet_count": 4826
+        },
+        "url": "https://t.co/z5zxiKFL1z",
+        "username": "AacerF59616",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-01T00:56:09.000Z",
+        "description": "已去勢MTF，hrt治療中\ncrush: @GanYuluo",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 30,
+                "start": 21,
+                "username": "GanYuluo"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "transnav.org",
+                "end": 23,
+                "expanded_url": "http://transnav.org",
+                "start": 0,
+                "url": "https://t.co/o1xjt9aeli"
+              }
+            ]
+          }
+        },
+        "id": "2116695533574348800",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121974858460577890",
+        "name": "0622Y🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2116695533574348800/1793946874",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118591556878028800/8gzkjsj0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 793,
+          "following_count": 15,
+          "like_count": 94,
+          "listed_count": 2,
+          "media_count": 22,
+          "tweet_count": 132
+        },
+        "url": "https://t.co/o1xjt9aeli",
+        "username": "LOVE0622Y",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

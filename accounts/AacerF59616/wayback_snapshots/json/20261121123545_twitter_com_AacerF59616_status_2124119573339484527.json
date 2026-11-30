@@ -1,0 +1,305 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2124119329214271488"
+      ]
+    },
+    "author_id": "1929798380240465921",
+    "conversation_id": "2124119573339484527",
+    "created_at": "2026-11-21T12:35:45.000Z",
+    "display_text_range": [
+      0,
+      55
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T13:35:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2124119573339484527"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/FIKrV4MBBk",
+          "end": 79,
+          "expanded_url": "https://x.com/AacerF59616/status/2124119573339484527/photo/1",
+          "media_key": "3_2124119329214271488",
+          "start": 56,
+          "url": "https://t.co/FIKrV4MBBk"
+        },
+        {
+          "display_url": "x.com/Jacobaaaaa154/…",
+          "end": 103,
+          "expanded_url": "https://twitter.com/Jacobaaaaa154/status/2124118129773248948",
+          "start": 80,
+          "url": "https://t.co/mlap5klFnT"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124119573339484527",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2124119329214271488"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124118129773248948",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "同样离上岸还远着，不抱啥希望了能拿到老马的金币就拿，要拿不到就算了，本来上推也只是为了发表发表自己的观点什么的 https://t.co/FIKrV4MBBk https://t.co/mlap5klFnT"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2780,
+        "media_key": "3_2124119329214271488",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXpjRp5bkAA2OWW.jpg",
+        "width": 1264
+      },
+      {
+        "height": 711,
+        "media_key": "3_2124105606495981569",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXpWy4yb0AEq6JO.png",
+        "width": 579
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124119329214271488"
+          ]
+        },
+        "author_id": "1929798380240465921",
+        "conversation_id": "2124119573339484527",
+        "created_at": "2026-11-21T12:35:45.000Z",
+        "display_text_range": [
+          0,
+          55
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T13:35:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124119573339484527"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/FIKrV4MBBk",
+              "end": 79,
+              "expanded_url": "https://x.com/AacerF59616/status/2124119573339484527/photo/1",
+              "media_key": "3_2124119329214271488",
+              "start": 56,
+              "url": "https://t.co/FIKrV4MBBk"
+            },
+            {
+              "display_url": "x.com/Jacobaaaaa154/…",
+              "end": 103,
+              "expanded_url": "https://twitter.com/Jacobaaaaa154/status/2124118129773248948",
+              "start": 80,
+              "url": "https://t.co/mlap5klFnT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124119573339484527",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124119329214271488"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124118129773248948",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "同样离上岸还远着，不抱啥希望了能拿到老马的金币就拿，要拿不到就算了，本来上推也只是为了发表发表自己的观点什么的 https://t.co/FIKrV4MBBk https://t.co/mlap5klFnT"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124105606495981569"
+          ]
+        },
+        "author_id": "2757796010",
+        "conversation_id": "2124118129773248948",
+        "created_at": "2026-11-21T12:30:01.000Z",
+        "display_text_range": [
+          0,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T13:30:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124118129773248948"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/fvxJpdCJvG",
+              "end": 73,
+              "expanded_url": "https://x.com/Jacobaaaaa154/status/2124118129773248948/photo/1",
+              "media_key": "3_2124105606495981569",
+              "start": 50,
+              "url": "https://t.co/fvxJpdCJvG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124118129773248948",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124105606495981569"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 23,
+          "like_count": 1,
+          "quote_count": 1,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "看到今天大家都在晒工资，\n\n我心里很不是滋味。。因为我连晒的资格都没有\n\n我什么时候可以上岸啊😭😭 https://t.co/fvxJpdCJvG"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-03T07:12:53.000Z",
+        "description": "成为女生：2008.4.15｜167cm 60kg｜有Y染的女生 男的女孩子 小男女孩｜青春期和成年期性别不一致｜GAHT：2026.7.9｜小家长党｜肇庆第一药娘｜戒od 戒自伤 极少见证｜可以叫咱小琳 琳琳 琳酱 琳大王\n家兔：@AmanomiyaSakuya\n恒星版：@AAcer_Freilyns",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 132,
+                "start": 116,
+                "username": "AmanomiyaSakuya"
+              },
+              {
+                "end": 152,
+                "start": 137,
+                "username": "AAcer_Freilyns"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "GAHT-Eridani.site",
+                "end": 23,
+                "expanded_url": "https://GAHT-Eridani.site",
+                "start": 0,
+                "url": "https://t.co/z5zxiKFdc1"
+              }
+            ]
+          }
+        },
+        "id": "1929798380240465921",
+        "is_identity_verified": false,
+        "location": "金星 伊什塔高地",
+        "most_recent_tweet_id": "2124119573339484527",
+        "name": "🌙艾丝尔娜·芙蕾琳🌙ᴹᴷ⁻ᴱᵐᵇᵉʳ",
+        "pinned_tweet_id": "2115006050722267490",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929798380240465921/1794939997",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113196929442369536/nIhu5qWu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4268,
+          "following_count": 1103,
+          "like_count": 8490,
+          "listed_count": 1,
+          "media_count": 1120,
+          "tweet_count": 4989
+        },
+        "url": "https://t.co/z5zxiKFdc1",
+        "username": "AacerF59616",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2014-08-23T05:20:03.000Z",
+        "description": "💻 数据库运维工程师｜DBA\n\n🤖 AI 爱好者｜探索 AI 工具与前沿科技\n\n🎨 AI 绘图｜分享创作与灵感\n\n📈 美股投资｜关注科技股与市场趋势\n\n🤝 分享经验、交流观点、欢迎同好关注",
+        "id": "2757796010",
+        "is_identity_verified": false,
+        "location": "奶蛙村",
+        "most_recent_tweet_id": "2124118129773248948",
+        "name": "Jacob│AIart",
+        "pinned_tweet_id": "2115015240098398622",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2757796010/1790869044",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2057085462289022976/f3zXSLgT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7336,
+          "following_count": 5686,
+          "like_count": 29387,
+          "listed_count": 15,
+          "media_count": 1559,
+          "tweet_count": 22649
+        },
+        "url": "",
+        "username": "Jacobaaaaa154",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

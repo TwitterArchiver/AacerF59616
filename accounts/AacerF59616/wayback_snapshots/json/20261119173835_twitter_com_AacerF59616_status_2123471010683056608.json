@@ -1,0 +1,261 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1929798380240465921",
+    "conversation_id": "2123471010683056608",
+    "created_at": "2026-11-19T17:38:35.000Z",
+    "display_text_range": [
+      0,
+      89
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T18:38:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2123471010683056608"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/KasiTelo/statu…",
+          "end": 113,
+          "expanded_url": "https://twitter.com/KasiTelo/status/2123255188287045896",
+          "start": 90,
+          "url": "https://t.co/hDLWOXYGz5"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123471010683056608",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {},
+      "text": "先搞清楚文化符号到底能代表什么、不能代表什么吧。🏳️‍⚧️和🍥本质上就是社群标识，它们能代表的是一个人的身份认同、所属的群体语境，或者在网上用来快速识别同类、方便交流互助的暗号。\n\n但文化符号代表不了具体某个人的性格、谈吐和行为方式，更不可能直接绑定某种性别气质。说到底这只是两个用来表意的字符，本身既没有生理属性也没有人格特征，压根承载不了什么所谓的性别味。\n\n再说，你嘴里的“男人味”到底是什么？既然有男人味，那是不是还有对应的“女人味”？这两个词到底是怎么定义的，有没有客观的量化标准？总不能是主页挂一个🍥就涨五十点男人味，删掉了立马自动变成纯正女人味吧。\n\n顺着往下问，得出“挂这两个符号=有男人味”这个结论，到底是基于什么来判断的，又经过了什么充分的论证？既给不出明确的定义，也拿不出可验证的依据，无非就是把自己平时刷到的某些刻板印象和主观反感打包成一个含糊的词，直接当成既定事实扔出来罢了。\n\n自己想隐身不挂标签完全是个人自由，没人拦着。但连“男人味”是什么都界定不清楚，就凭着一套没标准、没依据、也没经过任何论证的主观观感，跑去对别人挂什么文化符号指手画脚，甚至叫人“赶快摘下来”，除了暴露自己的偏见之外，其实什么也证明不了。"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123255188287045896",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "先搞清楚文化符号到底能代表什么、不能代表什么吧。🏳️‍⚧️和🍥本质上就是社群标识，它们能代表的是一个人的身份认同、所属的群体语境，或者在网上用来快速识别同类、方便交流互助的暗号。 https://t.co/hDLWOXYGz5"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1929798380240465921",
+        "conversation_id": "2123471010683056608",
+        "created_at": "2026-11-19T17:38:35.000Z",
+        "display_text_range": [
+          0,
+          89
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T18:38:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123471010683056608"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/KasiTelo/statu…",
+              "end": 113,
+              "expanded_url": "https://twitter.com/KasiTelo/status/2123255188287045896",
+              "start": 90,
+              "url": "https://t.co/hDLWOXYGz5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123471010683056608",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "先搞清楚文化符号到底能代表什么、不能代表什么吧。🏳️‍⚧️和🍥本质上就是社群标识，它们能代表的是一个人的身份认同、所属的群体语境，或者在网上用来快速识别同类、方便交流互助的暗号。\n\n但文化符号代表不了具体某个人的性格、谈吐和行为方式，更不可能直接绑定某种性别气质。说到底这只是两个用来表意的字符，本身既没有生理属性也没有人格特征，压根承载不了什么所谓的性别味。\n\n再说，你嘴里的“男人味”到底是什么？既然有男人味，那是不是还有对应的“女人味”？这两个词到底是怎么定义的，有没有客观的量化标准？总不能是主页挂一个🍥就涨五十点男人味，删掉了立马自动变成纯正女人味吧。\n\n顺着往下问，得出“挂这两个符号=有男人味”这个结论，到底是基于什么来判断的，又经过了什么充分的论证？既给不出明确的定义，也拿不出可验证的依据，无非就是把自己平时刷到的某些刻板印象和主观反感打包成一个含糊的词，直接当成既定事实扔出来罢了。\n\n自己想隐身不挂标签完全是个人自由，没人拦着。但连“男人味”是什么都界定不清楚，就凭着一套没标准、没依据、也没经过任何论证的主观观感，跑去对别人挂什么文化符号指手画脚，甚至叫人“赶快摘下来”，除了暴露自己的偏见之外，其实什么也证明不了。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123255188287045896",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "先搞清楚文化符号到底能代表什么、不能代表什么吧。🏳️‍⚧️和🍥本质上就是社群标识，它们能代表的是一个人的身份认同、所属的群体语境，或者在网上用来快速识别同类、方便交流互助的暗号。 https://t.co/hDLWOXYGz5"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2068553063057829888",
+        "conversation_id": "2123255188287045896",
+        "created_at": "2026-11-19T03:20:59.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T04:20:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123255188287045896"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/KasiTelo/statu…",
+              "end": 48,
+              "expanded_url": "https://twitter.com/KasiTelo/status/2122146613439483947",
+              "start": 25,
+              "url": "https://t.co/eOc4fUx6xc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123255188287045896",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 2438,
+          "like_count": 46,
+          "quote_count": 1,
+          "reply_count": 6,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122146613439483947",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "很多时候摘下🏳️‍⚧️🍥象征着跨女的第一次成长😌 https://t.co/eOc4fUx6xc"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-03T07:12:53.000Z",
+        "description": "成为女生：2008.4.15｜167cm 60kg｜有Y染的女生 男的女孩子 小男女孩｜青春期和成年期性别不一致｜GAHT：2026.7.9｜小家长党｜肇庆第一药娘｜戒od 戒自伤 极少见证｜可以叫咱小琳 琳琳 琳酱 琳大王\n家兔：@AmanomiyaSakuya\n恒星版：@AAcer_Freilyns",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 132,
+                "start": 116,
+                "username": "AmanomiyaSakuya"
+              },
+              {
+                "end": 152,
+                "start": 137,
+                "username": "AAcer_Freilyns"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "GAHT-Eridani.site",
+                "end": 23,
+                "expanded_url": "https://GAHT-Eridani.site",
+                "start": 0,
+                "url": "https://t.co/z5zxiKFdc1"
+              }
+            ]
+          }
+        },
+        "id": "1929798380240465921",
+        "is_identity_verified": false,
+        "location": "金星 伊什塔高地",
+        "most_recent_tweet_id": "2123471010683056608",
+        "name": "🌙艾丝尔娜·芙蕾琳🌙ᴹᴷ⁻ᴱᵐᵇᵉʳ",
+        "pinned_tweet_id": "2115006050722267490",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929798380240465921/1794939997",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113196929442369536/nIhu5qWu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4244,
+          "following_count": 1101,
+          "like_count": 8486,
+          "listed_count": 1,
+          "media_count": 1097,
+          "tweet_count": 4943
+        },
+        "url": "https://t.co/z5zxiKFdc1",
+        "username": "AacerF59616",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-21T04:35:27.000Z",
+        "description": "Lon\n@KasiLapisi",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 4,
+                "username": "KasiLapisi"
+              }
+            ]
+          }
+        },
+        "id": "2068553063057829888",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123355395104317797",
+        "name": "Kasi⚢ 𐃈",
+        "pinned_tweet_id": "2081940614749552752",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119758755357442048/Sxal_EtN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 138,
+          "following_count": 104,
+          "like_count": 2208,
+          "listed_count": 0,
+          "media_count": 8,
+          "tweet_count": 252
+        },
+        "url": "",
+        "username": "KasiTelo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,258 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1929798380240465921",
+    "conversation_id": "2114598534251217263",
+    "created_at": "2026-10-26T06:02:32.000Z",
+    "display_text_range": [
+      0,
+      113
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T07:02:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2114598534251217263"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Jellyfi7788510…",
+          "end": 137,
+          "expanded_url": "https://twitter.com/Jellyfi77885103/status/2114595033513107539",
+          "start": 114,
+          "url": "https://t.co/Ip8TuKGx8K"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114598534251217263",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {},
+      "text": "你把对事实的描述和经验性别混为一谈了。我也并不觉得性别是由且仅仅由你所谓的“性别认同”或者单一的经验性别来决定的，因为 Gender 本来就不是靠单一变量就能简单拍板的东西，谁告诉你 Gender 是可以这么简单拿来下定义的？\n\n指派性别确实是外界给我的指认，我说自己被外界指派为男性、身上有男性生理特征，都只是在描述实际情况。我承认指派性别，只是不回避我被这样指派过的现实状态，而非在自己的性别体验里感受到过自己是男性。我说自己是男的女孩子，前面的“男的”只是在客观描述生物学和指派现状，后面的“女孩子”才是我的经验性别。\n\n非要给指派性别和经验性别搞假二分、把它们强行对立起来，然后仅仅因为我可以兼容两边，就硬往我头上推一个我从来没有体验过的性别，再借此说我不符合 Mtf 的定义，差不多得了，我的忍耐也是有限度的。"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114595033513107539",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "你把对事实的描述和经验性别混为一谈了。我也并不觉得性别是由且仅仅由你所谓的“性别认同”或者单一的经验性别来决定的，因为 Gender 本来就不是靠单一变量就能简单拍板的东西，谁告诉你 Gender 是可以这么简单拿来下定义的？ https://t.co/Ip8TuKGx8K"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1929798380240465921",
+        "conversation_id": "2114598534251217263",
+        "created_at": "2026-10-26T06:02:32.000Z",
+        "display_text_range": [
+          0,
+          113
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T07:02:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114598534251217263"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Jellyfi7788510…",
+              "end": 137,
+              "expanded_url": "https://twitter.com/Jellyfi77885103/status/2114595033513107539",
+              "start": 114,
+              "url": "https://t.co/Ip8TuKGx8K"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114598534251217263",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "你把对事实的描述和经验性别混为一谈了。我也并不觉得性别是由且仅仅由你所谓的“性别认同”或者单一的经验性别来决定的，因为 Gender 本来就不是靠单一变量就能简单拍板的东西，谁告诉你 Gender 是可以这么简单拿来下定义的？\n\n指派性别确实是外界给我的指认，我说自己被外界指派为男性、身上有男性生理特征，都只是在描述实际情况。我承认指派性别，只是不回避我被这样指派过的现实状态，而非在自己的性别体验里感受到过自己是男性。我说自己是男的女孩子，前面的“男的”只是在客观描述生物学和指派现状，后面的“女孩子”才是我的经验性别。\n\n非要给指派性别和经验性别搞假二分、把它们强行对立起来，然后仅仅因为我可以兼容两边，就硬往我头上推一个我从来没有体验过的性别，再借此说我不符合 Mtf 的定义，差不多得了，我的忍耐也是有限度的。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114595033513107539",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "你把对事实的描述和经验性别混为一谈了。我也并不觉得性别是由且仅仅由你所谓的“性别认同”或者单一的经验性别来决定的，因为 Gender 本来就不是靠单一变量就能简单拍板的东西，谁告诉你 Gender 是可以这么简单拿来下定义的？ https://t.co/Ip8TuKGx8K"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1408751443360710662",
+        "conversation_id": "2114593218822336763",
+        "created_at": "2026-10-26T05:48:37.000Z",
+        "display_text_range": [
+          13,
+          151
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T06:48:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114595033513107539"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1929798380240465921",
+              "start": 0,
+              "username": "AacerF59616"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114595033513107539",
+        "in_reply_to_user_id": "1929798380240465921",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 21,
+          "like_count": 2,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114593218822336763",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AacerF59616 我不知道“承认指派性别”是什么东西，指派性别就是社会对性别的误认，为什么要承认一个错误的指认？\n\n因此我也不理解什么“男的女孩子”。性别由且仅仅由性别认同决定，如果你的性别认同是与指派性别并不是完全相悖的，那么意味着你其实存在对男性的认同，那你当然不符合 mtf 的一般定义。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-03T07:12:53.000Z",
+        "description": "成为女生：2008.4.15｜167cm 61～64kg BMI 22+｜指派男性 经验女性 性别酷儿｜青春期和成年期性别不一致｜GAHT：2026.7.9｜准家长党｜后室中文写手&基金会中分写手｜戒od 戒自伤 极少见证｜可以叫咱小琳 琳琳 琳酱 琳大王｜“化作余烬，鏖战到底”｜恒星版：@AAcer_Freilyns",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 160,
+                "start": 145,
+                "username": "AAcer_Freilyns"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+DIuQ66cDwOwyM…",
+                "end": 23,
+                "expanded_url": "https://t.me/+DIuQ66cDwOwyMDZl",
+                "start": 0,
+                "url": "https://t.co/tjXQmF2PY3"
+              }
+            ]
+          }
+        },
+        "id": "1929798380240465921",
+        "is_identity_verified": false,
+        "location": "金星 伊什塔高地",
+        "most_recent_tweet_id": "2114598534251217263",
+        "name": "🌙艾丝尔娜·芙蕾琳🌙ᴹᴷ⁻ᴱᵐᵇᵉʳ",
+        "pinned_tweet_id": "2107414563687903697",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929798380240465921/1786959116",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113196929442369536/nIhu5qWu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3747,
+          "following_count": 1073,
+          "like_count": 8330,
+          "listed_count": 1,
+          "media_count": 874,
+          "tweet_count": 4375
+        },
+        "url": "https://t.co/tjXQmF2PY3",
+        "username": "AacerF59616",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-06-26T11:38:21.000Z",
+        "description": "🍥🏳️‍⚧️🏳️‍🌈🇦🇶\nMeat is girl, girl is meat.\n\nLet we do a dance of hope for future.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jellyfish43147",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jellyfish43147",
+                "start": 0,
+                "url": "https://t.co/GIVt279Ba7"
+              }
+            ]
+          }
+        },
+        "id": "1408751443360710662",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114595033513107539",
+        "name": "果冻鱼",
+        "pinned_tweet_id": "2096203051157921997",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1408751443360710662/1789768833",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109740506343452672/fWnw0ex1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 338,
+          "following_count": 288,
+          "like_count": 19440,
+          "listed_count": 1,
+          "media_count": 153,
+          "tweet_count": 4134
+        },
+        "url": "https://t.co/GIVt279Ba7",
+        "username": "Jellyfi77885103",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

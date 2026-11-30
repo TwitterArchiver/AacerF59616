@@ -1,0 +1,228 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1929798380240465921",
+    "conversation_id": "2113190915171082515",
+    "created_at": "2026-10-22T08:49:10.000Z",
+    "display_text_range": [
+      0,
+      141
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T09:49:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2113190915171082515"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/emilyzweix/sta…",
+          "end": 165,
+          "expanded_url": "https://twitter.com/emilyzweix/status/2112868134751473836",
+          "start": 142,
+          "url": "https://t.co/9ecqNnyoF2"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113190915171082515",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112868134751473836",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我有时候也会羡慕那种天赋党，不过嘛……她们好像也有羡慕我的地方就是了，有些人平常不把自己打扮和顺女一样都不敢出门，看到自己的外生殖器什么的会感觉很厌恶和烦躁，无缘无故gd，被迫选择去装顺女……所以她们有些人会羡慕我是ge主导，能把“男性特征”当作“女性特征”并且因此而感到开心什么的 https://t.co/9ecqNnyoF2"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1929798380240465921",
+        "conversation_id": "2113190915171082515",
+        "created_at": "2026-10-22T08:49:10.000Z",
+        "display_text_range": [
+          0,
+          141
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T09:49:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113190915171082515"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/emilyzweix/sta…",
+              "end": 165,
+              "expanded_url": "https://twitter.com/emilyzweix/status/2112868134751473836",
+              "start": 142,
+              "url": "https://t.co/9ecqNnyoF2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113190915171082515",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112868134751473836",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我有时候也会羡慕那种天赋党，不过嘛……她们好像也有羡慕我的地方就是了，有些人平常不把自己打扮和顺女一样都不敢出门，看到自己的外生殖器什么的会感觉很厌恶和烦躁，无缘无故gd，被迫选择去装顺女……所以她们有些人会羡慕我是ge主导，能把“男性特征”当作“女性特征”并且因此而感到开心什么的 https://t.co/9ecqNnyoF2"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2068326497006530560",
+        "conversation_id": "2112868134751473836",
+        "created_at": "2026-10-21T11:26:33.000Z",
+        "display_text_range": [
+          0,
+          125
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T12:26:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112868134751473836"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2112868134751473836",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "看到推上那些朝气蓬勃，满脸胶原蛋白，漂亮又可爱的小跨妹，说不羡慕是不可能的。\n\n有时候也在想，是否有另外一个世界的自己，在大学时也选择了去遵循自己的内心，她是否早早的变成一个漂亮的女孩子，可以无忧无虑的去追求美，追求可爱，追求性感，追求她想要的一切。\n\n年轻啊真好，没有包袱，无需权衡，而即将四十岁的我，已经没有选择的余地了，更多还是跟生活的妥协，尽量与自己和解吧"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 6,
+          "impression_count": 3214,
+          "like_count": 85,
+          "quote_count": 1,
+          "reply_count": 11,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "看到推上那些朝气蓬勃，满脸胶原蛋白，漂亮又可爱的小跨妹，说不羡慕是不可能的。\n\n有时候也在想，是否有另外一个世界的自己，在大学时也选择了去遵循自己的内心，她是否早早的变成一个漂亮的女孩子，可以无忧无虑的去追求美，追求可爱，追求性感，追求她想要的一切。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-03T07:12:53.000Z",
+        "description": "成为女生：2008.4.15｜167cm 61～64kg BMI 22+｜指派男性 经验女性 性别酷儿｜青春期和成年期性别不一致｜GAHT：2026.7.9｜准家长党｜后室中文写手&基金会中分写手｜戒od 戒自伤 极少见证｜可以叫咱小琳 琳琳 琳酱 琳大王｜“化作余烬，鏖战到底”｜恒星版：@AAcer_Freilyns",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 160,
+                "start": 145,
+                "username": "AAcer_Freilyns"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+DIuQ66cDwOwyM…",
+                "end": 23,
+                "expanded_url": "https://t.me/+DIuQ66cDwOwyMDZl",
+                "start": 0,
+                "url": "https://t.co/tjXQmF2PY3"
+              }
+            ]
+          }
+        },
+        "id": "1929798380240465921",
+        "is_identity_verified": false,
+        "location": "金星 伊什塔高地",
+        "most_recent_tweet_id": "2113190915171082515",
+        "name": "🌙艾丝尔娜·芙蕾琳🌙ᴹᴷ⁻ᴱᵐᵇᵉʳ",
+        "pinned_tweet_id": "2107414563687903697",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929798380240465921/1786959116",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096454504409669632/Tay42YQX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3711,
+          "following_count": 1070,
+          "like_count": 8318,
+          "listed_count": 1,
+          "media_count": 842,
+          "tweet_count": 4268
+        },
+        "url": "https://t.co/tjXQmF2PY3",
+        "username": "AacerF59616",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-20T13:37:08.000Z",
+        "description": "奔四大龄MTF | 家有可爱小公主一枚 |HRT Ing  | 欢迎同类扩列  互fo请私哦~ | 程序员",
+        "id": "2068326497006530560",
+        "is_identity_verified": false,
+        "location": "China",
+        "most_recent_tweet_id": "2113184712210710979",
+        "name": "Emily🏳️‍⚧️",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109930414320254977/jmmMZQWC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2847,
+          "following_count": 483,
+          "like_count": 1357,
+          "listed_count": 5,
+          "media_count": 89,
+          "tweet_count": 1417
+        },
+        "url": "",
+        "username": "emilyzweix",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

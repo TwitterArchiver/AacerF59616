@@ -1,0 +1,216 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2113366371853815808",
+        "3_2113367893727653888"
+      ]
+    },
+    "author_id": "1929798380240465921",
+    "conversation_id": "2113370569215525174",
+    "created_at": "2026-10-22T20:43:02.000Z",
+    "display_text_range": [
+      0,
+      165
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T21:43:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2113370569215525174"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/POWM3dv6L8",
+          "end": 189,
+          "expanded_url": "https://x.com/AacerF59616/status/2113370569215525174/photo/1",
+          "media_key": "3_2113366371853815808",
+          "start": 166,
+          "url": "https://t.co/POWM3dv6L8"
+        },
+        {
+          "display_url": "pic.x.com/POWM3dv6L8",
+          "end": 189,
+          "expanded_url": "https://x.com/AacerF59616/status/2113370569215525174/photo/1",
+          "media_key": "3_2113367893727653888",
+          "start": 166,
+          "url": "https://t.co/POWM3dv6L8"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113370569215525174",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2113366371853815808"
+      },
+      {
+        "media_key": "3_2113367893727653888"
+      }
+    ],
+    "note_tweet": {
+      "entities": {},
+      "text": "虽然是深夜，但我还是要说一下，GAHT-Eridani v26.10.13.8-Instant更新了，更新内容如下：\n\n① 凸显了新拟物风格特点\n② 模型对比说明的视觉化和相关变化内嵌动画更为细致\n③ 增加动画效果，提升视觉流畅性\n④ 修复吞动画bug\n⑤ 优化灵动副岛操作逻辑\n⑥ 将“比较拟合配置”从折叠行提升为显式独立功能块\n\n欢迎体验新版本和给出反馈，敬请期待下一个Instant版本，它很快就会到来"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "虽然是深夜，但我还是要说一下，GAHT-Eridani v26.10.13.8-Instant更新了，更新内容如下：\n\n① 凸显了新拟物风格特点\n② 模型对比说明的视觉化和相关变化内嵌动画更为细致\n③ 增加动画效果，提升视觉流畅性\n④ 修复吞动画bug\n⑤ 优化灵动副岛操作逻辑\n⑥ 将“比较拟合配置”从折叠行提升为显式独立功能块 https://t.co/POWM3dv6L8"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2422,
+        "media_key": "3_2113366371853815808",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVQvhKKaUAACxYl.jpg",
+        "width": 1264
+      },
+      {
+        "height": 1553,
+        "media_key": "3_2113367893727653888",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVQw5vlaMAArgaQ.jpg",
+        "width": 1088
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113366371853815808",
+            "3_2113367893727653888"
+          ]
+        },
+        "author_id": "1929798380240465921",
+        "conversation_id": "2113370569215525174",
+        "created_at": "2026-10-22T20:43:02.000Z",
+        "display_text_range": [
+          0,
+          165
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T21:43:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113370569215525174"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/POWM3dv6L8",
+              "end": 189,
+              "expanded_url": "https://x.com/AacerF59616/status/2113370569215525174/photo/1",
+              "media_key": "3_2113366371853815808",
+              "start": 166,
+              "url": "https://t.co/POWM3dv6L8"
+            },
+            {
+              "display_url": "pic.x.com/POWM3dv6L8",
+              "end": 189,
+              "expanded_url": "https://x.com/AacerF59616/status/2113370569215525174/photo/1",
+              "media_key": "3_2113367893727653888",
+              "start": 166,
+              "url": "https://t.co/POWM3dv6L8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113370569215525174",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2113366371853815808"
+          },
+          {
+            "media_key": "3_2113367893727653888"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "虽然是深夜，但我还是要说一下，GAHT-Eridani v26.10.13.8-Instant更新了，更新内容如下：\n\n① 凸显了新拟物风格特点\n② 模型对比说明的视觉化和相关变化内嵌动画更为细致\n③ 增加动画效果，提升视觉流畅性\n④ 修复吞动画bug\n⑤ 优化灵动副岛操作逻辑\n⑥ 将“比较拟合配置”从折叠行提升为显式独立功能块\n\n欢迎体验新版本和给出反馈，敬请期待下一个Instant版本，它很快就会到来"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "虽然是深夜，但我还是要说一下，GAHT-Eridani v26.10.13.8-Instant更新了，更新内容如下：\n\n① 凸显了新拟物风格特点\n② 模型对比说明的视觉化和相关变化内嵌动画更为细致\n③ 增加动画效果，提升视觉流畅性\n④ 修复吞动画bug\n⑤ 优化灵动副岛操作逻辑\n⑥ 将“比较拟合配置”从折叠行提升为显式独立功能块 https://t.co/POWM3dv6L8"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-03T07:12:53.000Z",
+        "description": "成为女生：2008.4.15｜167cm 61～64kg BMI 22+｜指派男性 经验女性 性别酷儿｜青春期和成年期性别不一致｜GAHT：2026.7.9｜准家长党｜后室中文写手&基金会中分写手｜戒od 戒自伤 极少见证｜可以叫咱小琳 琳琳 琳酱 琳大王｜“化作余烬，鏖战到底”｜恒星版：@AAcer_Freilyns",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 160,
+                "start": 145,
+                "username": "AAcer_Freilyns"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+DIuQ66cDwOwyM…",
+                "end": 23,
+                "expanded_url": "https://t.me/+DIuQ66cDwOwyMDZl",
+                "start": 0,
+                "url": "https://t.co/tjXQmF2PY3"
+              }
+            ]
+          }
+        },
+        "id": "1929798380240465921",
+        "is_identity_verified": false,
+        "location": "金星 伊什塔高地",
+        "most_recent_tweet_id": "2113370569215525174",
+        "name": "🌙艾丝尔娜·芙蕾琳🌙ᴹᴷ⁻ᴱᵐᵇᵉʳ",
+        "pinned_tweet_id": "2107414563687903697",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929798380240465921/1786959116",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113196929442369536/nIhu5qWu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3715,
+          "following_count": 1072,
+          "like_count": 8323,
+          "listed_count": 1,
+          "media_count": 847,
+          "tweet_count": 4285
+        },
+        "url": "https://t.co/tjXQmF2PY3",
+        "username": "AacerF59616",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

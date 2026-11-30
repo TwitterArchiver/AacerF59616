@@ -1,0 +1,341 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1929798380240465921",
+    "conversation_id": "2120599703188631965",
+    "created_at": "2026-11-11T19:29:02.000Z",
+    "display_text_range": [
+      0,
+      5
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-11T20:29:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2120599703188631965"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/KawaiRina_/sta…",
+          "end": 29,
+          "expanded_url": "https://twitter.com/KawaiRina_/status/2120580663678308780",
+          "start": 6,
+          "url": "https://t.co/gkwT0VSAEg"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120599703188631965",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120580663678308780",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "居然有我嘛 https://t.co/gkwT0VSAEg"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1200,
+        "media_key": "3_2120580450452459520",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW3QrzLbUAASxtx.jpg",
+        "width": 1200
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1929798380240465921",
+        "conversation_id": "2120599703188631965",
+        "created_at": "2026-11-11T19:29:02.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T20:29:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120599703188631965"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/KawaiRina_/sta…",
+              "end": 29,
+              "expanded_url": "https://twitter.com/KawaiRina_/status/2120580663678308780",
+              "start": 6,
+              "url": "https://t.co/gkwT0VSAEg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120599703188631965",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120580663678308780",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "居然有我嘛 https://t.co/gkwT0VSAEg"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120580450452459520"
+          ]
+        },
+        "author_id": "147178617",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2120580663678308780",
+        "created_at": "2026-11-11T18:13:23.000Z",
+        "display_text_range": [
+          0,
+          92
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T19:13:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120580663678308780"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 29,
+              "id": "1894461745277931524",
+              "start": 14,
+              "username": "Rain_Antar1121"
+            },
+            {
+              "end": 43,
+              "id": "1929798380240465921",
+              "start": 31,
+              "username": "AacerF59616"
+            },
+            {
+              "end": 59,
+              "id": "2104374000998547456",
+              "start": 45,
+              "username": "HabaraRei2333"
+            },
+            {
+              "end": 70,
+              "id": "2118563586650062848",
+              "start": 61,
+              "username": "Gui1fang"
+            },
+            {
+              "end": 82,
+              "id": "2107316704703602688",
+              "start": 72,
+              "username": "Suisuizi_"
+            },
+            {
+              "end": 92,
+              "id": "2830782667",
+              "start": 84,
+              "username": "bbkk233"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/1jYNtRz9Cl",
+              "end": 116,
+              "expanded_url": "https://x.com/KawaiRina_/status/2120580663678308780/photo/1",
+              "media_key": "3_2120580450452459520",
+              "start": 93,
+              "url": "https://t.co/1jYNtRz9Cl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120580663678308780",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120580450452459520"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 29,
+          "like_count": 3,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我要公布今天的猪咪咪列表！\n@Rain_Antar1121 \n@AacerF59616 \n@HabaraRei2333 \n@Gui1fang \n@Suisuizi_ \n@bbkk233 https://t.co/1jYNtRz9Cl"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-03T07:12:53.000Z",
+        "description": "成为女生：2008.4.15｜167cm 59～62kg｜指派男性 经验女性 性别酷儿｜青春期和成年期性别不一致｜GAHT：2026.7.9｜小家长党｜后室中文写手&基金会中分写手｜戒od 戒自伤 极少见证｜可以叫咱小琳 琳琳 琳酱 琳大王\n恒星版：@AAcer_Freilyns｜自动版：@AAcerF59617",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 140,
+                "start": 125,
+                "username": "AAcer_Freilyns"
+              },
+              {
+                "end": 157,
+                "start": 145,
+                "username": "AAcerF59617"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "GAHT-Eridani.site",
+                "end": 23,
+                "expanded_url": "https://GAHT-Eridani.site",
+                "start": 0,
+                "url": "https://t.co/z5zxiKFL1z"
+              }
+            ]
+          }
+        },
+        "id": "1929798380240465921",
+        "is_identity_verified": false,
+        "location": "金星 伊什塔高地",
+        "most_recent_tweet_id": "2120599703188631965",
+        "name": "🌙艾丝尔娜·芙蕾琳🌙ᴹᴷ⁻ᴱᵐᵇᵉʳ",
+        "pinned_tweet_id": "2115006050722267490",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929798380240465921/1786959116",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113196929442369536/nIhu5qWu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3985,
+          "following_count": 1097,
+          "like_count": 8471,
+          "listed_count": 1,
+          "media_count": 1018,
+          "tweet_count": 4762
+        },
+        "url": "https://t.co/z5zxiKFL1z",
+        "username": "AacerF59616",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2010-05-23T12:19:18.000Z",
+        "description": "最最最最最最最重要的主人@Hasugano_Karuka @zhaizhaiMax | 菜鸡开发/网安/网工",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 28,
+                "start": 12,
+                "username": "Hasugano_Karuka"
+              },
+              {
+                "end": 41,
+                "start": 29,
+                "username": "zhaizhaiMax"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "kawairina.fourthvalley.net",
+                "end": 23,
+                "expanded_url": "http://kawairina.fourthvalley.net",
+                "start": 0,
+                "url": "https://t.co/R4yZF357B4"
+              }
+            ]
+          }
+        },
+        "id": "147178617",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120581375829172482",
+        "name": "KawaiRina🍥",
+        "pinned_tweet_id": "2039657542880804973",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/147178617/1786904973",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2089057291509346304/4jzkDfFM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 75,
+          "following_count": 93,
+          "like_count": 149,
+          "listed_count": 0,
+          "media_count": 39,
+          "tweet_count": 187
+        },
+        "url": "https://t.co/R4yZF357B4",
+        "username": "KawaiRina_",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

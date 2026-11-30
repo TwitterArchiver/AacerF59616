@@ -1,0 +1,187 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2120831883470909440"
+      ]
+    },
+    "author_id": "1929798380240465921",
+    "conversation_id": "2120831998117974107",
+    "created_at": "2026-11-12T10:52:06.000Z",
+    "display_text_range": [
+      0,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T11:52:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2120831998117974107"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/RuKSLAjHyj",
+          "end": 51,
+          "expanded_url": "https://x.com/AacerF59616/status/2120831998117974107/photo/1",
+          "media_key": "3_2120831883470909440",
+          "start": 28,
+          "url": "https://t.co/RuKSLAjHyj"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120831998117974107",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2120831883470909440"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "Bug已修复，现在可以进行更好的搜索和查询了，谢谢支持 https://t.co/RuKSLAjHyj"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2480,
+        "media_key": "3_2120831883470909440",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW61XIKbMAA0UB3.jpg",
+        "width": 1256
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120831883470909440"
+          ]
+        },
+        "author_id": "1929798380240465921",
+        "conversation_id": "2120831998117974107",
+        "created_at": "2026-11-12T10:52:06.000Z",
+        "display_text_range": [
+          0,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T11:52:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120831998117974107"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/RuKSLAjHyj",
+              "end": 51,
+              "expanded_url": "https://x.com/AacerF59616/status/2120831998117974107/photo/1",
+              "media_key": "3_2120831883470909440",
+              "start": 28,
+              "url": "https://t.co/RuKSLAjHyj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120831998117974107",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120831883470909440"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "Bug已修复，现在可以进行更好的搜索和查询了，谢谢支持 https://t.co/RuKSLAjHyj"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-03T07:12:53.000Z",
+        "description": "成为女生：2008.4.15｜167cm 59～62kg｜指派男性 经验女性 性别酷儿｜青春期和成年期性别不一致｜GAHT：2026.7.9｜小家长党｜后室中文写手&基金会中分写手｜戒od 戒自伤 极少见证｜可以叫咱小琳 琳琳 琳酱 琳大王\n恒星版：@AAcer_Freilyns｜自动版：@AAcerF59617",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 140,
+                "start": 125,
+                "username": "AAcer_Freilyns"
+              },
+              {
+                "end": 157,
+                "start": 145,
+                "username": "AAcerF59617"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "GAHT-Eridani.site",
+                "end": 23,
+                "expanded_url": "https://GAHT-Eridani.site",
+                "start": 0,
+                "url": "https://t.co/z5zxiKFL1z"
+              }
+            ]
+          }
+        },
+        "id": "1929798380240465921",
+        "is_identity_verified": false,
+        "location": "金星 伊什塔高地",
+        "most_recent_tweet_id": "2120831998117974107",
+        "name": "🌙艾丝尔娜·芙蕾琳🌙ᴹᴷ⁻ᴱᵐᵇᵉʳ",
+        "pinned_tweet_id": "2115006050722267490",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929798380240465921/1786959116",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113196929442369536/nIhu5qWu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3999,
+          "following_count": 1097,
+          "like_count": 8472,
+          "listed_count": 1,
+          "media_count": 1026,
+          "tweet_count": 4773
+        },
+        "url": "https://t.co/z5zxiKFL1z",
+        "username": "AacerF59616",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

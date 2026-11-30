@@ -1,0 +1,258 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1929798380240465921",
+    "conversation_id": "2113387308758208919",
+    "created_at": "2026-10-22T21:49:33.000Z",
+    "display_text_range": [
+      0,
+      50
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T22:49:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2113387308758208919"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Mizhrael/statu…",
+          "end": 74,
+          "expanded_url": "https://twitter.com/Mizhrael/status/2113304898142097512",
+          "start": 51,
+          "url": "https://t.co/07PYgmAXLc"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113387308758208919",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113304898142097512",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "偶然刷到的英文区反跨meme，看着好想笑，如果说我有唧唧的话那我估计会指着那里然后说这就是我屌的地方 https://t.co/07PYgmAXLc"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1510,
+        "media_key": "3_2113304892001636352",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVP3mj3aUAAH_gF.jpg",
+        "width": 1059
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1929798380240465921",
+        "conversation_id": "2113387308758208919",
+        "created_at": "2026-10-22T21:49:33.000Z",
+        "display_text_range": [
+          0,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T22:49:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113387308758208919"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Mizhrael/statu…",
+              "end": 74,
+              "expanded_url": "https://twitter.com/Mizhrael/status/2113304898142097512",
+              "start": 51,
+              "url": "https://t.co/07PYgmAXLc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113387308758208919",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113304898142097512",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "偶然刷到的英文区反跨meme，看着好想笑，如果说我有唧唧的话那我估计会指着那里然后说这就是我屌的地方 https://t.co/07PYgmAXLc"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113304892001636352"
+          ]
+        },
+        "author_id": "2929173866",
+        "conversation_id": "2113304898142097512",
+        "created_at": "2026-10-22T16:22:05.000Z",
+        "display_text_range": [
+          0,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T17:22:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113304898142097512"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/EeYii4hS6O",
+              "end": 66,
+              "expanded_url": "https://x.com/Mizhrael/status/2113304898142097512/photo/1",
+              "media_key": "3_2113304892001636352",
+              "start": 43,
+              "url": "https://t.co/EeYii4hS6O"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113304898142097512",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2113304892001636352"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 37,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "verified",
+        "text": "Alice chan gives Retard Kun \"nightmares\" 🌌 https://t.co/EeYii4hS6O"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-03T07:12:53.000Z",
+        "description": "成为女生：2008.4.15｜167cm 61～64kg BMI 22+｜指派男性 经验女性 性别酷儿｜青春期和成年期性别不一致｜GAHT：2026.7.9｜准家长党｜后室中文写手&基金会中分写手｜戒od 戒自伤 极少见证｜可以叫咱小琳 琳琳 琳酱 琳大王｜“化作余烬，鏖战到底”｜恒星版：@AAcer_Freilyns",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 160,
+                "start": 145,
+                "username": "AAcer_Freilyns"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+DIuQ66cDwOwyM…",
+                "end": 23,
+                "expanded_url": "https://t.me/+DIuQ66cDwOwyMDZl",
+                "start": 0,
+                "url": "https://t.co/tjXQmF2PY3"
+              }
+            ]
+          }
+        },
+        "id": "1929798380240465921",
+        "is_identity_verified": false,
+        "location": "金星 伊什塔高地",
+        "most_recent_tweet_id": "2113387308758208919",
+        "name": "🌙艾丝尔娜·芙蕾琳🌙ᴹᴷ⁻ᴱᵐᵇᵉʳ",
+        "pinned_tweet_id": "2107414563687903697",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929798380240465921/1786959116",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113196929442369536/nIhu5qWu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3715,
+          "following_count": 1072,
+          "like_count": 8323,
+          "listed_count": 1,
+          "media_count": 847,
+          "tweet_count": 4286
+        },
+        "url": "https://t.co/tjXQmF2PY3",
+        "username": "AacerF59616",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2014-12-14T03:04:04.000Z",
+        "description": "i'm just an introvert NPC who likes to feed lots of pets ..\n\"i also provide free mental therapy here\".. ☺️",
+        "id": "2929173866",
+        "is_identity_verified": false,
+        "location": "Indonesia",
+        "most_recent_tweet_id": "2113324433100484645",
+        "name": "Leina Mizhrael",
+        "pinned_tweet_id": "2028469143331291465",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2929173866/1778686299",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110913874262368256/QAW-soGr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 71,
+          "following_count": 207,
+          "like_count": 9301,
+          "listed_count": 14,
+          "media_count": 893,
+          "tweet_count": 1442
+        },
+        "url": "",
+        "username": "Mizhrael",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

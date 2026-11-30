@@ -1,0 +1,249 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1929798380240465921",
+    "conversation_id": "2120385824110063873",
+    "created_at": "2026-11-11T05:19:09.000Z",
+    "display_text_range": [
+      0,
+      43
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-11T06:19:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2120385824110063873"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/gundam_cherudi…",
+          "end": 67,
+          "expanded_url": "https://twitter.com/gundam_cherudim/status/2120383205169926194",
+          "start": 44,
+          "url": "https://t.co/FDwcHT1gjv"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120385824110063873",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120383205169926194",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我不在乎，因为我只是单纯问能不能给我病历附魔一下，能和不能都在意料之内，和我说这个没用 https://t.co/FDwcHT1gjv"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1929798380240465921",
+        "conversation_id": "2120385824110063873",
+        "created_at": "2026-11-11T05:19:09.000Z",
+        "display_text_range": [
+          0,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T06:19:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120385824110063873"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/gundam_cherudi…",
+              "end": 67,
+              "expanded_url": "https://twitter.com/gundam_cherudim/status/2120383205169926194",
+              "start": 44,
+              "url": "https://t.co/FDwcHT1gjv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120385824110063873",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120383205169926194",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我不在乎，因为我只是单纯问能不能给我病历附魔一下，能和不能都在意料之内，和我说这个没用 https://t.co/FDwcHT1gjv"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2797632889",
+        "conversation_id": "2120383205169926194",
+        "created_at": "2026-11-11T05:08:45.000Z",
+        "display_text_range": [
+          0,
+          129
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T06:08:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120383205169926194"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/AacerF59616/st…",
+              "end": 153,
+              "expanded_url": "https://twitter.com/AacerF59616/status/2120362962162774026",
+              "start": 130,
+              "url": "https://t.co/3qKogkqoc4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120383205169926194",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 11,
+          "like_count": 1,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120362962162774026",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "很多人不理解司法独立和跨性别有什么关系。\n因为医院领导会因为医生开证而给医生穿小鞋找麻烦甚至开除医生，而没有司法独立所以医生维权成本太高。\n所以医生不敢随便开证。明白了吗？\n\n社交平台封禁跨性别号也是同样的逻辑，层层怕担责维权成本高，所以层层加码。明白了吗？ https://t.co/3qKogkqoc4"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-03T07:12:53.000Z",
+        "description": "成为女生：2008.4.15｜167cm 59～62kg｜指派男性 经验女性 性别酷儿｜青春期和成年期性别不一致｜GAHT：2026.7.9｜小家长党｜后室中文写手&基金会中分写手｜戒od 戒自伤 极少见证｜可以叫咱小琳 琳琳 琳酱 琳大王\n恒星版：@AAcer_Freilyns｜自动版：@AAcerF59617",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 140,
+                "start": 125,
+                "username": "AAcer_Freilyns"
+              },
+              {
+                "end": 157,
+                "start": 145,
+                "username": "AAcerF59617"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "GAHT-Eridani.site",
+                "end": 23,
+                "expanded_url": "https://GAHT-Eridani.site",
+                "start": 0,
+                "url": "https://t.co/z5zxiKFL1z"
+              }
+            ]
+          }
+        },
+        "id": "1929798380240465921",
+        "is_identity_verified": false,
+        "location": "金星 伊什塔高地",
+        "most_recent_tweet_id": "2120385824110063873",
+        "name": "🌙艾丝尔娜·芙蕾琳🌙ᴹᴷ⁻ᴱᵐᵇᵉʳ",
+        "pinned_tweet_id": "2115006050722267490",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929798380240465921/1786959116",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113196929442369536/nIhu5qWu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3974,
+          "following_count": 1094,
+          "like_count": 8463,
+          "listed_count": 1,
+          "media_count": 1007,
+          "tweet_count": 4735
+        },
+        "url": "https://t.co/z5zxiKFL1z",
+        "username": "AacerF59616",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2014-09-08T09:45:09.000Z",
+        "description": "Senior SDE, SRS post-op Feminist, anti-Communism, technolibertarianism, Slava Ukraini, pro-Israel, Zionist",
+        "id": "2797632889",
+        "is_identity_verified": false,
+        "location": "The Matrix",
+        "most_recent_tweet_id": "2120383205169926194",
+        "name": "Just a programmer 🏳️‍🌈🏳️‍⚧️🇺🇦🇮🇱✡️👩‍💻",
+        "pinned_tweet_id": "2044259604218163436",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2797632889/1652157434",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1613557249930330114/nKMAuZ2B_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 702,
+          "following_count": 913,
+          "like_count": 8705,
+          "listed_count": 3,
+          "media_count": 98,
+          "tweet_count": 5704
+        },
+        "url": "",
+        "username": "gundam_cherudim",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

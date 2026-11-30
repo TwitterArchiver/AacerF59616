@@ -1,0 +1,316 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1929798380240465921",
+    "conversation_id": "2121322449656832445",
+    "created_at": "2026-11-13T19:20:58.000Z",
+    "display_text_range": [
+      0,
+      62
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T20:20:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2121322449656832445"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/DuchessCoconut…",
+          "end": 86,
+          "expanded_url": "https://twitter.com/DuchessCoconut_/status/2121275036010983754",
+          "start": 63,
+          "url": "https://t.co/u7I0ejRRdM"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121322449656832445",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121275036010983754",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "诶，我就说当时不跟团才是对的，从一开始就觉得隐隐约约的有些不对劲所以没有发表任何意见\n\n还是那句话，女孩子的第六感是很准的哦 https://t.co/u7I0ejRRdM"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1396,
+        "media_key": "3_2121275016352276480",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXBIY2yWoAAAXxT.jpg",
+        "width": 1841
+      },
+      {
+        "height": 3045,
+        "media_key": "3_2121275023272890368",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXBIZQkW0AAGWzZ.jpg",
+        "width": 1839
+      },
+      {
+        "height": 3902,
+        "media_key": "3_2121275029665050624",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXBIZoYXcAAC21E.jpg",
+        "width": 1549
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1929798380240465921",
+        "conversation_id": "2121322449656832445",
+        "created_at": "2026-11-13T19:20:58.000Z",
+        "display_text_range": [
+          0,
+          62
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T20:20:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121322449656832445"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/DuchessCoconut…",
+              "end": 86,
+              "expanded_url": "https://twitter.com/DuchessCoconut_/status/2121275036010983754",
+              "start": 63,
+              "url": "https://t.co/u7I0ejRRdM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121322449656832445",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121275036010983754",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "诶，我就说当时不跟团才是对的，从一开始就觉得隐隐约约的有些不对劲所以没有发表任何意见\n\n还是那句话，女孩子的第六感是很准的哦 https://t.co/u7I0ejRRdM"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121275016352276480",
+            "3_2121275023272890368",
+            "3_2121275029665050624"
+          ]
+        },
+        "author_id": "1459206178529890307",
+        "conversation_id": "2121275036010983754",
+        "created_at": "2026-11-13T16:12:34.000Z",
+        "display_text_range": [
+          0,
+          122
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T17:12:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121275036010983754"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/4792z4LxxS",
+              "end": 146,
+              "expanded_url": "https://x.com/DuchessCoconut_/status/2121275036010983754/photo/1",
+              "media_key": "3_2121275016352276480",
+              "start": 123,
+              "url": "https://t.co/4792z4LxxS"
+            },
+            {
+              "display_url": "pic.x.com/4792z4LxxS",
+              "end": 146,
+              "expanded_url": "https://x.com/DuchessCoconut_/status/2121275036010983754/photo/2",
+              "media_key": "3_2121275023272890368",
+              "start": 123,
+              "url": "https://t.co/4792z4LxxS"
+            },
+            {
+              "display_url": "pic.x.com/4792z4LxxS",
+              "end": 146,
+              "expanded_url": "https://x.com/DuchessCoconut_/status/2121275036010983754/photo/3",
+              "media_key": "3_2121275029665050624",
+              "start": 123,
+              "url": "https://t.co/4792z4LxxS"
+            },
+            {
+              "display_url": "x.com/DuchessCoconut…",
+              "end": 170,
+              "expanded_url": "https://twitter.com/DuchessCoconut_/status/2118823176440344955",
+              "start": 147,
+              "url": "https://t.co/uJSu5wCw4v"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121275036010983754",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121275016352276480"
+          },
+          {
+            "media_key": "3_2121275023272890368"
+          },
+          {
+            "media_key": "3_2121275029665050624"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 1827,
+          "like_count": 22,
+          "quote_count": 2,
+          "reply_count": 2,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118823176440344955",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "这事现在基本可以判断为故事会炒作，最新发的一张行政复议办案流程的照片至少于2025年6月9日就见于网络了\n\n搞了半天还真有造谣女不过是跨女，在下面喊打喊杀了半天“呜呜呜顺直国女的诬告太多了”甚至还扯到什么女权和terf的trans能不能道个歉😑 https://t.co/4792z4LxxS https://t.co/uJSu5wCw4v"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-03T07:12:53.000Z",
+        "description": "成为女生：2008.4.15｜167cm 59～62kg｜指派男性 经验女性 性别酷儿｜青春期和成年期性别不一致｜GAHT：2026.7.9｜小家长党｜后室中文写手&基金会中分写手｜戒od 戒自伤 极少见证｜可以叫咱小琳 琳琳 琳酱 琳大王\n恒星版：@AAcer_Freilyns｜自动版：@AAcerF59617",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 140,
+                "start": 125,
+                "username": "AAcer_Freilyns"
+              },
+              {
+                "end": 157,
+                "start": 145,
+                "username": "AAcerF59617"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "GAHT-Eridani.site",
+                "end": 23,
+                "expanded_url": "https://GAHT-Eridani.site",
+                "start": 0,
+                "url": "https://t.co/z5zxiKFL1z"
+              }
+            ]
+          }
+        },
+        "id": "1929798380240465921",
+        "is_identity_verified": false,
+        "location": "金星 伊什塔高地",
+        "most_recent_tweet_id": "2121322449656832445",
+        "name": "🌙艾丝尔娜·芙蕾琳🌙ᴹᴷ⁻ᴱᵐᵇᵉʳ",
+        "pinned_tweet_id": "2115006050722267490",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929798380240465921/1786959116",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113196929442369536/nIhu5qWu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4059,
+          "following_count": 1098,
+          "like_count": 8482,
+          "listed_count": 1,
+          "media_count": 1041,
+          "tweet_count": 4797
+        },
+        "url": "https://t.co/z5zxiKFL1z",
+        "username": "AacerF59616",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-11-12T17:07:26.000Z",
+        "description": "=椰子|无翼猫头鹰🦉|oc轻小说创作者✒️|精力有限不太互动🚫|会无差别屏蔽让人不安的账号👁️|请注意账号存在工作场所不适宜内容🔞",
+        "id": "1459206178529890307",
+        "is_identity_verified": false,
+        "location": "星馐阁",
+        "most_recent_tweet_id": "2121308886380490963",
+        "name": "椰子公爵🥥",
+        "pinned_tweet_id": "1942593215066169560",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1459206178529890307/1755948520",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039753721689853952/_mPWZooR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 17527,
+          "following_count": 199,
+          "like_count": 21529,
+          "listed_count": 44,
+          "media_count": 4564,
+          "tweet_count": 18192
+        },
+        "url": "",
+        "username": "DuchessCoconut_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,365 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1929798380240465921",
+    "conversation_id": "2113901477349691441",
+    "created_at": "2026-10-24T07:52:41.000Z",
+    "display_text_range": [
+      0,
+      152
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-24T08:47:27.000Z",
+      "edits_remaining": 3,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2113900160015306939",
+      "2113900242307527104",
+      "2113901477349691441"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/tifasweetie/st…",
+          "end": 176,
+          "expanded_url": "https://twitter.com/tifasweetie/status/2113639284196454426",
+          "start": 153,
+          "url": "https://t.co/bbrFk4n6Vz"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113901477349691441",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {},
+      "text": "我是一个没有性别肯定手术需求的跨性别女性。 🏳️‍⚧️\n\n我的理由是：\n- 开具“易性症诊断证明”很困难 🍥\n- 术前需要父母知情并同意且排期时间漫长 🥀\n- 剧烈的疼痛 👀\n- 长期的手术并发和后遗症 🤕\n- 术后护理问题 😖\n- 我喜欢自己现在的身体 💕\n- 外生殖器让我意识到自己是个特殊的女性 🌸\n\n很多人总是坚持认为，我必须接受手术才能「完成」自己的性别肯定，但这种观念是不妥当的，即使不接受手术，我依然是一名男的女孩子，或者是一名性别酷儿 🍰"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113639284196454426",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我是一个没有性别肯定手术需求的跨性别女性。 🏳️‍⚧️\n\n我的理由是：\n- 开具“易性症诊断证明”很困难 🍥\n- 术前需要父母知情并同意且排期时间漫长 🥀\n- 剧烈的疼痛 👀\n- 长期的手术并发和后遗症 🤕\n- 术后护理问题 😖\n- 我喜欢自己现在的身体 💕\n- 外生殖器让我意识到自己是个特殊的女性 🌸 https://t.co/bbrFk4n6Vz"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1929798380240465921",
+        "conversation_id": "2113900160015306939",
+        "created_at": "2026-10-24T07:47:27.000Z",
+        "display_text_range": [
+          0,
+          111
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T08:47:27.000Z",
+          "edits_remaining": 3,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113900160015306939",
+          "2113900242307527104",
+          "2113901477349691441"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/tifasweetie/st…",
+              "end": 135,
+              "expanded_url": "https://twitter.com/tifasweetie/status/2113639284196454426",
+              "start": 112,
+              "url": "https://t.co/bbrFk4n6Vz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113900160015306939",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "我是一个永远不会接受性别肯定手术的跨性别女性。 🏳️‍⚧️\n\n我的理由是：\n- 剧烈疼痛 👀\n- 长期的手术并发和后遗症 🤕\n- 术后护理问题 😖\n- 我喜欢自己现在的身体 💕\n- 外生殖器让我意识到自己是个特殊的女性 🌸\n\n很多人总是坚持认为，我必须接受手术才能「完成」自己的性别肯定，但这种观念是不妥当的，即使不接受手术，我依然是一名男的女孩子"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113639284196454426",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我是一个永远不会接受性别肯定手术的跨性别女性。 🏳️‍⚧️\n\n我的理由是：\n- 剧烈疼痛 👀\n- 长期的手术并发和后遗症 🤕\n- 术后护理问题 😖\n- 我喜欢自己现在的身体 💕\n- 外生殖器让我意识到自己是个特殊的女性 🌸 https://t.co/bbrFk4n6Vz"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1929798380240465921",
+        "conversation_id": "2113900242307527104",
+        "created_at": "2026-10-24T07:47:46.000Z",
+        "display_text_range": [
+          0,
+          109
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T08:47:27.000Z",
+          "edits_remaining": 3,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113900160015306939",
+          "2113900242307527104",
+          "2113901477349691441"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/tifasweetie/st…",
+              "end": 133,
+              "expanded_url": "https://twitter.com/tifasweetie/status/2113639284196454426",
+              "start": 110,
+              "url": "https://t.co/bbrFk4n6Vz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113900242307527104",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "我是一个没有性别肯定手术需求的跨性别女性。 🏳️‍⚧️\n\n我的理由是：\n- 剧烈疼痛 👀\n- 长期的手术并发和后遗症 🤕\n- 术后护理问题 😖\n- 我喜欢自己现在的身体 💕\n- 外生殖器让我意识到自己是个特殊的女性 🌸\n\n很多人总是坚持认为，我必须接受手术才能「完成」自己的性别肯定，但这种观念是不妥当的，即使不接受手术，我依然是一名男的女孩子"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 8,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113639284196454426",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我是一个没有性别肯定手术需求的跨性别女性。 🏳️‍⚧️\n\n我的理由是：\n- 剧烈疼痛 👀\n- 长期的手术并发和后遗症 🤕\n- 术后护理问题 😖\n- 我喜欢自己现在的身体 💕\n- 外生殖器让我意识到自己是个特殊的女性 🌸 https://t.co/bbrFk4n6Vz"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1929798380240465921",
+        "conversation_id": "2113901477349691441",
+        "created_at": "2026-10-24T07:52:41.000Z",
+        "display_text_range": [
+          0,
+          152
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T08:47:27.000Z",
+          "edits_remaining": 3,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113900160015306939",
+          "2113900242307527104",
+          "2113901477349691441"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/tifasweetie/st…",
+              "end": 176,
+              "expanded_url": "https://twitter.com/tifasweetie/status/2113639284196454426",
+              "start": 153,
+              "url": "https://t.co/bbrFk4n6Vz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113901477349691441",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "我是一个没有性别肯定手术需求的跨性别女性。 🏳️‍⚧️\n\n我的理由是：\n- 开具“易性症诊断证明”很困难 🍥\n- 术前需要父母知情并同意且排期时间漫长 🥀\n- 剧烈的疼痛 👀\n- 长期的手术并发和后遗症 🤕\n- 术后护理问题 😖\n- 我喜欢自己现在的身体 💕\n- 外生殖器让我意识到自己是个特殊的女性 🌸\n\n很多人总是坚持认为，我必须接受手术才能「完成」自己的性别肯定，但这种观念是不妥当的，即使不接受手术，我依然是一名男的女孩子，或者是一名性别酷儿 🍰"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113639284196454426",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我是一个没有性别肯定手术需求的跨性别女性。 🏳️‍⚧️\n\n我的理由是：\n- 开具“易性症诊断证明”很困难 🍥\n- 术前需要父母知情并同意且排期时间漫长 🥀\n- 剧烈的疼痛 👀\n- 长期的手术并发和后遗症 🤕\n- 术后护理问题 😖\n- 我喜欢自己现在的身体 💕\n- 外生殖器让我意识到自己是个特殊的女性 🌸 https://t.co/bbrFk4n6Vz"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1849053811651809280",
+        "conversation_id": "2113639284196454426",
+        "created_at": "2026-10-23T14:30:49.000Z",
+        "display_text_range": [
+          0,
+          279
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T15:30:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113639284196454426"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2113639284196454426",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 19,
+          "impression_count": 16149,
+          "like_count": 248,
+          "quote_count": 9,
+          "reply_count": 313,
+          "retweet_count": 9
+        },
+        "reply_settings": "everyone",
+        "text": "I am a trans women who will never get bottom surgery 🏳️‍⚧️ \n\nMy reasons are:\n- Pain 👀\n- Complications 🤕\n- I love my body as it is 💕\n- Genitals don’t determine my gender 🌸\n\nThe society’s insistence that i need surgery to “complete” my transition is false. I am still a woman 🙋🏻‍♀️"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-03T07:12:53.000Z",
+        "description": "成为女生：2008.4.15｜167cm 61～64kg BMI 22+｜指派男性 经验女性 性别酷儿｜青春期和成年期性别不一致｜GAHT：2026.7.9｜准家长党｜后室中文写手&基金会中分写手｜戒od 戒自伤 极少见证｜可以叫咱小琳 琳琳 琳酱 琳大王｜“化作余烬，鏖战到底”｜恒星版：@AAcer_Freilyns",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 160,
+                "start": 145,
+                "username": "AAcer_Freilyns"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+DIuQ66cDwOwyM…",
+                "end": 23,
+                "expanded_url": "https://t.me/+DIuQ66cDwOwyMDZl",
+                "start": 0,
+                "url": "https://t.co/tjXQmF2PY3"
+              }
+            ]
+          }
+        },
+        "id": "1929798380240465921",
+        "is_identity_verified": false,
+        "location": "金星 伊什塔高地",
+        "most_recent_tweet_id": "2113901477349691441",
+        "name": "🌙艾丝尔娜·芙蕾琳🌙ᴹᴷ⁻ᴱᵐᵇᵉʳ",
+        "pinned_tweet_id": "2107414563687903697",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929798380240465921/1786959116",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113196929442369536/nIhu5qWu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3733,
+          "following_count": 1072,
+          "like_count": 8327,
+          "listed_count": 1,
+          "media_count": 856,
+          "tweet_count": 4318
+        },
+        "url": "https://t.co/tjXQmF2PY3",
+        "username": "AacerF59616",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-10-23T11:42:45.000Z",
+        "description": "tifa ♡ sweet 19 🧸 (its here ⤵️💕)",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "link.me/tifalink",
+                "end": 23,
+                "expanded_url": "https://link.me/tifalink",
+                "start": 0,
+                "url": "https://t.co/yRCa5ipZgB"
+              }
+            ]
+          }
+        },
+        "id": "1849053811651809280",
+        "is_identity_verified": false,
+        "location": "pshhh  ➡️",
+        "most_recent_tweet_id": "2113639284196454426",
+        "name": "🌸🍰",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1849053811651809280/1729855870",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1849775258682675200/aAvgH-HQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 24199,
+          "following_count": 12,
+          "like_count": 204,
+          "listed_count": 106,
+          "media_count": 617,
+          "tweet_count": 1788
+        },
+        "url": "https://t.co/yRCa5ipZgB",
+        "username": "tifasweetie",
+        "verified": false,
+        "verified_type": "none",
+        "withheld": {
+          "country_codes": [
+            "TR"
+          ]
+        }
+      }
+    ]
+  }
+}

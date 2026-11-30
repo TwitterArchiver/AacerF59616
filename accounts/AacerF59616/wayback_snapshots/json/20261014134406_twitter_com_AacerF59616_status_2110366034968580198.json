@@ -1,0 +1,277 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1929798380240465921",
+    "conversation_id": "2110366034968580198",
+    "created_at": "2026-10-14T13:44:06.000Z",
+    "display_text_range": [
+      0,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-14T14:44:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2110366034968580198"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/xiax0603/statu…",
+          "end": 45,
+          "expanded_url": "https://twitter.com/xiax0603/status/2110307157505974483",
+          "start": 22,
+          "url": "https://t.co/iQ7MxZisJM"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110366034968580198",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110307157505974483",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我们在一堆中国用户里找到了少量的新加坡用户 https://t.co/iQ7MxZisJM"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1536,
+        "media_key": "3_2110307127608872960",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUlRJtQaEAAu54j.jpg",
+        "width": 1317
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2110307143324938240",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUlRKnzaMAAPscQ.jpg",
+        "width": 1082
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1929798380240465921",
+        "conversation_id": "2110366034968580198",
+        "created_at": "2026-10-14T13:44:06.000Z",
+        "display_text_range": [
+          0,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T14:44:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110366034968580198"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/xiax0603/statu…",
+              "end": 45,
+              "expanded_url": "https://twitter.com/xiax0603/status/2110307157505974483",
+              "start": 22,
+              "url": "https://t.co/iQ7MxZisJM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110366034968580198",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110307157505974483",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我们在一堆中国用户里找到了少量的新加坡用户 https://t.co/iQ7MxZisJM"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110307127608872960",
+            "3_2110307143324938240"
+          ]
+        },
+        "author_id": "2073117451269877760",
+        "conversation_id": "2110307157505974483",
+        "created_at": "2026-10-14T09:50:08.000Z",
+        "display_text_range": [
+          0,
+          154
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T10:50:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110307157505974483"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/TWgcrKt4ji",
+              "end": 178,
+              "expanded_url": "https://x.com/xiax0603/status/2110307157505974483/photo/1",
+              "media_key": "3_2110307127608872960",
+              "start": 155,
+              "url": "https://t.co/TWgcrKt4ji"
+            },
+            {
+              "display_url": "pic.x.com/TWgcrKt4ji",
+              "end": 178,
+              "expanded_url": "https://x.com/xiax0603/status/2110307157505974483/photo/1",
+              "media_key": "3_2110307143324938240",
+              "start": 155,
+              "url": "https://t.co/TWgcrKt4ji"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110307157505974483",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2110307127608872960"
+          },
+          {
+            "media_key": "3_2110307143324938240"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "🚨Anthropic重磅官宣｜新加坡升级为Claude亚太战略重镇！\n\n2026‑10‑14 Anthropic发布公告，正式设立新加坡办事处，并且同新加坡政府签署负责任AI谅解备忘录MOU。\n\n市场数据非常亮眼：在121国统计口径，新加坡Claude人均使用率排全球第二，实际使用规模是人口理论预期的6倍。\n\n政府侧GovTech一千五百多名工程师使用Claude Code迭代政务系统；DBS、GIC、Grab等头部金融科技企业大规模接入，同时可依托Bedrock实现新加坡本地推理，满足严苛的数据监管。\n\n政企双向大规模落地，新加坡已经成为Claude面向东盟的样板市场。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 27,
+          "impression_count": 64605,
+          "like_count": 110,
+          "quote_count": 15,
+          "reply_count": 77,
+          "retweet_count": 9
+        },
+        "reply_settings": "everyone",
+        "text": "🚨Anthropic重磅官宣｜新加坡升级为Claude亚太战略重镇！\n\n2026‑10‑14 Anthropic发布公告，正式设立新加坡办事处，并且同新加坡政府签署负责任AI谅解备忘录MOU。\n\n市场数据非常亮眼：在121国统计口径，新加坡Claude人均使用率排全球第二，实际使用规模是人口理论预期的6倍。 https://t.co/TWgcrKt4ji"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-03T07:12:53.000Z",
+        "description": "成为女生：2008.4.15｜167cm 61～64kg BMI 22+｜指派男性 经验女性 性别酷儿｜青春期和成年期性别不一致｜GAHT：2026.7.9｜准家长党｜后室中文写手&基金会中分写手｜戒od 戒自伤 极少见证｜可以叫咱小琳 琳琳 琳酱 琳大王｜“化作余烬，鏖战到底”｜恒星版：@AAcer_Freilyns",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 160,
+                "start": 145,
+                "username": "AAcer_Freilyns"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+DIuQ66cDwOwyM…",
+                "end": 23,
+                "expanded_url": "https://t.me/+DIuQ66cDwOwyMDZl",
+                "start": 0,
+                "url": "https://t.co/tjXQmF2PY3"
+              }
+            ]
+          }
+        },
+        "id": "1929798380240465921",
+        "is_identity_verified": false,
+        "location": "金星 伊什塔高地",
+        "most_recent_tweet_id": "2110366034968580198",
+        "name": "🌙艾丝尔娜·芙蕾琳🌙ᴹᴷ⁻ᴱᵐᵇᵉʳ",
+        "pinned_tweet_id": "2107414563687903697",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929798380240465921/1786959116",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096454504409669632/Tay42YQX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3569,
+          "following_count": 1068,
+          "like_count": 8320,
+          "listed_count": 1,
+          "media_count": 769,
+          "tweet_count": 4074
+        },
+        "url": "https://t.co/tjXQmF2PY3",
+        "username": "AacerF59616",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-03T18:52:35.000Z",
+        "description": "🤖 AI & Agents 实战派｜Claude｜Codex｜Gemini\n🧪 实测模型能力、额度、价格与真实任务结果\n🔍 官宣、灰度、传闻分开写\n🧭 跟踪 AGI，也记录失败与边界\n🚀 模型会迭代，证据要留下",
+        "id": "2073117451269877760",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110361235766358252",
+        "name": "xiax｜AI & Agents",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2073117451269877760/1788210716",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106557854895509504/5MNfNPOr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4133,
+          "following_count": 2693,
+          "like_count": 4785,
+          "listed_count": 5,
+          "media_count": 768,
+          "tweet_count": 7107
+        },
+        "url": "",
+        "username": "xiax0603",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

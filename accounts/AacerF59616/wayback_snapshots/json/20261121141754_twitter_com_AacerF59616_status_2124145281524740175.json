@@ -1,0 +1,208 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1929798380240465921",
+    "conversation_id": "2124145281524740175",
+    "created_at": "2026-11-21T14:17:54.000Z",
+    "display_text_range": [
+      0,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T15:17:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2124145281524740175"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/AacerF59616/st…",
+          "end": 47,
+          "expanded_url": "https://twitter.com/AacerF59616/status/2124096218649497942",
+          "start": 24,
+          "url": "https://t.co/ryZePa4nrU"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124145281524740175",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124096218649497942",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "你看，我几小时前才说的，这么快就有一个例子来了 https://t.co/ryZePa4nrU"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1929798380240465921",
+        "conversation_id": "2124145281524740175",
+        "created_at": "2026-11-21T14:17:54.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T15:17:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124145281524740175"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/AacerF59616/st…",
+              "end": 47,
+              "expanded_url": "https://twitter.com/AacerF59616/status/2124096218649497942",
+              "start": 24,
+              "url": "https://t.co/ryZePa4nrU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124145281524740175",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124096218649497942",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "你看，我几小时前才说的，这么快就有一个例子来了 https://t.co/ryZePa4nrU"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1929798380240465921",
+        "conversation_id": "2124096218649497942",
+        "created_at": "2026-11-21T11:02:56.000Z",
+        "display_text_range": [
+          0,
+          91
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T12:02:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124096218649497942"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2124096218649497942",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "许多人对 MtF 都有一种不切实际的幻想，觉得既然她们本身属于性别少数，对性别的认识和理解就天然会比顺性别者更深刻、更全面。但事实证明，这不过是一厢情愿的幻想。\n\n我见过许多 MtF 在这方面发表自相矛盾的言论：比如一边说自己一直都是女孩子，另一边又在说自己好想变成“真正的女生”；或者认为跨女应该像一个真正的女生，所以就该向顺女看齐，把顺女理解成“真正的女生”和本位；又或者认为必须经历过 GAHT / RLE / SRS 才能是跨女，把性别肯定医疗的过程理解成一条既定路线，每个人都必须以完成 SRS 然后“脱跨如顺”为目标，否则就不是跨……等等等等的纯洁性审查言论。\n\n那么，如果有人和这些纯洁性审查不一样呢？\n\n她们会先质疑你到底是不是 MtF，认为你对 MtF 这个概念没有充分理解；又或者基于某些纯洁性审查的标准，尝试把你推向 MtX 或者 CD 的范畴里，试图把你排除出 MtF 这个群体。就算最后她们不得不承认你是 MtF，也会给你专门创建一个“特殊的 MtF”分类，好像你始终就是融不进去那样。\n\n当你在表达自己一些不同的感受时，你甚至会被认为是在向对方展示优越感；如果你尝试反驳回怼，或者表达自己被曲解后的郁闷和恼怒，她们就会开始觉得是你的问题，是你在仗势欺人——到头来你反而成了加害者，成了压迫别人的人。甚至她们还会说你是“假跨”，是为了追求女性化符号而选择成为药娘的 chaser。\n\n而这一切并不是因为你做了什么错事、害了什么人，仅仅是因为你对这一切的理解、感受或者想法，和她们的纯洁性审查背道而驰。嗯哼，你们是不是觉得这个剧本有些熟悉呢？\n\n以上就是我来到中推跨圈至今 5.5 个月以来受到的所有不公对待。某些人实际上正在做着和自己讨厌的极端顺直一模一样的事情而不自知，真是令我无语。\n\n我们总会去说主流群体对我们的不在乎、无端仇恨，或者各种有意无意的压迫和冒犯。但到头来，我们自己又何尝敢说自己不会成为另一种意义上的加害者呢？不过是对着另一群人罢了。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 7,
+          "impression_count": 1548,
+          "like_count": 51,
+          "quote_count": 2,
+          "reply_count": 0,
+          "retweet_count": 4
+        },
+        "reply_settings": "everyone",
+        "text": "许多人对 MtF 都有一种不切实际的幻想，觉得既然她们本身属于性别少数，对性别的认识和理解就天然会比顺性别者更深刻、更全面。但事实证明，这不过是一厢情愿的幻想。\n\n我见过许多 MtF"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-03T07:12:53.000Z",
+        "description": "成为女生：2008.4.15｜167cm 60kg｜有Y染的女生 男的女孩子 小男女孩｜青春期和成年期性别不一致｜GAHT：2026.7.9｜小家长党｜肇庆第一药娘｜戒od 戒自伤 极少见证｜可以叫咱小琳 琳琳 琳酱 琳大王\n家兔：@AmanomiyaSakuya\n恒星版：@AAcer_Freilyns",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 132,
+                "start": 116,
+                "username": "AmanomiyaSakuya"
+              },
+              {
+                "end": 152,
+                "start": 137,
+                "username": "AAcer_Freilyns"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "GAHT-Eridani.site",
+                "end": 23,
+                "expanded_url": "https://GAHT-Eridani.site",
+                "start": 0,
+                "url": "https://t.co/z5zxiKFdc1"
+              }
+            ]
+          }
+        },
+        "id": "1929798380240465921",
+        "is_identity_verified": false,
+        "location": "金星 伊什塔高地",
+        "most_recent_tweet_id": "2124145281524740175",
+        "name": "🌙艾丝尔娜·芙蕾琳🌙ᴹᴷ⁻ᴱᵐᵇᵉʳ",
+        "pinned_tweet_id": "2115006050722267490",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929798380240465921/1794939997",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113196929442369536/nIhu5qWu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4274,
+          "following_count": 1103,
+          "like_count": 8492,
+          "listed_count": 1,
+          "media_count": 1122,
+          "tweet_count": 4997
+        },
+        "url": "https://t.co/z5zxiKFdc1",
+        "username": "AacerF59616",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

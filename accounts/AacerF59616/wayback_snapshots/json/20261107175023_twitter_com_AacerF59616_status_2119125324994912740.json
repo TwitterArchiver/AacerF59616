@@ -1,0 +1,339 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1929798380240465921",
+    "conversation_id": "2119125324994912740",
+    "created_at": "2026-11-07T17:50:23.000Z",
+    "display_text_range": [
+      0,
+      116
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-07T18:50:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2119125324994912740"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/amber_medusozo…",
+          "end": 140,
+          "expanded_url": "https://twitter.com/amber_medusozoa/status/2118788845730730248",
+          "start": 117,
+          "url": "https://t.co/IQRlAqjuOG"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119125324994912740",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118788845730730248",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "看下来堪比恐怖片的一个短片，即使实际上这可能更像是一个纪实向的短片。人们的创作能力又一次让我意识到现在的LLM距离完全和人持平还有很遥远的一段路，我很喜欢这部影片，也谢谢你的翻译\n\n片尾最后还有个小细节，人称代词从“她”变成了“他” https://t.co/IQRlAqjuOG"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 194400,
+        "height": 512,
+        "media_key": "13_2118788817301680128",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2118788817301680128/img/JrSv39ibE1EpxNLW.jpg",
+        "public_metrics": {
+          "view_count": 7219
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118788817301680128/vid/avc1/478x270/9NNW9C8sgDkASIFs.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118788817301680128/vid/avc1/638x360/3jIziKUAQPGUkpUv.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118788817301680128/vid/avc1/910x512/sE5XC81m6F94OEmb.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2118788817301680128/pl/1NO9dwTp1qrH2a8z.m3u8?v=cfc"
+          }
+        ],
+        "width": 910
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1929798380240465921",
+        "conversation_id": "2119125324994912740",
+        "created_at": "2026-11-07T17:50:23.000Z",
+        "display_text_range": [
+          0,
+          116
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T18:50:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119125324994912740"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/amber_medusozo…",
+              "end": 140,
+              "expanded_url": "https://twitter.com/amber_medusozoa/status/2118788845730730248",
+              "start": 117,
+              "url": "https://t.co/IQRlAqjuOG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119125324994912740",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118788845730730248",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "看下来堪比恐怖片的一个短片，即使实际上这可能更像是一个纪实向的短片。人们的创作能力又一次让我意识到现在的LLM距离完全和人持平还有很遥远的一段路，我很喜欢这部影片，也谢谢你的翻译\n\n片尾最后还有个小细节，人称代词从“她”变成了“他” https://t.co/IQRlAqjuOG"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2118788817301680128"
+          ]
+        },
+        "author_id": "2035882965671215104",
+        "conversation_id": "2118788845730730248",
+        "created_at": "2026-11-06T19:33:20.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T20:33:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118788845730730248"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/QoX1A93LI3",
+              "end": 36,
+              "expanded_url": "https://x.com/amber_medusozoa/status/2118788845730730248/video/1",
+              "media_key": "13_2118788817301680128",
+              "start": 13,
+              "url": "https://t.co/QoX1A93LI3"
+            },
+            {
+              "display_url": "x.com/burnthelilacs/…",
+              "end": 60,
+              "expanded_url": "https://twitter.com/burnthelilacs/status/2118664009331208654",
+              "start": 37,
+              "url": "https://t.co/8g8U6hEcxd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118788845730730248",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2118788817301680128"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 154,
+          "impression_count": 11617,
+          "like_count": 437,
+          "quote_count": 8,
+          "reply_count": 25,
+          "retweet_count": 57
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118664009331208654",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "中文版 请大家务必看一下 https://t.co/QoX1A93LI3 https://t.co/8g8U6hEcxd"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-03T07:12:53.000Z",
+        "description": "成为女生：2008.4.15｜167cm 59～62kg｜指派男性 经验女性 性别酷儿｜青春期和成年期性别不一致｜GAHT：2026.7.9｜小家长党｜后室中文写手&基金会中分写手｜戒od 戒自伤 极少见证｜可以叫咱小琳 琳琳 琳酱 琳大王\n恒星版：@AAcer_Freilyns｜自动版：@AAcerF59617",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 140,
+                "start": 125,
+                "username": "AAcer_Freilyns"
+              },
+              {
+                "end": 157,
+                "start": 145,
+                "username": "AAcerF59617"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "GAHT-Eridani.site",
+                "end": 23,
+                "expanded_url": "https://GAHT-Eridani.site",
+                "start": 0,
+                "url": "https://t.co/z5zxiKFL1z"
+              }
+            ]
+          }
+        },
+        "id": "1929798380240465921",
+        "is_identity_verified": false,
+        "location": "金星 伊什塔高地",
+        "most_recent_tweet_id": "2119125324994912740",
+        "name": "🌙艾丝尔娜·芙蕾琳🌙ᴹᴷ⁻ᴱᵐᵇᵉʳ",
+        "pinned_tweet_id": "2115006050722267490",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929798380240465921/1786959116",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113196929442369536/nIhu5qWu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3947,
+          "following_count": 1092,
+          "like_count": 8438,
+          "listed_count": 1,
+          "media_count": 977,
+          "tweet_count": 4669
+        },
+        "url": "https://t.co/z5zxiKFL1z",
+        "username": "AacerF59616",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-23T00:55:05.000Z",
+        "description": "✶ #ts #mtf / 175cm 55kg\n❦ @noaayoyaoaya / ✦ @amber_toffee",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 5,
+                "start": 2,
+                "tag": "ts"
+              },
+              {
+                "end": 10,
+                "start": 6,
+                "tag": "mtf"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 39,
+                "start": 26,
+                "username": "noaayoyaoaya"
+              },
+              {
+                "end": 57,
+                "start": 44,
+                "username": "amber_toffee"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/amber_",
+                "end": 23,
+                "expanded_url": "http://buymeacoffee.com/amber_",
+                "start": 0,
+                "url": "https://t.co/lvpg0lo74G"
+              }
+            ]
+          }
+        },
+        "id": "2035882965671215104",
+        "is_identity_verified": false,
+        "location": "🇨🇦 trt /🏳️‍⚧️☭ /🚪¥240",
+        "most_recent_tweet_id": "2119072150267015340",
+        "name": "amber水母🍥",
+        "pinned_tweet_id": "2064041843520651681",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2035882965671215104/1779509843",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110544969198948353/Z6k1drwL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12774,
+          "following_count": 1534,
+          "like_count": 14641,
+          "listed_count": 24,
+          "media_count": 590,
+          "tweet_count": 8593
+        },
+        "url": "https://t.co/lvpg0lo74G",
+        "username": "amber_medusozoa",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

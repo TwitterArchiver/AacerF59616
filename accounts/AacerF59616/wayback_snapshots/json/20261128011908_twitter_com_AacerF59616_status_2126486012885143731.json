@@ -1,0 +1,288 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2126485993616494592",
+        "3_2126485994715353088"
+      ]
+    },
+    "author_id": "1929798380240465921",
+    "conversation_id": "2126486012885143731",
+    "created_at": "2026-11-28T01:19:08.000Z",
+    "display_text_range": [
+      0,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T02:13:43.000Z",
+      "edits_remaining": 4,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2126484650474471740",
+      "2126486012885143731"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/c5H1jRyhDk",
+          "end": 41,
+          "expanded_url": "https://x.com/AacerF59616/status/2126486012885143731/photo/1",
+          "media_key": "3_2126485993616494592",
+          "start": 18,
+          "url": "https://t.co/c5H1jRyhDk"
+        },
+        {
+          "display_url": "pic.x.com/c5H1jRyhDk",
+          "end": 41,
+          "expanded_url": "https://x.com/AacerF59616/status/2126486012885143731/photo/2",
+          "media_key": "3_2126485994715353088",
+          "start": 18,
+          "url": "https://t.co/c5H1jRyhDk"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126486012885143731",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2126485993616494592"
+      },
+      {
+        "media_key": "3_2126485994715353088"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "9天了，看看第一支什么时候可以用完 https://t.co/c5H1jRyhDk"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1387,
+        "media_key": "3_2126484638298435584",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYLKgw4acAA0pgy.jpg",
+        "width": 1132
+      },
+      {
+        "height": 1387,
+        "media_key": "3_2126485993616494592",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYLLvp1a0AAch3e.jpg",
+        "width": 1132
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2126485994715353088",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYLLvt7aEAANUOf.jpg",
+        "width": 3072
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126484638298435584"
+          ]
+        },
+        "author_id": "1929798380240465921",
+        "conversation_id": "2126484650474471740",
+        "created_at": "2026-11-28T01:13:43.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T02:13:43.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126484650474471740",
+          "2126486012885143731"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/HGicHbfTWQ",
+              "end": 41,
+              "expanded_url": "https://x.com/AacerF59616/status/2126484650474471740/photo/1",
+              "media_key": "3_2126484638298435584",
+              "start": 18,
+              "url": "https://t.co/HGicHbfTWQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126484650474471740",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126484638298435584"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 19,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "9天了，看看第一支什么时候可以用完 https://t.co/HGicHbfTWQ"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126485993616494592",
+            "3_2126485994715353088"
+          ]
+        },
+        "author_id": "1929798380240465921",
+        "conversation_id": "2126486012885143731",
+        "created_at": "2026-11-28T01:19:08.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T02:13:43.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126484650474471740",
+          "2126486012885143731"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/c5H1jRyhDk",
+              "end": 41,
+              "expanded_url": "https://x.com/AacerF59616/status/2126486012885143731/photo/1",
+              "media_key": "3_2126485993616494592",
+              "start": 18,
+              "url": "https://t.co/c5H1jRyhDk"
+            },
+            {
+              "display_url": "pic.x.com/c5H1jRyhDk",
+              "end": 41,
+              "expanded_url": "https://x.com/AacerF59616/status/2126486012885143731/photo/2",
+              "media_key": "3_2126485994715353088",
+              "start": 18,
+              "url": "https://t.co/c5H1jRyhDk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126486012885143731",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126485993616494592"
+          },
+          {
+            "media_key": "3_2126485994715353088"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "9天了，看看第一支什么时候可以用完 https://t.co/c5H1jRyhDk"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-03T07:12:53.000Z",
+        "description": "成为女生：2008.4.15｜167cm 60kg｜有Y染的女生 男的女孩子 小男女孩｜青春期和成年期性别不一致｜GAHT：2026.7.9｜小家长党｜肇庆第一药娘｜戒od 戒自伤 极少见证｜可以叫咱小琳 琳琳 琳酱 琳大王\n家兔：@AmanomiyaSakuya\n恒星版：@AAcer_Freilyns",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 132,
+                "start": 116,
+                "username": "AmanomiyaSakuya"
+              },
+              {
+                "end": 152,
+                "start": 137,
+                "username": "AAcer_Freilyns"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "GAHT-Eridani.site",
+                "end": 23,
+                "expanded_url": "https://GAHT-Eridani.site",
+                "start": 0,
+                "url": "https://t.co/z5zxiKFdc1"
+              }
+            ]
+          }
+        },
+        "id": "1929798380240465921",
+        "is_identity_verified": false,
+        "location": "金星 伊什塔高地",
+        "most_recent_tweet_id": "2126486012885143731",
+        "name": "🌙艾丝尔娜·芙蕾琳🌙ᴹᴷ⁻ᴱᵐᵇᵉʳ",
+        "pinned_tweet_id": "2115006050722267490",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929798380240465921/1794939997",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113196929442369536/nIhu5qWu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4602,
+          "following_count": 1117,
+          "like_count": 8532,
+          "listed_count": 2,
+          "media_count": 1173,
+          "tweet_count": 5154
+        },
+        "url": "https://t.co/z5zxiKFdc1",
+        "username": "AacerF59616",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

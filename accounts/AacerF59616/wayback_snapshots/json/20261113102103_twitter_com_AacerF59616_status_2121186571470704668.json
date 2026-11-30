@@ -1,0 +1,251 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1929798380240465921",
+    "conversation_id": "2121186571470704668",
+    "created_at": "2026-11-13T10:21:03.000Z",
+    "display_text_range": [
+      0,
+      68
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T11:21:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2121186571470704668"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/fcjdfb/status/…",
+          "end": 92,
+          "expanded_url": "https://twitter.com/fcjdfb/status/2121182539792646341",
+          "start": 69,
+          "url": "https://t.co/SRtPoxBsml"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121186571470704668",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {},
+      "text": "是的，但如今已经没人在乎了，中推跨圈从2023开始就出现了加速膨胀的现象，而时至今日，这种膨胀仍然在越来越快，没有任何减慢或停下的迹象。\n\n这种暴胀导致曾经的人们和她们留下的信息，她们探索的内容，甚至她们本身，都只有一小部分可以通过各种记录被保留下来并供给后来者知悉，绝大部分早已随着红移而脱离我们视线。\n\n她们或许还在，但早已失语或噤声，无论是现在的人还是现在的社群致密结构都已经将她们排除在外。这个社群前面50%～60%的历史都已经这样消失了，只要社群还在膨胀，红移还在加速，这个进程只会更快更快，直到再也没有人记得这些东西为止"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121182539792646341",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "是的，但如今已经没人在乎了，中推跨圈从2023开始就出现了加速膨胀的现象，而时至今日，这种膨胀仍然在越来越快，没有任何减慢或停下的迹象。 https://t.co/SRtPoxBsml"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1929798380240465921",
+        "conversation_id": "2121186571470704668",
+        "created_at": "2026-11-13T10:21:03.000Z",
+        "display_text_range": [
+          0,
+          68
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T11:21:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121186571470704668"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/fcjdfb/status/…",
+              "end": 92,
+              "expanded_url": "https://twitter.com/fcjdfb/status/2121182539792646341",
+              "start": 69,
+              "url": "https://t.co/SRtPoxBsml"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121186571470704668",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "是的，但如今已经没人在乎了，中推跨圈从2023开始就出现了加速膨胀的现象，而时至今日，这种膨胀仍然在越来越快，没有任何减慢或停下的迹象。\n\n这种暴胀导致曾经的人们和她们留下的信息，她们探索的内容，甚至她们本身，都只有一小部分可以通过各种记录被保留下来并供给后来者知悉，绝大部分早已随着红移而脱离我们视线。\n\n她们或许还在，但早已失语或噤声，无论是现在的人还是现在的社群致密结构都已经将她们排除在外。这个社群前面50%～60%的历史都已经这样消失了，只要社群还在膨胀，红移还在加速，这个进程只会更快更快，直到再也没有人记得这些东西为止"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121182539792646341",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "是的，但如今已经没人在乎了，中推跨圈从2023开始就出现了加速膨胀的现象，而时至今日，这种膨胀仍然在越来越快，没有任何减慢或停下的迹象。 https://t.co/SRtPoxBsml"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2121168403918663927",
+        "created_at": "2026-11-13T10:05:01.000Z",
+        "display_text_range": [
+          13,
+          55
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T11:05:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121182539792646341"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1929798380240465921",
+              "start": 0,
+              "username": "AacerF59616"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121182539792646341",
+        "in_reply_to_user_id": "1929798380240465921",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 10,
+          "like_count": 0,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121168403918663927",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AacerF59616 我是感觉蛮断代的，从国内带有许多问题的国内社群探索直接一下飞蹦到推特接受西方术语思潮"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-03T07:12:53.000Z",
+        "description": "成为女生：2008.4.15｜167cm 59～62kg｜指派男性 经验女性 性别酷儿｜青春期和成年期性别不一致｜GAHT：2026.7.9｜小家长党｜后室中文写手&基金会中分写手｜戒od 戒自伤 极少见证｜可以叫咱小琳 琳琳 琳酱 琳大王\n恒星版：@AAcer_Freilyns｜自动版：@AAcerF59617",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 140,
+                "start": 125,
+                "username": "AAcer_Freilyns"
+              },
+              {
+                "end": 157,
+                "start": 145,
+                "username": "AAcerF59617"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "GAHT-Eridani.site",
+                "end": 23,
+                "expanded_url": "https://GAHT-Eridani.site",
+                "start": 0,
+                "url": "https://t.co/z5zxiKFL1z"
+              }
+            ]
+          }
+        },
+        "id": "1929798380240465921",
+        "is_identity_verified": false,
+        "location": "金星 伊什塔高地",
+        "most_recent_tweet_id": "2121186571470704668",
+        "name": "🌙艾丝尔娜·芙蕾琳🌙ᴹᴷ⁻ᴱᵐᵇᵉʳ",
+        "pinned_tweet_id": "2115006050722267490",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929798380240465921/1786959116",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113196929442369536/nIhu5qWu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4055,
+          "following_count": 1098,
+          "like_count": 8477,
+          "listed_count": 1,
+          "media_count": 1037,
+          "tweet_count": 4788
+        },
+        "url": "https://t.co/z5zxiKFL1z",
+        "username": "AacerF59616",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧） aud..     io（对的对的哦不对不对）   比较恶俗蛆    non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2121184875739029709",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254915846062193",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115954201457213441/RyesDgeO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 845,
+          "following_count": 48,
+          "like_count": 1907,
+          "listed_count": 0,
+          "media_count": 359,
+          "tweet_count": 3281
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

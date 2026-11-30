@@ -1,0 +1,288 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2116490463226286080",
+        "3_2116490463310139392",
+        "3_2116490463230427136"
+      ]
+    },
+    "author_id": "1929798380240465921",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2116490490736742593",
+    "created_at": "2026-10-31T11:20:30.000Z",
+    "display_text_range": [
+      0,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-31T12:20:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2116490490736742593"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 9,
+          "start": 0,
+          "tag": "小药娘今天吃什么"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/LMDnKcQi5O",
+          "end": 45,
+          "expanded_url": "https://x.com/AacerF59616/status/2116490490736742593/photo/1",
+          "media_key": "3_2116490463226286080",
+          "start": 22,
+          "url": "https://t.co/LMDnKcQi5O"
+        },
+        {
+          "display_url": "pic.x.com/LMDnKcQi5O",
+          "end": 45,
+          "expanded_url": "https://x.com/AacerF59616/status/2116490490736742593/photo/1",
+          "media_key": "3_2116490463310139392",
+          "start": 22,
+          "url": "https://t.co/LMDnKcQi5O"
+        },
+        {
+          "display_url": "pic.x.com/LMDnKcQi5O",
+          "end": 45,
+          "expanded_url": "https://x.com/AacerF59616/status/2116490490736742593/photo/1",
+          "media_key": "3_2116490463230427136",
+          "start": 22,
+          "url": "https://t.co/LMDnKcQi5O"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116490490736742593",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2116490463226286080"
+      },
+      {
+        "media_key": "3_2116490463310139392"
+      },
+      {
+        "media_key": "3_2116490463230427136"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "#小药娘今天吃什么 双倍鸡肉丁+三文鱼焗饭 https://t.co/LMDnKcQi5O"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2116490463226286080",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV9I3Nca0AAlx1b.jpg",
+        "width": 3072
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2116490463310139392",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV9I3NwaUAA5qoM.jpg",
+        "width": 3072
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2116490463230427136",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV9I3NdaAAAntyk.jpg",
+        "width": 3072
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116490463226286080",
+            "3_2116490463310139392",
+            "3_2116490463230427136"
+          ]
+        },
+        "author_id": "1929798380240465921",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2116490490736742593",
+        "created_at": "2026-10-31T11:20:30.000Z",
+        "display_text_range": [
+          0,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T12:20:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116490490736742593"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 9,
+              "start": 0,
+              "tag": "小药娘今天吃什么"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/LMDnKcQi5O",
+              "end": 45,
+              "expanded_url": "https://x.com/AacerF59616/status/2116490490736742593/photo/1",
+              "media_key": "3_2116490463226286080",
+              "start": 22,
+              "url": "https://t.co/LMDnKcQi5O"
+            },
+            {
+              "display_url": "pic.x.com/LMDnKcQi5O",
+              "end": 45,
+              "expanded_url": "https://x.com/AacerF59616/status/2116490490736742593/photo/1",
+              "media_key": "3_2116490463310139392",
+              "start": 22,
+              "url": "https://t.co/LMDnKcQi5O"
+            },
+            {
+              "display_url": "pic.x.com/LMDnKcQi5O",
+              "end": 45,
+              "expanded_url": "https://x.com/AacerF59616/status/2116490490736742593/photo/1",
+              "media_key": "3_2116490463230427136",
+              "start": 22,
+              "url": "https://t.co/LMDnKcQi5O"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116490490736742593",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116490463226286080"
+          },
+          {
+            "media_key": "3_2116490463310139392"
+          },
+          {
+            "media_key": "3_2116490463230427136"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "#小药娘今天吃什么 双倍鸡肉丁+三文鱼焗饭 https://t.co/LMDnKcQi5O"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-03T07:12:53.000Z",
+        "description": "成为女生：2008.4.15｜167cm 61～64kg BMI 22+｜指派男性 经验女性 性别酷儿｜青春期和成年期性别不一致｜GAHT：2026.7.9｜准家长党｜后室中文写手&基金会中分写手｜戒od 戒自伤 极少见证｜可以叫咱小琳 琳琳 琳酱 琳大王｜“化作余烬，鏖战到底”｜恒星版：@AAcer_Freilyns",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 160,
+                "start": 145,
+                "username": "AAcer_Freilyns"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "GAHT-Eridani.site",
+                "end": 23,
+                "expanded_url": "https://GAHT-Eridani.site",
+                "start": 0,
+                "url": "https://t.co/z5zxiKFL1z"
+              }
+            ]
+          }
+        },
+        "id": "1929798380240465921",
+        "is_identity_verified": false,
+        "location": "金星 伊什塔高地",
+        "most_recent_tweet_id": "2116490490736742593",
+        "name": "🌙艾丝尔娜·芙蕾琳🌙ᴹᴷ⁻ᴱᵐᵇᵉʳ",
+        "pinned_tweet_id": "2115006050722267490",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929798380240465921/1786959116",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113196929442369536/nIhu5qWu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3867,
+          "following_count": 1077,
+          "like_count": 8349,
+          "listed_count": 1,
+          "media_count": 914,
+          "tweet_count": 4500
+        },
+        "url": "https://t.co/z5zxiKFL1z",
+        "username": "AacerF59616",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

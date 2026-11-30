@@ -1,0 +1,269 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1929798380240465921",
+    "conversation_id": "2124082936341573799",
+    "created_at": "2026-11-21T10:10:10.000Z",
+    "display_text_range": [
+      0,
+      8
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T11:10:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2124082936341573799"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/RoX1eSync/stat…",
+          "end": 32,
+          "expanded_url": "https://twitter.com/RoX1eSync/status/2123961610628943937",
+          "start": 9,
+          "url": "https://t.co/1pbtm7oR3N"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124082936341573799",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123961610628943937",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "喵，谢谢支持🥺🥺 https://t.co/1pbtm7oR3N"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2478,
+        "media_key": "3_2123961603477671936",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXnT0zvbEAANxh_.jpg",
+        "width": 1440
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1929798380240465921",
+        "conversation_id": "2124082936341573799",
+        "created_at": "2026-11-21T10:10:10.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T11:10:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124082936341573799"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/RoX1eSync/stat…",
+              "end": 32,
+              "expanded_url": "https://twitter.com/RoX1eSync/status/2123961610628943937",
+              "start": 9,
+              "url": "https://t.co/1pbtm7oR3N"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124082936341573799",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123961610628943937",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "喵，谢谢支持🥺🥺 https://t.co/1pbtm7oR3N"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123961603477671936"
+          ]
+        },
+        "author_id": "2115339041168105472",
+        "conversation_id": "2123961610628943937",
+        "created_at": "2026-11-21T02:08:03.000Z",
+        "display_text_range": [
+          0,
+          93
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T03:08:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123961610628943937"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 74,
+              "id": "1929798380240465921",
+              "start": 62,
+              "username": "AacerF59616"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/AcOMzPNZOr",
+              "end": 117,
+              "expanded_url": "https://x.com/RoX1eSync/status/2123961610628943937/photo/1",
+              "media_key": "3_2123961603477671936",
+              "start": 94,
+              "url": "https://t.co/AcOMzPNZOr"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123961610628943937",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123961603477671936"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 119,
+          "like_count": 5,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "一天1mg国补剂量太少了，我准备加到早晚各一次😋\n话说咱含糖前后都没有做过激素六项和凝血筛查欸，不会有事罢...(目移\n感谢@AacerF59616 姐姐做的血药浓度估算工具！再次感谢！ https://t.co/AcOMzPNZOr"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-03T07:12:53.000Z",
+        "description": "成为女生：2008.4.15｜167cm 60kg｜有Y染的女生 男的女孩子 小男女孩｜青春期和成年期性别不一致｜GAHT：2026.7.9｜小家长党｜肇庆第一药娘｜戒od 戒自伤 极少见证｜可以叫咱小琳 琳琳 琳酱 琳大王\n家兔：@AmanomiyaSakuya\n恒星版：@AAcer_Freilyns",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 132,
+                "start": 116,
+                "username": "AmanomiyaSakuya"
+              },
+              {
+                "end": 152,
+                "start": 137,
+                "username": "AAcer_Freilyns"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "GAHT-Eridani.site",
+                "end": 23,
+                "expanded_url": "https://GAHT-Eridani.site",
+                "start": 0,
+                "url": "https://t.co/z5zxiKFdc1"
+              }
+            ]
+          }
+        },
+        "id": "1929798380240465921",
+        "is_identity_verified": false,
+        "location": "金星 伊什塔高地",
+        "most_recent_tweet_id": "2124082936341573799",
+        "name": "🌙艾丝尔娜·芙蕾琳🌙ᴹᴷ⁻ᴱᵐᵇᵉʳ",
+        "pinned_tweet_id": "2115006050722267490",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929798380240465921/1794939997",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113196929442369536/nIhu5qWu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4266,
+          "following_count": 1103,
+          "like_count": 8488,
+          "listed_count": 1,
+          "media_count": 1116,
+          "tweet_count": 4979
+        },
+        "url": "https://t.co/z5zxiKFdc1",
+        "username": "AacerF59616",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-28T07:06:19.000Z",
+        "description": "MtF｜ENTP-A｜无证含糖:26/11/13-断续中｜家长回避党(？)｜天残党｜欢迎互fo🥰｜回学校坐牢回fo不及时请见谅",
+        "id": "2115339041168105472",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124050330681782533",
+        "name": "RoX1e_若曦🏳️‍⚧️🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2115339041168105472/1793171454",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120188993526517760/xsFS3d_o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 37,
+          "following_count": 64,
+          "like_count": 40,
+          "listed_count": 0,
+          "media_count": 3,
+          "tweet_count": 69
+        },
+        "url": "",
+        "username": "RoX1eSync",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

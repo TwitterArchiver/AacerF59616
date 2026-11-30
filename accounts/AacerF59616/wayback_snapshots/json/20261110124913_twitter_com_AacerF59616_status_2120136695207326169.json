@@ -1,0 +1,291 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1929798380240465921",
+    "conversation_id": "2120136695207326169",
+    "created_at": "2026-11-10T12:49:13.000Z",
+    "display_text_range": [
+      0,
+      135
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T13:49:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2120136695207326169"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/amber_medusozo…",
+          "end": 159,
+          "expanded_url": "https://twitter.com/amber_medusozoa/status/2120073999568760930",
+          "start": 136,
+          "url": "https://t.co/h1AaIsZYLy"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120136695207326169",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {},
+      "text": "各位跨女们，在没有获得医嘱的情况下，请务必在确认自身需求和知悉相关药物内容后尝试进行DIY-GAHT，如果父母不支持，建议偷偷进行，越早GAHT便能越显著地改变自己的身体使其避免向错位的方向进一步的发展，我见过太多悲惨的药娘都是因为太听医生父母的话耽误了GAHT导致的。\n\n并且，一定要多让别人思考自身是否是跨女，一个人所体验到的性别不会因为我们的三言两语就直接被改变，很多人是只有在支持和足够思考空间的环境里，才能深切的体会到自己其实是存在性别焦虑和性别不一致的\n\n别让一时犹豫，成为后悔一生"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120073999568760930",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "各位跨女们，在没有获得医嘱的情况下，请务必在确认自身需求和知悉相关药物内容后尝试进行DIY-GAHT，如果父母不支持，建议偷偷进行，越早GAHT便能越显著地改变自己的身体使其避免向错位的方向进一步的发展，我见过太多悲惨的药娘都是因为太听医生父母的话耽误了GAHT导致的。 https://t.co/h1AaIsZYLy"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1929798380240465921",
+        "conversation_id": "2120136695207326169",
+        "created_at": "2026-11-10T12:49:13.000Z",
+        "display_text_range": [
+          0,
+          135
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T13:49:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120136695207326169"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/amber_medusozo…",
+              "end": 159,
+              "expanded_url": "https://twitter.com/amber_medusozoa/status/2120073999568760930",
+              "start": 136,
+              "url": "https://t.co/h1AaIsZYLy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120136695207326169",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "各位跨女们，在没有获得医嘱的情况下，请务必在确认自身需求和知悉相关药物内容后尝试进行DIY-GAHT，如果父母不支持，建议偷偷进行，越早GAHT便能越显著地改变自己的身体使其避免向错位的方向进一步的发展，我见过太多悲惨的药娘都是因为太听医生父母的话耽误了GAHT导致的。\n\n并且，一定要多让别人思考自身是否是跨女，一个人所体验到的性别不会因为我们的三言两语就直接被改变，很多人是只有在支持和足够思考空间的环境里，才能深切的体会到自己其实是存在性别焦虑和性别不一致的\n\n别让一时犹豫，成为后悔一生"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120073999568760930",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "各位跨女们，在没有获得医嘱的情况下，请务必在确认自身需求和知悉相关药物内容后尝试进行DIY-GAHT，如果父母不支持，建议偷偷进行，越早GAHT便能越显著地改变自己的身体使其避免向错位的方向进一步的发展，我见过太多悲惨的药娘都是因为太听医生父母的话耽误了GAHT导致的。 https://t.co/h1AaIsZYLy"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2035882965671215104",
+        "conversation_id": "2120073999568760930",
+        "created_at": "2026-11-10T08:40:05.000Z",
+        "display_text_range": [
+          0,
+          98
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T09:40:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120073999568760930"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/sheenlun/statu…",
+              "end": 122,
+              "expanded_url": "https://twitter.com/sheenlun/status/2120026939494899894",
+              "start": 99,
+              "url": "https://t.co/vuzK7WpfcS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120073999568760930",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "各位跨女们，在没有获得医嘱的情况下，请务必尝试私下擅自进行HRT，如果父母不支持，建议偷偷进行，越早HRT便能越显著地改变自己的身体，我见过太多悲惨的药娘都是因为听医生父母的话耽误了HRT导致的。\n\n并且，一定要多劝别人当跨女，很多人是只有在支持的环境里，才能体会到自己是存在性别焦虑和身体错位感的。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 34,
+          "impression_count": 11777,
+          "like_count": 418,
+          "quote_count": 14,
+          "reply_count": 18,
+          "retweet_count": 58
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120026939494899894",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "各位跨女们，在没有获得医嘱的情况下，请务必尝试私下擅自进行HRT，如果父母不支持，建议偷偷进行，越早HRT便能越显著地改变自己的身体，我见过太多悲惨的药娘都是因为听医生父母的话耽误了HRT导致的。 https://t.co/vuzK7WpfcS"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-03T07:12:53.000Z",
+        "description": "成为女生：2008.4.15｜167cm 59～62kg｜指派男性 经验女性 性别酷儿｜青春期和成年期性别不一致｜GAHT：2026.7.9｜小家长党｜后室中文写手&基金会中分写手｜戒od 戒自伤 极少见证｜可以叫咱小琳 琳琳 琳酱 琳大王\n恒星版：@AAcer_Freilyns｜自动版：@AAcerF59617",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 140,
+                "start": 125,
+                "username": "AAcer_Freilyns"
+              },
+              {
+                "end": 157,
+                "start": 145,
+                "username": "AAcerF59617"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "GAHT-Eridani.site",
+                "end": 23,
+                "expanded_url": "https://GAHT-Eridani.site",
+                "start": 0,
+                "url": "https://t.co/z5zxiKFL1z"
+              }
+            ]
+          }
+        },
+        "id": "1929798380240465921",
+        "is_identity_verified": false,
+        "location": "金星 伊什塔高地",
+        "most_recent_tweet_id": "2120136695207326169",
+        "name": "🌙艾丝尔娜·芙蕾琳🌙ᴹᴷ⁻ᴱᵐᵇᵉʳ",
+        "pinned_tweet_id": "2115006050722267490",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929798380240465921/1786959116",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113196929442369536/nIhu5qWu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3971,
+          "following_count": 1094,
+          "like_count": 8457,
+          "listed_count": 1,
+          "media_count": 1004,
+          "tweet_count": 4718
+        },
+        "url": "https://t.co/z5zxiKFL1z",
+        "username": "AacerF59616",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-23T00:55:05.000Z",
+        "description": "✶ #ts #mtf 175cm 55kg\n❦ @noaayoyaoaya / ✦ @amber_toffee",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 5,
+                "start": 2,
+                "tag": "ts"
+              },
+              {
+                "end": 10,
+                "start": 6,
+                "tag": "mtf"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 37,
+                "start": 24,
+                "username": "noaayoyaoaya"
+              },
+              {
+                "end": 55,
+                "start": 42,
+                "username": "amber_toffee"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/amber_",
+                "end": 23,
+                "expanded_url": "http://buymeacoffee.com/amber_",
+                "start": 0,
+                "url": "https://t.co/lvpg0lo74G"
+              }
+            ]
+          }
+        },
+        "id": "2035882965671215104",
+        "is_identity_verified": false,
+        "location": "🇨🇦 trt /🏳️‍⚧️☭ /🚪¥240",
+        "most_recent_tweet_id": "2120086952690999604",
+        "name": "amber水母🍥",
+        "pinned_tweet_id": "2064041843520651681",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2035882965671215104/1779509843",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110544969198948353/Z6k1drwL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12864,
+          "following_count": 1543,
+          "like_count": 14934,
+          "listed_count": 25,
+          "media_count": 592,
+          "tweet_count": 8760
+        },
+        "url": "https://t.co/lvpg0lo74G",
+        "username": "amber_medusozoa",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

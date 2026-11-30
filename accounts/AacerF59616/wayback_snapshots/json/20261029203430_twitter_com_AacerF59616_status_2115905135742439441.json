@@ -1,0 +1,243 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1929798380240465921",
+    "conversation_id": "2115905135742439441",
+    "created_at": "2026-10-29T20:34:30.000Z",
+    "display_text_range": [
+      0,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-29T21:34:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2115905135742439441"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/T7810cst/statu…",
+          "end": 37,
+          "expanded_url": "https://twitter.com/T7810cst/status/2115903693816201720",
+          "start": 14,
+          "url": "https://t.co/uS3eNKvQfO"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115905135742439441",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115903693816201720",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "还有第二关，我承认我没想到 https://t.co/uS3eNKvQfO"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1929798380240465921",
+        "conversation_id": "2115905135742439441",
+        "created_at": "2026-10-29T20:34:30.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T21:34:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115905135742439441"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/T7810cst/statu…",
+              "end": 37,
+              "expanded_url": "https://twitter.com/T7810cst/status/2115903693816201720",
+              "start": 14,
+              "url": "https://t.co/uS3eNKvQfO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115905135742439441",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115903693816201720",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "还有第二关，我承认我没想到 https://t.co/uS3eNKvQfO"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1639734628058816514",
+        "conversation_id": "2115691749482148210",
+        "created_at": "2026-10-29T20:28:46.000Z",
+        "display_text_range": [
+          13,
+          59
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T21:28:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115903693816201720"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1929798380240465921",
+              "start": 0,
+              "username": "AacerF59616"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115903693816201720",
+        "in_reply_to_user_id": "1929798380240465921",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 0,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115691749482148210",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AacerF59616 凝视跨女还能顺便完成他们的雄竞指标\n“我去我把男人当女人干我比他们更男人我简直是太man了”"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-03T07:12:53.000Z",
+        "description": "成为女生：2008.4.15｜167cm 61～64kg BMI 22+｜指派男性 经验女性 性别酷儿｜青春期和成年期性别不一致｜GAHT：2026.7.9｜准家长党｜后室中文写手&基金会中分写手｜戒od 戒自伤 极少见证｜可以叫咱小琳 琳琳 琳酱 琳大王｜“化作余烬，鏖战到底”｜恒星版：@AAcer_Freilyns",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 160,
+                "start": 145,
+                "username": "AAcer_Freilyns"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "gaht-eridani.site",
+                "end": 23,
+                "expanded_url": "http://gaht-eridani.site",
+                "start": 0,
+                "url": "https://t.co/yaszlBTbHE"
+              }
+            ]
+          }
+        },
+        "id": "1929798380240465921",
+        "is_identity_verified": false,
+        "location": "金星 伊什塔高地",
+        "most_recent_tweet_id": "2115905135742439441",
+        "name": "🌙艾丝尔娜·芙蕾琳🌙ᴹᴷ⁻ᴱᵐᵇᵉʳ",
+        "pinned_tweet_id": "2115006050722267490",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929798380240465921/1786959116",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113196929442369536/nIhu5qWu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3845,
+          "following_count": 1076,
+          "like_count": 8349,
+          "listed_count": 1,
+          "media_count": 901,
+          "tweet_count": 4474
+        },
+        "url": "https://t.co/yaszlBTbHE",
+        "username": "AacerF59616",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-03-25T21:03:14.000Z",
+        "description": "",
+        "id": "1639734628058816514",
+        "is_identity_verified": false,
+        "location": "Lexninja Village",
+        "most_recent_tweet_id": "2115903693816201720",
+        "name": "威化乌鸦",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1674499439606759424/xOZmZJ8V_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11,
+          "following_count": 413,
+          "like_count": 20299,
+          "listed_count": 0,
+          "media_count": 11,
+          "tweet_count": 347
+        },
+        "url": "",
+        "username": "T7810cst",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

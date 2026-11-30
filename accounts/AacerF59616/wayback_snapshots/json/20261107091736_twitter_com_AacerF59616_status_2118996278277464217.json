@@ -1,0 +1,249 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1929798380240465921",
+    "conversation_id": "2118996278277464217",
+    "created_at": "2026-11-07T09:17:36.000Z",
+    "display_text_range": [
+      0,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-07T10:17:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2118996278277464217"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/You_Takashi/st…",
+          "end": 38,
+          "expanded_url": "https://twitter.com/You_Takashi/status/2118923225057096070",
+          "start": 15,
+          "url": "https://t.co/ZVY14odBNw"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118996278277464217",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118923225057096070",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "跨圈即将迎来十年未有之大变局 https://t.co/ZVY14odBNw"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1929798380240465921",
+        "conversation_id": "2118996278277464217",
+        "created_at": "2026-11-07T09:17:36.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T10:17:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118996278277464217"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/You_Takashi/st…",
+              "end": 38,
+              "expanded_url": "https://twitter.com/You_Takashi/status/2118923225057096070",
+              "start": 15,
+              "url": "https://t.co/ZVY14odBNw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118996278277464217",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118923225057096070",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "跨圈即将迎来十年未有之大变局 https://t.co/ZVY14odBNw"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2086703565448564736",
+        "conversation_id": "2118923225057096070",
+        "created_at": "2026-11-07T04:27:19.000Z",
+        "display_text_range": [
+          0,
+          135
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T05:27:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118923225057096070"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/you_takashi/st…",
+              "end": 159,
+              "expanded_url": "https://twitter.com/you_takashi/status/2118918355050783138",
+              "start": 136,
+              "url": "https://t.co/9CURcBNcmC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118923225057096070",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "这个逻辑对SRS是否一样呢？\n我依然无法确定\n直接不开易性症诊断对医院来说零损失，是最省事的方法\n但医院若决定不再开展SRS损失是巨大的\n，排期那么满每个人十万元的收入损失了怎么办？辛辛苦苦培养的做SRS的医生的工作岗位怎么办？为SRS项目投入的大量资金沉没成本怎么办？\n我相信这套方法对做SRS的医院会有不一样的效果"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2027,
+          "like_count": 11,
+          "quote_count": 2,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118918355050783138",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "这个逻辑对SRS是否一样呢？\n我依然无法确定\n直接不开易性症诊断对医院来说零损失，是最省事的方法\n但医院若决定不再开展SRS损失是巨大的\n，排期那么满每个人十万元的收入损失了怎么办？辛辛苦苦培养的做SRS的医生的工作岗位怎么办？为SRS项目投入的大量资金沉没成本怎么办？ https://t.co/9CURcBNcmC"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-03T07:12:53.000Z",
+        "description": "成为女生：2008.4.15｜167cm 59～62kg｜指派男性 经验女性 性别酷儿｜青春期和成年期性别不一致｜GAHT：2026.7.9｜小家长党｜后室中文写手&基金会中分写手｜戒od 戒自伤 极少见证｜可以叫咱小琳 琳琳 琳酱 琳大王\n恒星版：@AAcer_Freilyns｜自动版：@AAcerF59617",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 140,
+                "start": 125,
+                "username": "AAcer_Freilyns"
+              },
+              {
+                "end": 157,
+                "start": 145,
+                "username": "AAcerF59617"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "GAHT-Eridani.site",
+                "end": 23,
+                "expanded_url": "https://GAHT-Eridani.site",
+                "start": 0,
+                "url": "https://t.co/z5zxiKFL1z"
+              }
+            ]
+          }
+        },
+        "id": "1929798380240465921",
+        "is_identity_verified": false,
+        "location": "金星 伊什塔高地",
+        "most_recent_tweet_id": "2118996278277464217",
+        "name": "🌙艾丝尔娜·芙蕾琳🌙ᴹᴷ⁻ᴱᵐᵇᵉʳ",
+        "pinned_tweet_id": "2115006050722267490",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929798380240465921/1786959116",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113196929442369536/nIhu5qWu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3950,
+          "following_count": 1090,
+          "like_count": 8429,
+          "listed_count": 1,
+          "media_count": 973,
+          "tweet_count": 4650
+        },
+        "url": "https://t.co/z5zxiKFL1z",
+        "username": "AacerF59616",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-10T06:39:06.000Z",
+        "description": "MtF🍥🏳️‍⚧️｜19岁 190cm 85kg｜she/they｜泛性恋｜就读于云南民族大学｜Re HRT 26.10.13｜小证6张大证1张｜被晶4次｜双相已上报｜逃出过精神病院｜想切蛋｜想去北海道｜护照被晶哥扣押中😡\nTEL:+86 16608775256\nEMALL:3107410449@qq.com",
+        "id": "2086703565448564736",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118996216860295223",
+        "name": "杨崇志 You Takashi🍥🏳️‍⚧️",
+        "pinned_tweet_id": "2111833511862939705",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2086703565448564736/1790478315",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2086704024263471104/N-YZsC4T_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3067,
+          "following_count": 46,
+          "like_count": 1968,
+          "listed_count": 3,
+          "media_count": 122,
+          "tweet_count": 1471
+        },
+        "url": "",
+        "username": "You_Takashi",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

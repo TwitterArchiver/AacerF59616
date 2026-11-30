@@ -1,0 +1,248 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1929798380240465921",
+    "conversation_id": "2123154824078446955",
+    "created_at": "2026-11-18T21:20:46.000Z",
+    "display_text_range": [
+      12,
+      105
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T22:20:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123164536320807185"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "732358673725431808",
+          "start": 0,
+          "username": "xiangning0"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123164536320807185",
+    "in_reply_to_user_id": "732358673725431808",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123162174193603012",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@xiangning0 谷谷歌歌的命名法很奇怪……氖基米出来之前我在想怎么都说是介于氢基米和碳基米之间，那氩基米怎么办，后来想了想氦氖氩氪氙氡那它应该比氩更弱才对，结果出来之后直接给氩基米顶号了，这个是真没想到"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1929798380240465921",
+        "conversation_id": "2123154824078446955",
+        "created_at": "2026-11-18T21:20:46.000Z",
+        "display_text_range": [
+          12,
+          105
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T22:20:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123164536320807185"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "732358673725431808",
+              "start": 0,
+              "username": "xiangning0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123164536320807185",
+        "in_reply_to_user_id": "732358673725431808",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123162174193603012",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xiangning0 谷谷歌歌的命名法很奇怪……氖基米出来之前我在想怎么都说是介于氢基米和碳基米之间，那氩基米怎么办，后来想了想氦氖氩氪氙氡那它应该比氩更弱才对，结果出来之后直接给氩基米顶号了，这个是真没想到"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "732358673725431808",
+        "conversation_id": "2123154824078446955",
+        "created_at": "2026-11-18T21:11:23.000Z",
+        "display_text_range": [
+          13,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T22:11:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123162174193603012"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1929798380240465921",
+              "start": 0,
+              "username": "AacerF59616"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123162174193603012",
+        "in_reply_to_user_id": "1929798380240465921",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 79,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123161304936616384",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AacerF59616 哈哈哈应该不会用了，我试了下全方面味超越Argon😂"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-03T07:12:53.000Z",
+        "description": "成为女生：2008.4.15｜167cm 60kg｜有Y染的女生 男的女孩子 小男女孩｜青春期和成年期性别不一致｜GAHT：2026.7.9｜小家长党｜肇庆第一药娘｜戒od 戒自伤 极少见证｜可以叫咱小琳 琳琳 琳酱 琳大王\n家兔：@AmanomiyaSakuya\n恒星版：@AAcer_Freilyns",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 132,
+                "start": 116,
+                "username": "AmanomiyaSakuya"
+              },
+              {
+                "end": 152,
+                "start": 137,
+                "username": "AAcer_Freilyns"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "GAHT-Eridani.site",
+                "end": 23,
+                "expanded_url": "https://GAHT-Eridani.site",
+                "start": 0,
+                "url": "https://t.co/z5zxiKFdc1"
+              }
+            ]
+          }
+        },
+        "id": "1929798380240465921",
+        "is_identity_verified": false,
+        "location": "金星 伊什塔高地",
+        "most_recent_tweet_id": "2123164536320807185",
+        "name": "🌙艾丝尔娜·芙蕾琳🌙ᴹᴷ⁻ᴱᵐᵇᵉʳ",
+        "pinned_tweet_id": "2115006050722267490",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929798380240465921/1794939997",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113196929442369536/nIhu5qWu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4222,
+          "following_count": 1097,
+          "like_count": 8483,
+          "listed_count": 1,
+          "media_count": 1092,
+          "tweet_count": 4913
+        },
+        "url": "https://t.co/z5zxiKFdc1",
+        "username": "AacerF59616",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-05-16T23:54:49.000Z",
+        "description": "心理咨询师/个人成长博主/AI哲学学习与研究\n懂心理学、懂脑科学、懂哲学、懂AI",
+        "id": "732358673725431808",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123163632284631121",
+        "name": "相宁",
+        "pinned_tweet_id": "2118320309858345426",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/732358673725431808/1789850787",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2094945188057960448/MqDBWPzj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5277,
+          "following_count": 3903,
+          "like_count": 18224,
+          "listed_count": 8,
+          "media_count": 322,
+          "tweet_count": 9773
+        },
+        "url": "",
+        "username": "xiangning0",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1929798380240465921",
+    "conversation_id": "2118245790141624775",
+    "created_at": "2026-11-05T07:35:26.000Z",
+    "display_text_range": [
+      0,
+      68
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T08:35:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2118245790141624775"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2118245790141624775",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {},
+      "text": "结构性和群体性的暴力，会让你觉得连自己的存在本身都是错的。在外界看来，你只像是自己把自己给杀掉了，但实际上是一群人把你推到了这个位置上。\n\n内化这种暴力的人和事更是数不胜数。比如有些MtF会认为，社会不够接纳她们，只是因为自己做得还不够好，“只要我再努力一点就能被认可，只要我努力成为一个正常的女生，就不会被人带着偏见看待了”。结果在不知不觉间，反倒先默认了自己是个男生，不仅着了外界的道，也忘了自己最初到底想要成为什么样子。\n\n甚至还有人会主动把这种规训继续往下传，认为所有MtF都应该按照一套既定流程来完成性别转换。是啊，小证、大证、吃糖、手术、改证，然后Stealth，就这样把被迫的沉默当作理所当然，甚至还把这种沉默包装成什么“好好生活”的象征。\n\n再进一步就是搞假二分法，非要把Stealth和Pride对立起来。实际上两边压根没有什么矛盾，你继续装你的顺女，我继续挂我的小旗子。"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "结构性和群体性的暴力，会让你觉得连自己的存在本身都是错的。在外界看来，你只像是自己把自己给杀掉了，但实际上是一群人把你推到了这个位置上。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1929798380240465921",
+        "conversation_id": "2118245790141624775",
+        "created_at": "2026-11-05T07:35:26.000Z",
+        "display_text_range": [
+          0,
+          68
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T08:35:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118245790141624775"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2118245790141624775",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "结构性和群体性的暴力，会让你觉得连自己的存在本身都是错的。在外界看来，你只像是自己把自己给杀掉了，但实际上是一群人把你推到了这个位置上。\n\n内化这种暴力的人和事更是数不胜数。比如有些MtF会认为，社会不够接纳她们，只是因为自己做得还不够好，“只要我再努力一点就能被认可，只要我努力成为一个正常的女生，就不会被人带着偏见看待了”。结果在不知不觉间，反倒先默认了自己是个男生，不仅着了外界的道，也忘了自己最初到底想要成为什么样子。\n\n甚至还有人会主动把这种规训继续往下传，认为所有MtF都应该按照一套既定流程来完成性别转换。是啊，小证、大证、吃糖、手术、改证，然后Stealth，就这样把被迫的沉默当作理所当然，甚至还把这种沉默包装成什么“好好生活”的象征。\n\n再进一步就是搞假二分法，非要把Stealth和Pride对立起来。实际上两边压根没有什么矛盾，你继续装你的顺女，我继续挂我的小旗子。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "结构性和群体性的暴力，会让你觉得连自己的存在本身都是错的。在外界看来，你只像是自己把自己给杀掉了，但实际上是一群人把你推到了这个位置上。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-03T07:12:53.000Z",
+        "description": "成为女生：2008.4.15｜167cm 59～62kg｜指派男性 经验女性 性别酷儿｜青春期和成年期性别不一致｜GAHT：2026.7.9｜小家长党｜后室中文写手&基金会中分写手｜戒od 戒自伤 极少见证｜可以叫咱小琳 琳琳 琳酱 琳大王\n恒星版：@AAcer_Freilyns｜自动版：@AAcerF59617",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 140,
+                "start": 125,
+                "username": "AAcer_Freilyns"
+              },
+              {
+                "end": 157,
+                "start": 145,
+                "username": "AAcerF59617"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "GAHT-Eridani.site",
+                "end": 23,
+                "expanded_url": "https://GAHT-Eridani.site",
+                "start": 0,
+                "url": "https://t.co/z5zxiKFL1z"
+              }
+            ]
+          }
+        },
+        "id": "1929798380240465921",
+        "is_identity_verified": false,
+        "location": "金星 伊什塔高地",
+        "most_recent_tweet_id": "2118245790141624775",
+        "name": "🌙艾丝尔娜·芙蕾琳🌙ᴹᴷ⁻ᴱᵐᵇᵉʳ",
+        "pinned_tweet_id": "2115006050722267490",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929798380240465921/1786959116",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113196929442369536/nIhu5qWu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3925,
+          "following_count": 1088,
+          "like_count": 8432,
+          "listed_count": 1,
+          "media_count": 956,
+          "tweet_count": 4609
+        },
+        "url": "https://t.co/z5zxiKFL1z",
+        "username": "AacerF59616",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,350 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2111033970062401536"
+      ]
+    },
+    "author_id": "1929798380240465921",
+    "conversation_id": "2111034809644617789",
+    "created_at": "2026-10-16T10:01:34.000Z",
+    "display_text_range": [
+      0,
+      106
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T11:01:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2111034809644617789"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/SvJGcW51Jt",
+          "end": 130,
+          "expanded_url": "https://x.com/AacerF59616/status/2111034809644617789/photo/1",
+          "media_key": "3_2111033970062401536",
+          "start": 107,
+          "url": "https://t.co/SvJGcW51Jt"
+        },
+        {
+          "display_url": "x.com/magosgo/status…",
+          "end": 154,
+          "expanded_url": "https://twitter.com/magosgo/status/2111017081055670573",
+          "start": 131,
+          "url": "https://t.co/JVS3Bb2b9p"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111034809644617789",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2111033970062401536"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111017081055670573",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "其实真不是，都核销完成了，至少我在22点半刚发帖子的时候买一盒是完全没问题的，谁知道互联网医院那边是真的没货了还是看到销量暴涨就算了有些人还买了100多盒于是直接下架了呢，可能本来也只是噱头吧，实际上压根没那么多 https://t.co/SvJGcW51Jt https://t.co/JVS3Bb2b9p"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2780,
+        "media_key": "3_2111033970062401536",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUvmNgZaIAAKC7T.jpg",
+        "width": 1264
+      },
+      {
+        "height": 261,
+        "media_key": "3_2111016898301476865",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUvWrzIbQAELKkP.jpg",
+        "width": 1076
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111033970062401536"
+          ]
+        },
+        "author_id": "1929798380240465921",
+        "conversation_id": "2111034809644617789",
+        "created_at": "2026-10-16T10:01:34.000Z",
+        "display_text_range": [
+          0,
+          106
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T11:01:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111034809644617789"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/SvJGcW51Jt",
+              "end": 130,
+              "expanded_url": "https://x.com/AacerF59616/status/2111034809644617789/photo/1",
+              "media_key": "3_2111033970062401536",
+              "start": 107,
+              "url": "https://t.co/SvJGcW51Jt"
+            },
+            {
+              "display_url": "x.com/magosgo/status…",
+              "end": 154,
+              "expanded_url": "https://twitter.com/magosgo/status/2111017081055670573",
+              "start": 131,
+              "url": "https://t.co/JVS3Bb2b9p"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111034809644617789",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111033970062401536"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111017081055670573",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "其实真不是，都核销完成了，至少我在22点半刚发帖子的时候买一盒是完全没问题的，谁知道互联网医院那边是真的没货了还是看到销量暴涨就算了有些人还买了100多盒于是直接下架了呢，可能本来也只是噱头吧，实际上压根没那么多 https://t.co/SvJGcW51Jt https://t.co/JVS3Bb2b9p"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111016898301476865"
+          ]
+        },
+        "author_id": "1845674780416208897",
+        "conversation_id": "2111017081055670573",
+        "created_at": "2026-10-16T08:51:07.000Z",
+        "display_text_range": [
+          0,
+          111
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T09:50:26.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111016907788972339",
+          "2111017081055670573"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/4NphWhjfne",
+              "end": 135,
+              "expanded_url": "https://x.com/magosgo/status/2111017081055670573/photo/1",
+              "media_key": "3_2111016898301476865",
+              "start": 112,
+              "url": "https://t.co/4NphWhjfne"
+            },
+            {
+              "display_url": "x.com/aacerf59616/st…",
+              "end": 159,
+              "expanded_url": "https://twitter.com/aacerf59616/status/2110735270765305984",
+              "start": 136,
+              "url": "https://t.co/pG8DUIJNIU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111017081055670573",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111016898301476865"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 216,
+          "like_count": 2,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110735270765305984",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我觉得商家不可能傻到23一盒贱卖，不要觉得自己比商家更聪明，这个价格要么是打错了要么就预约费，实际还需要补齐余款…而且商品页也标注了“具体价格请以最终选择的门店价格为准”，所以有可能付完款后还需要联系门店补齐剩余费用并拿药 https://t.co/4NphWhjfne https://t.co/pG8DUIJNIU"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-03T07:12:53.000Z",
+        "description": "成为女生：2008.4.15｜167cm 61～64kg BMI 22+｜指派男性 经验女性 性别酷儿｜青春期和成年期性别不一致｜GAHT：2026.7.9｜准家长党｜后室中文写手&基金会中分写手｜戒od 戒自伤 极少见证｜可以叫咱小琳 琳琳 琳酱 琳大王｜“化作余烬，鏖战到底”｜恒星版：@AAcer_Freilyns",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 160,
+                "start": 145,
+                "username": "AAcer_Freilyns"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+DIuQ66cDwOwyM…",
+                "end": 23,
+                "expanded_url": "https://t.me/+DIuQ66cDwOwyMDZl",
+                "start": 0,
+                "url": "https://t.co/tjXQmF2PY3"
+              }
+            ]
+          }
+        },
+        "id": "1929798380240465921",
+        "is_identity_verified": false,
+        "location": "金星 伊什塔高地",
+        "most_recent_tweet_id": "2111034809644617789",
+        "name": "🌙艾丝尔娜·芙蕾琳🌙ᴹᴷ⁻ᴱᵐᵇᵉʳ",
+        "pinned_tweet_id": "2107414563687903697",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929798380240465921/1786959116",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096454504409669632/Tay42YQX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3649,
+          "following_count": 1073,
+          "like_count": 8318,
+          "listed_count": 1,
+          "media_count": 794,
+          "tweet_count": 4135
+        },
+        "url": "https://t.co/tjXQmF2PY3",
+        "username": "AacerF59616",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-10-14T03:55:43.000Z",
+        "description": "已去勢MTF🏳️‍⚧️｜自宅警備員〜にゃー｜抑郁，喜歡看番，柚子厨｜回关建议私讯 よろしくお願いします🐾\ncrush:@GanYuluo @ganyuluo2\n好朋友：@jyz86663912 @jinshu_0822",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 68,
+                "start": 59,
+                "username": "GanYuluo"
+              },
+              {
+                "end": 79,
+                "start": 69,
+                "username": "ganyuluo2"
+              },
+              {
+                "end": 96,
+                "start": 84,
+                "username": "jyz86663912"
+              },
+              {
+                "end": 109,
+                "start": 97,
+                "username": "jinshu_0822"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "transnav.org/#",
+                "end": 23,
+                "expanded_url": "https://www.transnav.org/#",
+                "start": 0,
+                "url": "https://t.co/i1HGsDLtNo"
+              }
+            ]
+          }
+        },
+        "id": "1845674780416208897",
+        "is_identity_verified": true,
+        "location": "海鸥学园",
+        "most_recent_tweet_id": "2111019781424021711",
+        "name": "芒果西米露🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1845674780416208897/1791285664",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107404151697391616/mqEhcO6f_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6197,
+          "following_count": 1148,
+          "like_count": 5205,
+          "listed_count": 7,
+          "media_count": 325,
+          "tweet_count": 1822
+        },
+        "url": "https://t.co/i1HGsDLtNo",
+        "username": "magosgo",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,227 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1929798380240465921",
+    "conversation_id": "2111851982927573249",
+    "created_at": "2026-10-18T16:08:43.000Z",
+    "display_text_range": [
+      0,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T17:08:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2111851982927573249"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/woozyfuzzyboi/…",
+          "end": 51,
+          "expanded_url": "https://twitter.com/woozyfuzzyboi/status/2111833686706721089",
+          "start": 28,
+          "url": "https://t.co/TsevwLtb70"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111851982927573249",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111833686706721089",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "哇，恭喜好兄弟捏，好奇Ftm补充睾酮的话需不需要吃抗雌 https://t.co/TsevwLtb70"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1929798380240465921",
+        "conversation_id": "2111851982927573249",
+        "created_at": "2026-10-18T16:08:43.000Z",
+        "display_text_range": [
+          0,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T17:08:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111851982927573249"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/woozyfuzzyboi/…",
+              "end": 51,
+              "expanded_url": "https://twitter.com/woozyfuzzyboi/status/2111833686706721089",
+              "start": 28,
+              "url": "https://t.co/TsevwLtb70"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111851982927573249",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111833686706721089",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "哇，恭喜好兄弟捏，好奇Ftm补充睾酮的话需不需要吃抗雌 https://t.co/TsevwLtb70"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2071227667354140672",
+        "conversation_id": "2111833686706721089",
+        "created_at": "2026-10-18T14:56:01.000Z",
+        "display_text_range": [
+          0,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T15:56:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111833686706721089"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2111833686706721089",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 204,
+          "like_count": 12,
+          "quote_count": 1,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "睾酮爸爸给我狠狠灌注雄性激素我很幸福"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-03T07:12:53.000Z",
+        "description": "成为女生：2008.4.15｜167cm 61～64kg BMI 22+｜指派男性 经验女性 性别酷儿｜青春期和成年期性别不一致｜GAHT：2026.7.9｜准家长党｜后室中文写手&基金会中分写手｜戒od 戒自伤 极少见证｜可以叫咱小琳 琳琳 琳酱 琳大王｜“化作余烬，鏖战到底”｜恒星版：@AAcer_Freilyns",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 160,
+                "start": 145,
+                "username": "AAcer_Freilyns"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+DIuQ66cDwOwyM…",
+                "end": 23,
+                "expanded_url": "https://t.me/+DIuQ66cDwOwyMDZl",
+                "start": 0,
+                "url": "https://t.co/tjXQmF2PY3"
+              }
+            ]
+          }
+        },
+        "id": "1929798380240465921",
+        "is_identity_verified": false,
+        "location": "金星 伊什塔高地",
+        "most_recent_tweet_id": "2111851982927573249",
+        "name": "🌙艾丝尔娜·芙蕾琳🌙ᴹᴷ⁻ᴱᵐᵇᵉʳ",
+        "pinned_tweet_id": "2107414563687903697",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929798380240465921/1786959116",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096454504409669632/Tay42YQX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3674,
+          "following_count": 1075,
+          "like_count": 8324,
+          "listed_count": 1,
+          "media_count": 819,
+          "tweet_count": 4193
+        },
+        "url": "https://t.co/tjXQmF2PY3",
+        "username": "AacerF59616",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-28T13:45:28.000Z",
+        "description": "🏳️‍⚧️ˢᵒᶠᵗ ᶠᵘᶻᶻʸ ᵇᵒʸ\n\n🍷一条脱离了｜高级趣味｜的公狗🐩\n\n👩‍❤️‍💋‍👨和心爱的女孩｜每日24h｜负距离接触🧠\n\n✈️全国不飞｜定居农村｜旅游1国1省\n\n💸莫欺少年穷｜莫欺中年穷｜莫欺老年穷",
+        "id": "2071227667354140672",
+        "is_identity_verified": false,
+        "location": "🩵🩷🤍🩷🩵",
+        "most_recent_tweet_id": "2111851454910931079",
+        "name": "沉睡小男仆",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071227667354140672/1785226715",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107640242086051840/A3AuMYsb_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 371,
+          "following_count": 220,
+          "like_count": 4942,
+          "listed_count": 0,
+          "media_count": 432,
+          "tweet_count": 3904
+        },
+        "url": "",
+        "username": "woozyfuzzyboi",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

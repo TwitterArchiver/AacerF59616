@@ -1,0 +1,235 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1929798380240465921",
+    "conversation_id": "2126280901743260015",
+    "created_at": "2026-11-27T11:44:06.000Z",
+    "display_text_range": [
+      0,
+      103
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T12:44:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2126280901743260015"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/SayakaMiki6aac…",
+          "end": 127,
+          "expanded_url": "https://twitter.com/SayakaMiki6aac/status/2126260167176249558",
+          "start": 104,
+          "url": "https://t.co/unDCilmBh8"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126280901743260015",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {},
+      "text": "说到底，现在大家玩的全都是优绩主义那套。做题区之所以会被叫成做题区纯粹是因为在他们眼里不够优绩。\n\n在极度优绩主义的叙事里，连最基本的尊重、同理心，甚至一个人表达痛苦的资格，都是要拿分数去换的。颜值高、足够 pass、符合主流审美，就相当于考了高分，或许能暂时换来一点宽容或者猎奇式的追捧。一旦长相普通、条件一般、没通过这场外貌考试，就被划进不够优绩的行列，顺理成章地沦为可以被肆意嘲弄和消费的乐子。\n\n拿推上也有很多好看的跨女这点去反驳，其实不知不觉就掉进了对方设好的局里。这种话听着像是在反对外貌歧视，潜台词却依然在顺着优绩主义的逻辑走，好像只要证明我们群体里高分选手也不少、不是全员做题区，大家就能免于被歧视一样。可问题压根不在于跨女的颜值分布是不是正态的，而在于为什么一个人必须长得好看，才配不被当成笑话看。\n\n而且往更底层看，不管是外貌歧视还是别的什么歧视，说白了都只是找个顺手的借口，好让自己名正言顺地发起攻击罢了。\n\n并不是这帮人突然忘了从小教的不要以貌取人，而是他们本来就带着恶意和偏见，或者单纯想找个弱势群体踩一脚来换取优越感。在所有能用来攻击人的武器里，羞辱外貌是门槛最低、成本最小、也最容易在弹幕和评论区里抱团起哄的方式。套上一层玩梗的外衣，就能把赤裸裸的霸凌包装成无伤大雅的调侃，连一点心理负担都不用背。\n\n难道我们真的要以为他们是在意长相吗？就算明天所有跨女一觉醒来全变成顶级颜值，那些攻击也根本不会停。他们只会无缝切换到下一套话术，长得好看了就开始骂你诈骗、骂你擦边、拿染色体和指派性别说事，或者转头去扒你的学历、家庭和精神状态。\n\n想踩你的人永远不缺理由。外貌不够优绩只是当下最顺手的那根棍子，顺着他们的标准去自证我们里头也有好看的，除了替这套打分机制续命之外，解决不了任何问题。"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126260167176249558",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "说到底，现在大家玩的全都是优绩主义那套。做题区之所以会被叫成做题区纯粹是因为在他们眼里不够优绩。\n\n在极度优绩主义的叙事里，连最基本的尊重、同理心，甚至一个人表达痛苦的资格，都是要拿分数去换的。颜值高、足够 https://t.co/unDCilmBh8"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1929798380240465921",
+        "conversation_id": "2126280901743260015",
+        "created_at": "2026-11-27T11:44:06.000Z",
+        "display_text_range": [
+          0,
+          103
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T12:44:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126280901743260015"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/SayakaMiki6aac…",
+              "end": 127,
+              "expanded_url": "https://twitter.com/SayakaMiki6aac/status/2126260167176249558",
+              "start": 104,
+              "url": "https://t.co/unDCilmBh8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126280901743260015",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "说到底，现在大家玩的全都是优绩主义那套。做题区之所以会被叫成做题区纯粹是因为在他们眼里不够优绩。\n\n在极度优绩主义的叙事里，连最基本的尊重、同理心，甚至一个人表达痛苦的资格，都是要拿分数去换的。颜值高、足够 pass、符合主流审美，就相当于考了高分，或许能暂时换来一点宽容或者猎奇式的追捧。一旦长相普通、条件一般、没通过这场外貌考试，就被划进不够优绩的行列，顺理成章地沦为可以被肆意嘲弄和消费的乐子。\n\n拿推上也有很多好看的跨女这点去反驳，其实不知不觉就掉进了对方设好的局里。这种话听着像是在反对外貌歧视，潜台词却依然在顺着优绩主义的逻辑走，好像只要证明我们群体里高分选手也不少、不是全员做题区，大家就能免于被歧视一样。可问题压根不在于跨女的颜值分布是不是正态的，而在于为什么一个人必须长得好看，才配不被当成笑话看。\n\n而且往更底层看，不管是外貌歧视还是别的什么歧视，说白了都只是找个顺手的借口，好让自己名正言顺地发起攻击罢了。\n\n并不是这帮人突然忘了从小教的不要以貌取人，而是他们本来就带着恶意和偏见，或者单纯想找个弱势群体踩一脚来换取优越感。在所有能用来攻击人的武器里，羞辱外貌是门槛最低、成本最小、也最容易在弹幕和评论区里抱团起哄的方式。套上一层玩梗的外衣，就能把赤裸裸的霸凌包装成无伤大雅的调侃，连一点心理负担都不用背。\n\n难道我们真的要以为他们是在意长相吗？就算明天所有跨女一觉醒来全变成顶级颜值，那些攻击也根本不会停。他们只会无缝切换到下一套话术，长得好看了就开始骂你诈骗、骂你擦边、拿染色体和指派性别说事，或者转头去扒你的学历、家庭和精神状态。\n\n想踩你的人永远不缺理由。外貌不够优绩只是当下最顺手的那根棍子，顺着他们的标准去自证我们里头也有好看的，除了替这套打分机制续命之外，解决不了任何问题。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126260167176249558",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "说到底，现在大家玩的全都是优绩主义那套。做题区之所以会被叫成做题区纯粹是因为在他们眼里不够优绩。\n\n在极度优绩主义的叙事里，连最基本的尊重、同理心，甚至一个人表达痛苦的资格，都是要拿分数去换的。颜值高、足够 https://t.co/unDCilmBh8"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2124352635604267009",
+        "conversation_id": "2126260167176249558",
+        "created_at": "2026-11-27T10:21:42.000Z",
+        "display_text_range": [
+          0,
+          142
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T11:21:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126260167176249558"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2126260167176249558",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 697,
+          "like_count": 26,
+          "quote_count": 1,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "无法理解b站上各种针对跨性别群体的外貌歧视视频、“做题区”梗。\n首先第一点，外貌歧视就令人难绷，不知道从什么时候开始，人们丢掉了从小学到的正确价值观，开始以貌取人，因外貌原因而否定一个人的痛苦挣扎，以及其作为独立人格的尊严。\n其次第二点，视频的评论区底下清一色都在以个例概括全体（续）"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-03T07:12:53.000Z",
+        "description": "成为女生：2008.4.15｜167cm 60kg｜有Y染的女生 男的女孩子 小男女孩｜青春期和成年期性别不一致｜GAHT：2026.7.9｜小家长党｜肇庆第一药娘｜戒od 戒自伤 极少见证｜可以叫咱小琳 琳琳 琳酱 琳大王\n家兔：@AmanomiyaSakuya\n恒星版：@AAcer_Freilyns",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 132,
+                "start": 116,
+                "username": "AmanomiyaSakuya"
+              },
+              {
+                "end": 152,
+                "start": 137,
+                "username": "AAcer_Freilyns"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "GAHT-Eridani.site",
+                "end": 23,
+                "expanded_url": "https://GAHT-Eridani.site",
+                "start": 0,
+                "url": "https://t.co/z5zxiKFdc1"
+              }
+            ]
+          }
+        },
+        "id": "1929798380240465921",
+        "is_identity_verified": false,
+        "location": "金星 伊什塔高地",
+        "most_recent_tweet_id": "2126280901743260015",
+        "name": "🌙艾丝尔娜·芙蕾琳🌙ᴹᴷ⁻ᴱᵐᵇᵉʳ",
+        "pinned_tweet_id": "2115006050722267490",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929798380240465921/1794939997",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113196929442369536/nIhu5qWu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4597,
+          "following_count": 1117,
+          "like_count": 8524,
+          "listed_count": 1,
+          "media_count": 1168,
+          "tweet_count": 5136
+        },
+        "url": "https://t.co/z5zxiKFdc1",
+        "username": "AacerF59616",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-22T04:03:04.000Z",
+        "description": "MtF🏳️‍⚧️｜她/She/Her｜无证含🍥｜HRT 2026.11.25｜LANG: CN JP EN｜23yo｜生日2003.10.27｜双性恋（七成男）｜软工废物一枚｜日语n2｜摇滚乐、金属乐｜魔圆厨｜魔戒、精灵宝钻、托尔金｜奇幻文学｜LGBT🏳️‍🌈｜深柜｜不OD不割手｜重度强迫性思维｜同类互 fo",
+        "id": "2124352635604267009",
+        "is_identity_verified": false,
+        "location": "Guangzhou, Guangdong, China",
+        "most_recent_tweet_id": "2126260169755721744",
+        "name": "美樹さやか🍥",
+        "pinned_tweet_id": "2125312744912195771",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2124352635604267009/1795483889",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124399798619136000/W2ETC1r__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 336,
+          "following_count": 369,
+          "like_count": 519,
+          "listed_count": 0,
+          "media_count": 24,
+          "tweet_count": 324
+        },
+        "url": "",
+        "username": "SayakaMiki6aac",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

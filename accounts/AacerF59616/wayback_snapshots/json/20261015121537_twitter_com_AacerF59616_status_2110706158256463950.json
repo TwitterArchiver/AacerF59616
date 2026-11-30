@@ -1,0 +1,272 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2110706121656942592"
+      ]
+    },
+    "author_id": "1929798380240465921",
+    "conversation_id": "2110706158256463950",
+    "created_at": "2026-10-15T12:15:37.000Z",
+    "display_text_range": [
+      0,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-15T13:15:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2110706158256463950"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/ZiAHpeVJHF",
+          "end": 38,
+          "expanded_url": "https://x.com/AacerF59616/status/2110706158256463950/photo/1",
+          "media_key": "3_2110706121656942592",
+          "start": 15,
+          "url": "https://t.co/ZiAHpeVJHF"
+        },
+        {
+          "display_url": "x.com/AmanomiyaSakuy…",
+          "end": 62,
+          "expanded_url": "https://twitter.com/AmanomiyaSakuya/status/2110689216837697600",
+          "start": 39,
+          "url": "https://t.co/T7Flhphcq9"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110706158256463950",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2110706121656942592"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110689216837697600",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "跑出来了，来自GPT6sol https://t.co/ZiAHpeVJHF https://t.co/T7Flhphcq9"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1254,
+        "media_key": "3_2110706121656942592",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUq8CN6awAAXcoi.jpg",
+        "width": 1254
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110706121656942592"
+          ]
+        },
+        "author_id": "1929798380240465921",
+        "conversation_id": "2110706158256463950",
+        "created_at": "2026-10-15T12:15:37.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T13:15:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110706158256463950"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ZiAHpeVJHF",
+              "end": 38,
+              "expanded_url": "https://x.com/AacerF59616/status/2110706158256463950/photo/1",
+              "media_key": "3_2110706121656942592",
+              "start": 15,
+              "url": "https://t.co/ZiAHpeVJHF"
+            },
+            {
+              "display_url": "x.com/AmanomiyaSakuy…",
+              "end": 62,
+              "expanded_url": "https://twitter.com/AmanomiyaSakuya/status/2110689216837697600",
+              "start": 39,
+              "url": "https://t.co/T7Flhphcq9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110706158256463950",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2110706121656942592"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110689216837697600",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "跑出来了，来自GPT6sol https://t.co/ZiAHpeVJHF https://t.co/T7Flhphcq9"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2094128030973403136",
+        "conversation_id": "2110689216837697600",
+        "created_at": "2026-10-15T11:08:18.000Z",
+        "display_text_range": [
+          0,
+          79
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T12:08:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110689216837697600"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2110689216837697600",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 102,
+          "like_count": 9,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "说个有趣的事情：\n\n目前好像所有AI文生图都没法生成出我昵称里的“凣”字，都会生成成另一个字或者干脆鬼画符……\n\n如果各位找到了能够正常生成的AI请告诉我……"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-03T07:12:53.000Z",
+        "description": "成为女生：2008.4.15｜167cm 61～64kg BMI 22+｜指派男性 经验女性 性别酷儿｜青春期和成年期性别不一致｜GAHT：2026.7.9｜准家长党｜后室中文写手&基金会中分写手｜戒od 戒自伤 极少见证｜可以叫咱小琳 琳琳 琳酱 琳大王｜“化作余烬，鏖战到底”｜恒星版：@AAcer_Freilyns",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 160,
+                "start": 145,
+                "username": "AAcer_Freilyns"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+DIuQ66cDwOwyM…",
+                "end": 23,
+                "expanded_url": "https://t.me/+DIuQ66cDwOwyMDZl",
+                "start": 0,
+                "url": "https://t.co/tjXQmF2PY3"
+              }
+            ]
+          }
+        },
+        "id": "1929798380240465921",
+        "is_identity_verified": false,
+        "location": "金星 伊什塔高地",
+        "most_recent_tweet_id": "2110706158256463950",
+        "name": "🌙艾丝尔娜·芙蕾琳🌙ᴹᴷ⁻ᴱᵐᵇᵉʳ",
+        "pinned_tweet_id": "2107414563687903697",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929798380240465921/1786959116",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096454504409669632/Tay42YQX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3576,
+          "following_count": 1074,
+          "like_count": 8321,
+          "listed_count": 1,
+          "media_count": 780,
+          "tweet_count": 4110
+        },
+        "url": "https://t.co/tjXQmF2PY3",
+        "username": "AacerF59616",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-30T18:20:43.000Z",
+        "description": "可爱的大只兔娘~\n性别女🏳️‍⚧️ || 全性恋 || INFP-A || GAHT：2026-07-10🍥 || 体重63kg 身高178cm || 爱哭鬼🪻 || 性冷淡(?)🫧 || 神经衰弱🥀 || 尝试重新点燃自己心中的热情❤️‍🔥 || 欢迎同类互fo呀~",
+        "id": "2094128030973403136",
+        "is_identity_verified": false,
+        "location": "東京",
+        "most_recent_tweet_id": "2110689216837697600",
+        "name": "天ノ宮朔夜",
+        "pinned_tweet_id": "2096184015732822507",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2094128030973403136/1791382848",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099520351525056512/Y-ahOArE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 272,
+          "following_count": 181,
+          "like_count": 2071,
+          "listed_count": 1,
+          "media_count": 30,
+          "tweet_count": 543
+        },
+        "url": "",
+        "username": "AmanomiyaSakuya",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

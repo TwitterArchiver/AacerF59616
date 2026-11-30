@@ -1,0 +1,244 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1929798380240465921",
+    "conversation_id": "2124944389105672408",
+    "created_at": "2026-11-23T19:13:16.000Z",
+    "display_text_range": [
+      0,
+      81
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T20:13:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2124944389105672408"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/nanshangxilou/…",
+          "end": 105,
+          "expanded_url": "https://twitter.com/nanshangxilou/status/2124918374341996702",
+          "start": 82,
+          "url": "https://t.co/9um3llDm32"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124944389105672408",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124918374341996702",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "其实不少问题都很……怪，只能说很多人确实缺乏对跨儿群体的了解呢，该说的其他人都说过了我也不知道该说什么，嗯哼，不过现在互联网上感觉很少这种心平气和真的来问问题的了 https://t.co/9um3llDm32"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1929798380240465921",
+        "conversation_id": "2124944389105672408",
+        "created_at": "2026-11-23T19:13:16.000Z",
+        "display_text_range": [
+          0,
+          81
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T20:13:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124944389105672408"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/nanshangxilou/…",
+              "end": 105,
+              "expanded_url": "https://twitter.com/nanshangxilou/status/2124918374341996702",
+              "start": 82,
+              "url": "https://t.co/9um3llDm32"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124944389105672408",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124918374341996702",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "其实不少问题都很……怪，只能说很多人确实缺乏对跨儿群体的了解呢，该说的其他人都说过了我也不知道该说什么，嗯哼，不过现在互联网上感觉很少这种心平气和真的来问问题的了 https://t.co/9um3llDm32"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2065339351840784384",
+        "conversation_id": "2124918374341996702",
+        "created_at": "2026-11-23T17:29:54.000Z",
+        "display_text_range": [
+          0,
+          93
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T18:29:07.000Z",
+          "edits_remaining": 3,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124918178044334101",
+          "2124918258843451734",
+          "2124918374341996702"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2124918374341996702",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {
+            "mentions": [
+              {
+                "end": 232,
+                "id": "164224930",
+                "start": 219,
+                "username": "MinakoOikawa"
+              }
+            ]
+          },
+          "text": "关于岛娘这个事，其实有一个问题是我比较好奇的，就是中国这个社会应当怎样处理跨性别这个议题。\n\n大家的确不应该歧视跨性别，但是是不是应当强制自称是跨性别的人进行相应的治疗，从而防止乱象呢？\n\n那如果强制他们进行治疗，注射雌二醇之类的药物又会影响一个人的寿命，这是不是又侵犯了他们的生命权呢？\n\n我一向是支持LGBTQ权益的，但是如果不解决这个问题的话，难免会有不少自称是跨性别的出生，借跨性别身份牟利，进而伤害到了那些真正的跨性别朋友。\n\n@MinakoOikawa 姐姐，您怎么看这件事。\n\n忽然发现，比起跨性别，同性恋的问题还算是好解决的了呢。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 5245,
+          "like_count": 23,
+          "quote_count": 4,
+          "reply_count": 14,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "关于岛娘这个事，其实有一个问题是我比较好奇的，就是中国这个社会应当怎样处理跨性别这个议题。\n\n大家的确不应该歧视跨性别，但是是不是应当强制自称是跨性别的人进行相应的治疗，从而防止乱象呢？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-03T07:12:53.000Z",
+        "description": "成为女生：2008.4.15｜167cm 60kg｜有Y染的女生 男的女孩子 小男女孩｜青春期和成年期性别不一致｜GAHT：2026.7.9｜小家长党｜肇庆第一药娘｜戒od 戒自伤 极少见证｜可以叫咱小琳 琳琳 琳酱 琳大王\n家兔：@AmanomiyaSakuya\n恒星版：@AAcer_Freilyns",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 132,
+                "start": 116,
+                "username": "AmanomiyaSakuya"
+              },
+              {
+                "end": 152,
+                "start": 137,
+                "username": "AAcer_Freilyns"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "GAHT-Eridani.site",
+                "end": 23,
+                "expanded_url": "https://GAHT-Eridani.site",
+                "start": 0,
+                "url": "https://t.co/z5zxiKFdc1"
+              }
+            ]
+          }
+        },
+        "id": "1929798380240465921",
+        "is_identity_verified": false,
+        "location": "金星 伊什塔高地",
+        "most_recent_tweet_id": "2124944389105672408",
+        "name": "🌙艾丝尔娜·芙蕾琳🌙ᴹᴷ⁻ᴱᵐᵇᵉʳ",
+        "pinned_tweet_id": "2115006050722267490",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929798380240465921/1794939997",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113196929442369536/nIhu5qWu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4527,
+          "following_count": 1106,
+          "like_count": 8500,
+          "listed_count": 1,
+          "media_count": 1137,
+          "tweet_count": 5056
+        },
+        "url": "https://t.co/z5zxiKFdc1",
+        "username": "AacerF59616",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-12T07:45:10.000Z",
+        "description": "半个大学生",
+        "id": "2065339351840784384",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124927420872692180",
+        "name": "無言難上西樓",
+        "pinned_tweet_id": "2123948704998809829",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123035007686156288/qzChZOw1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 31,
+          "following_count": 121,
+          "like_count": 12,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 22
+        },
+        "url": "",
+        "username": "nanshangxilou",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

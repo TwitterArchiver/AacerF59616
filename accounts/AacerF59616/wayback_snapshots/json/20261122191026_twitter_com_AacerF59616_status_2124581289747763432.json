@@ -1,0 +1,557 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2124580848913833984",
+        "3_2124580848918011904",
+        "3_2124580849664544768",
+        "3_2124580848922152960",
+        "3_2124580848939012096",
+        "3_2124580848943165440",
+        "3_2124580848930521088",
+        "3_2124580850058788864"
+      ]
+    },
+    "author_id": "1929798380240465921",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "1631434932688920576",
+          "name": "OpenAI"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Artificial Intelligence",
+          "id": "898262889378619392",
+          "name": "Artificial intelligence"
+        }
+      },
+      {
+        "domain": {
+          "description": "for individual and types of technology, e.g., food technology, 3D printing",
+          "id": "165",
+          "name": "Technology"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      },
+      {
+        "domain": {
+          "description": "for individual and types of technology, e.g., food technology, 3D printing",
+          "id": "165",
+          "name": "Technology"
+        },
+        "entity": {
+          "description": "Artificial Intelligence",
+          "id": "898262889378619392",
+          "name": "Artificial intelligence"
+        }
+      }
+    ],
+    "conversation_id": "2124581289747763432",
+    "created_at": "2026-11-22T19:10:26.000Z",
+    "display_text_range": [
+      0,
+      163
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T20:10:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2124581289747763432"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/vmgqOnRzpw",
+          "end": 187,
+          "expanded_url": "https://x.com/AacerF59616/status/2124581289747763432/photo/1",
+          "media_key": "3_2124580848913833984",
+          "start": 164,
+          "url": "https://t.co/vmgqOnRzpw"
+        },
+        {
+          "display_url": "pic.x.com/vmgqOnRzpw",
+          "end": 187,
+          "expanded_url": "https://x.com/AacerF59616/status/2124581289747763432/photo/2",
+          "media_key": "3_2124580848918011904",
+          "start": 164,
+          "url": "https://t.co/vmgqOnRzpw"
+        },
+        {
+          "display_url": "pic.x.com/vmgqOnRzpw",
+          "end": 187,
+          "expanded_url": "https://x.com/AacerF59616/status/2124581289747763432/photo/3",
+          "media_key": "3_2124580849664544768",
+          "start": 164,
+          "url": "https://t.co/vmgqOnRzpw"
+        },
+        {
+          "display_url": "pic.x.com/vmgqOnRzpw",
+          "end": 187,
+          "expanded_url": "https://x.com/AacerF59616/status/2124581289747763432/photo/4",
+          "media_key": "3_2124580848922152960",
+          "start": 164,
+          "url": "https://t.co/vmgqOnRzpw"
+        },
+        {
+          "display_url": "pic.x.com/vmgqOnRzpw",
+          "end": 187,
+          "expanded_url": "https://x.com/AacerF59616/status/2124581289747763432/photo/5",
+          "media_key": "3_2124580848939012096",
+          "start": 164,
+          "url": "https://t.co/vmgqOnRzpw"
+        },
+        {
+          "display_url": "pic.x.com/vmgqOnRzpw",
+          "end": 187,
+          "expanded_url": "https://x.com/AacerF59616/status/2124581289747763432/photo/6",
+          "media_key": "3_2124580848943165440",
+          "start": 164,
+          "url": "https://t.co/vmgqOnRzpw"
+        },
+        {
+          "display_url": "pic.x.com/vmgqOnRzpw",
+          "end": 187,
+          "expanded_url": "https://x.com/AacerF59616/status/2124581289747763432/photo/7",
+          "media_key": "3_2124580848930521088",
+          "start": 164,
+          "url": "https://t.co/vmgqOnRzpw"
+        },
+        {
+          "display_url": "pic.x.com/vmgqOnRzpw",
+          "end": 187,
+          "expanded_url": "https://x.com/AacerF59616/status/2124581289747763432/photo/8",
+          "media_key": "3_2124580850058788864",
+          "start": 164,
+          "url": "https://t.co/vmgqOnRzpw"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124581289747763432",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2124580848913833984"
+      },
+      {
+        "media_key": "3_2124580848918011904"
+      },
+      {
+        "media_key": "3_2124580849664544768"
+      },
+      {
+        "media_key": "3_2124580848922152960"
+      },
+      {
+        "media_key": "3_2124580848939012096"
+      },
+      {
+        "media_key": "3_2124580848943165440"
+      },
+      {
+        "media_key": "3_2124580848930521088"
+      },
+      {
+        "media_key": "3_2124580850058788864"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "虽然OpenAI可能现在模型是御三家里垫底的，但它们这个宣传图的构图是真不错啊😋，我的粉丝数量纪念贺图都是基于他们模型的宣传图画的\n\n4200fo：GPT-6.2Astra/Sol\n4300fo：GPT-6.1 Terra\n4400fo：GPT-5.6 Sol/Terra/Luna\n4500fo：GPT-6 Sol/Luna https://t.co/vmgqOnRzpw"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1536,
+        "media_key": "3_2124580848913833984",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXwHBowbYAAQPcY.jpg",
+        "width": 1024
+      },
+      {
+        "height": 2780,
+        "media_key": "3_2124580848918011904",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXwHBoxbIAAgL9Z.jpg",
+        "width": 1264
+      },
+      {
+        "height": 941,
+        "media_key": "3_2124580849664544768",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXwHBrjaUAA77MV.jpg",
+        "width": 1672
+      },
+      {
+        "height": 405,
+        "media_key": "3_2124580848922152960",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXwHBoyaUAAyGs2.jpg",
+        "width": 720
+      },
+      {
+        "height": 941,
+        "media_key": "3_2124580848939012096",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXwHBo2bkAAclFB.jpg",
+        "width": 1672
+      },
+      {
+        "height": 383,
+        "media_key": "3_2124580848943165440",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXwHBo3a8AAiqq7.jpg",
+        "width": 680
+      },
+      {
+        "height": 941,
+        "media_key": "3_2124580848930521088",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXwHBo0aAAAmSk2.jpg",
+        "width": 1672
+      },
+      {
+        "height": 383,
+        "media_key": "3_2124580850058788864",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXwHBtBaAAASElg.jpg",
+        "width": 680
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124580848913833984",
+            "3_2124580848918011904",
+            "3_2124580849664544768",
+            "3_2124580848922152960",
+            "3_2124580848939012096",
+            "3_2124580848943165440",
+            "3_2124580848930521088",
+            "3_2124580850058788864"
+          ]
+        },
+        "author_id": "1929798380240465921",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1631434932688920576",
+              "name": "OpenAI"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Artificial Intelligence",
+              "id": "898262889378619392",
+              "name": "Artificial intelligence"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "description": "Artificial Intelligence",
+              "id": "898262889378619392",
+              "name": "Artificial intelligence"
+            }
+          }
+        ],
+        "conversation_id": "2124581289747763432",
+        "created_at": "2026-11-22T19:10:26.000Z",
+        "display_text_range": [
+          0,
+          163
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T20:10:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124581289747763432"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/vmgqOnRzpw",
+              "end": 187,
+              "expanded_url": "https://x.com/AacerF59616/status/2124581289747763432/photo/1",
+              "media_key": "3_2124580848913833984",
+              "start": 164,
+              "url": "https://t.co/vmgqOnRzpw"
+            },
+            {
+              "display_url": "pic.x.com/vmgqOnRzpw",
+              "end": 187,
+              "expanded_url": "https://x.com/AacerF59616/status/2124581289747763432/photo/2",
+              "media_key": "3_2124580848918011904",
+              "start": 164,
+              "url": "https://t.co/vmgqOnRzpw"
+            },
+            {
+              "display_url": "pic.x.com/vmgqOnRzpw",
+              "end": 187,
+              "expanded_url": "https://x.com/AacerF59616/status/2124581289747763432/photo/3",
+              "media_key": "3_2124580849664544768",
+              "start": 164,
+              "url": "https://t.co/vmgqOnRzpw"
+            },
+            {
+              "display_url": "pic.x.com/vmgqOnRzpw",
+              "end": 187,
+              "expanded_url": "https://x.com/AacerF59616/status/2124581289747763432/photo/4",
+              "media_key": "3_2124580848922152960",
+              "start": 164,
+              "url": "https://t.co/vmgqOnRzpw"
+            },
+            {
+              "display_url": "pic.x.com/vmgqOnRzpw",
+              "end": 187,
+              "expanded_url": "https://x.com/AacerF59616/status/2124581289747763432/photo/5",
+              "media_key": "3_2124580848939012096",
+              "start": 164,
+              "url": "https://t.co/vmgqOnRzpw"
+            },
+            {
+              "display_url": "pic.x.com/vmgqOnRzpw",
+              "end": 187,
+              "expanded_url": "https://x.com/AacerF59616/status/2124581289747763432/photo/6",
+              "media_key": "3_2124580848943165440",
+              "start": 164,
+              "url": "https://t.co/vmgqOnRzpw"
+            },
+            {
+              "display_url": "pic.x.com/vmgqOnRzpw",
+              "end": 187,
+              "expanded_url": "https://x.com/AacerF59616/status/2124581289747763432/photo/7",
+              "media_key": "3_2124580848930521088",
+              "start": 164,
+              "url": "https://t.co/vmgqOnRzpw"
+            },
+            {
+              "display_url": "pic.x.com/vmgqOnRzpw",
+              "end": 187,
+              "expanded_url": "https://x.com/AacerF59616/status/2124581289747763432/photo/8",
+              "media_key": "3_2124580850058788864",
+              "start": 164,
+              "url": "https://t.co/vmgqOnRzpw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124581289747763432",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124580848913833984"
+          },
+          {
+            "media_key": "3_2124580848918011904"
+          },
+          {
+            "media_key": "3_2124580849664544768"
+          },
+          {
+            "media_key": "3_2124580848922152960"
+          },
+          {
+            "media_key": "3_2124580848939012096"
+          },
+          {
+            "media_key": "3_2124580848943165440"
+          },
+          {
+            "media_key": "3_2124580848930521088"
+          },
+          {
+            "media_key": "3_2124580850058788864"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "虽然OpenAI可能现在模型是御三家里垫底的，但它们这个宣传图的构图是真不错啊😋，我的粉丝数量纪念贺图都是基于他们模型的宣传图画的\n\n4200fo：GPT-6.2Astra/Sol\n4300fo：GPT-6.1 Terra\n4400fo：GPT-5.6 Sol/Terra/Luna\n4500fo：GPT-6 Sol/Luna https://t.co/vmgqOnRzpw"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-03T07:12:53.000Z",
+        "description": "成为女生：2008.4.15｜167cm 60kg｜有Y染的女生 男的女孩子 小男女孩｜青春期和成年期性别不一致｜GAHT：2026.7.9｜小家长党｜肇庆第一药娘｜戒od 戒自伤 极少见证｜可以叫咱小琳 琳琳 琳酱 琳大王\n家兔：@AmanomiyaSakuya\n恒星版：@AAcer_Freilyns",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 132,
+                "start": 116,
+                "username": "AmanomiyaSakuya"
+              },
+              {
+                "end": 152,
+                "start": 137,
+                "username": "AAcer_Freilyns"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "GAHT-Eridani.site",
+                "end": 23,
+                "expanded_url": "https://GAHT-Eridani.site",
+                "start": 0,
+                "url": "https://t.co/z5zxiKFdc1"
+              }
+            ]
+          }
+        },
+        "id": "1929798380240465921",
+        "is_identity_verified": false,
+        "location": "金星 伊什塔高地",
+        "most_recent_tweet_id": "2124581289747763432",
+        "name": "🌙艾丝尔娜·芙蕾琳🌙ᴹᴷ⁻ᴱᵐᵇᵉʳ",
+        "pinned_tweet_id": "2115006050722267490",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929798380240465921/1794939997",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113196929442369536/nIhu5qWu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4510,
+          "following_count": 1106,
+          "like_count": 8498,
+          "listed_count": 1,
+          "media_count": 1131,
+          "tweet_count": 5041
+        },
+        "url": "https://t.co/z5zxiKFdc1",
+        "username": "AacerF59616",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

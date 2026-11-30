@@ -1,0 +1,261 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1929798380240465921",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "1631434932688920576",
+          "name": "OpenAI"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Artificial Intelligence",
+          "id": "898262889378619392",
+          "name": "Artificial intelligence"
+        }
+      },
+      {
+        "domain": {
+          "description": "for individual and types of technology, e.g., food technology, 3D printing",
+          "id": "165",
+          "name": "Technology"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      },
+      {
+        "domain": {
+          "description": "for individual and types of technology, e.g., food technology, 3D printing",
+          "id": "165",
+          "name": "Technology"
+        },
+        "entity": {
+          "description": "Artificial Intelligence",
+          "id": "898262889378619392",
+          "name": "Artificial intelligence"
+        }
+      }
+    ],
+    "conversation_id": "2123071593341751458",
+    "created_at": "2026-11-18T15:11:27.000Z",
+    "display_text_range": [
+      0,
+      172
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T16:11:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2123071593341751458"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2123071593341751458",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {},
+      "text": "6.2 Sol 实测了一下午，确实有 Astra 完全体的能力，我对它的好感还是很高的。这么久了 OpenAI 终于愿意把 Astra 级别的性能完全下放，在几乎所有场景下都和 6 Astra 一样或者更强，实测跑图精细度也完全一样，比 6.1 Sol 这个继承 Astra 不完全的家伙好多了。\n\n而且虽然 6.2 Sol 和 6.1 Sol 定价一样，但实际用下来性价比无敌。因为它没那么喜欢雷霆大思考，也少了之前那种过度防御、过度验证和审查，体感上更快也更省，把很多原先被用来空烧的 token 都利用起来了。\n\n然后 6.2 Astra 提升还行，看着有点像常规升级，并没有多震惊瘫坐。之前一直被诟病的前端审美问题有改善，也把 6.1 Astra 那会的安全问题和老毛病修整了一下，但是发散思维仍然不够，属于一个使用者上限决定实际上限的模型。\n\nGPT-6.2系列应该更侧重在模型安全这块了，可能实际性能对比原定 10 月底要发布的 6.1 没什么区别，只是额外后训练了一下。6.1 和 6.2 一直都有点出于压力而赶鸭子上架的感觉，这次甚至他们连甲都没做好，就因为要狙击 A\\ 外加回应外界而匆忙发布了。我还是更期待一下把安全搞好之后，他们更正式发布的 6.3 系列。"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "6.2 Sol 实测了一下午，确实有 Astra 完全体的能力，我对它的好感还是很高的。这么久了 OpenAI 终于愿意把 Astra 级别的性能完全下放，在几乎所有场景下都和 6 Astra 一样或者更强，实测跑图精细度也完全一样，比 6.1 Sol 这个继承 Astra 不完全的家伙好多了。\n\n而且虽然 6.2 Sol 和 6.1 Sol"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1929798380240465921",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1631434932688920576",
+              "name": "OpenAI"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Artificial Intelligence",
+              "id": "898262889378619392",
+              "name": "Artificial intelligence"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "description": "Artificial Intelligence",
+              "id": "898262889378619392",
+              "name": "Artificial intelligence"
+            }
+          }
+        ],
+        "conversation_id": "2123071593341751458",
+        "created_at": "2026-11-18T15:11:27.000Z",
+        "display_text_range": [
+          0,
+          172
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T16:11:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123071593341751458"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2123071593341751458",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "6.2 Sol 实测了一下午，确实有 Astra 完全体的能力，我对它的好感还是很高的。这么久了 OpenAI 终于愿意把 Astra 级别的性能完全下放，在几乎所有场景下都和 6 Astra 一样或者更强，实测跑图精细度也完全一样，比 6.1 Sol 这个继承 Astra 不完全的家伙好多了。\n\n而且虽然 6.2 Sol 和 6.1 Sol 定价一样，但实际用下来性价比无敌。因为它没那么喜欢雷霆大思考，也少了之前那种过度防御、过度验证和审查，体感上更快也更省，把很多原先被用来空烧的 token 都利用起来了。\n\n然后 6.2 Astra 提升还行，看着有点像常规升级，并没有多震惊瘫坐。之前一直被诟病的前端审美问题有改善，也把 6.1 Astra 那会的安全问题和老毛病修整了一下，但是发散思维仍然不够，属于一个使用者上限决定实际上限的模型。\n\nGPT-6.2系列应该更侧重在模型安全这块了，可能实际性能对比原定 10 月底要发布的 6.1 没什么区别，只是额外后训练了一下。6.1 和 6.2 一直都有点出于压力而赶鸭子上架的感觉，这次甚至他们连甲都没做好，就因为要狙击 A\\ 外加回应外界而匆忙发布了。我还是更期待一下把安全搞好之后，他们更正式发布的 6.3 系列。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "6.2 Sol 实测了一下午，确实有 Astra 完全体的能力，我对它的好感还是很高的。这么久了 OpenAI 终于愿意把 Astra 级别的性能完全下放，在几乎所有场景下都和 6 Astra 一样或者更强，实测跑图精细度也完全一样，比 6.1 Sol 这个继承 Astra 不完全的家伙好多了。\n\n而且虽然 6.2 Sol 和 6.1 Sol"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-03T07:12:53.000Z",
+        "description": "成为女生：2008.4.15｜167cm 60kg｜有Y染的女生 男的女孩子 小男女孩｜青春期和成年期性别不一致｜GAHT：2026.7.9｜小家长党｜肇庆第一药娘｜戒od 戒自伤 极少见证｜可以叫咱小琳 琳琳 琳酱 琳大王\n家兔：@AmanomiyaSakuya\n恒星版：@AAcer_Freilyns",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 132,
+                "start": 116,
+                "username": "AmanomiyaSakuya"
+              },
+              {
+                "end": 152,
+                "start": 137,
+                "username": "AAcer_Freilyns"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "GAHT-Eridani.site",
+                "end": 23,
+                "expanded_url": "https://GAHT-Eridani.site",
+                "start": 0,
+                "url": "https://t.co/z5zxiKFdc1"
+              }
+            ]
+          }
+        },
+        "id": "1929798380240465921",
+        "is_identity_verified": false,
+        "location": "金星 伊什塔高地",
+        "most_recent_tweet_id": "2123071593341751458",
+        "name": "🌙艾丝尔娜·芙蕾琳🌙ᴹᴷ⁻ᴱᵐᵇᵉʳ",
+        "pinned_tweet_id": "2115006050722267490",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929798380240465921/1794939997",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113196929442369536/nIhu5qWu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4203,
+          "following_count": 1098,
+          "like_count": 8482,
+          "listed_count": 1,
+          "media_count": 1086,
+          "tweet_count": 4898
+        },
+        "url": "https://t.co/z5zxiKFdc1",
+        "username": "AacerF59616",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,243 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1929798380240465921",
+    "conversation_id": "2113185790067150982",
+    "created_at": "2026-10-22T08:28:48.000Z",
+    "display_text_range": [
+      0,
+      90
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T09:28:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2113185790067150982"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/EvansRichter/s…",
+          "end": 114,
+          "expanded_url": "https://twitter.com/EvansRichter/status/2112949263005311384",
+          "start": 91,
+          "url": "https://t.co/4ykTSJodQJ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113185790067150982",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112949263005311384",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "有种自视清高然后被别人骂了句路边就破防的既视感，关于为什么我到了后面几乎没有“抨击”什么东西也是因为这样，因为我发现所谓抨击一点用都没有，到头来只是自己搁那自以为是罢了，哎呀谁鸟你 https://t.co/4ykTSJodQJ"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1929798380240465921",
+        "conversation_id": "2113185790067150982",
+        "created_at": "2026-10-22T08:28:48.000Z",
+        "display_text_range": [
+          0,
+          90
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T09:28:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113185790067150982"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/EvansRichter/s…",
+              "end": 114,
+              "expanded_url": "https://twitter.com/EvansRichter/status/2112949263005311384",
+              "start": 91,
+              "url": "https://t.co/4ykTSJodQJ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113185790067150982",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112949263005311384",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "有种自视清高然后被别人骂了句路边就破防的既视感，关于为什么我到了后面几乎没有“抨击”什么东西也是因为这样，因为我发现所谓抨击一点用都没有，到头来只是自己搁那自以为是罢了，哎呀谁鸟你 https://t.co/4ykTSJodQJ"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2083858416402079745",
+        "conversation_id": "2112949263005311384",
+        "created_at": "2026-10-21T16:48:55.000Z",
+        "display_text_range": [
+          0,
+          112
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T17:48:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112949263005311384"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/EvansRichter/s…",
+              "end": 136,
+              "expanded_url": "https://twitter.com/EvansRichter/status/2112946268586827784",
+              "start": 113,
+              "url": "https://t.co/nAL6S7kH0i"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112949263005311384",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 271,
+          "like_count": 10,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112946268586827784",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "其实，自说自话也好，发牢骚也好，这都没啥大不了的，我们难不成连说话的自由都没有了？但是吧，你非要摆出一副那样的姿态来，就很令人发笑了。\n这就有点像什么呢？学生会主席。你明明啥权力都没有，还非要装逼，那结果就是被人当成小丑呗。 https://t.co/nAL6S7kH0i"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-03T07:12:53.000Z",
+        "description": "成为女生：2008.4.15｜167cm 61～64kg BMI 22+｜指派男性 经验女性 性别酷儿｜青春期和成年期性别不一致｜GAHT：2026.7.9｜准家长党｜后室中文写手&基金会中分写手｜戒od 戒自伤 极少见证｜可以叫咱小琳 琳琳 琳酱 琳大王｜“化作余烬，鏖战到底”｜恒星版：@AAcer_Freilyns",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 160,
+                "start": 145,
+                "username": "AAcer_Freilyns"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+DIuQ66cDwOwyM…",
+                "end": 23,
+                "expanded_url": "https://t.me/+DIuQ66cDwOwyMDZl",
+                "start": 0,
+                "url": "https://t.co/tjXQmF2PY3"
+              }
+            ]
+          }
+        },
+        "id": "1929798380240465921",
+        "is_identity_verified": false,
+        "location": "金星 伊什塔高地",
+        "most_recent_tweet_id": "2113185790067150982",
+        "name": "🌙艾丝尔娜·芙蕾琳🌙ᴹᴷ⁻ᴱᵐᵇᵉʳ",
+        "pinned_tweet_id": "2107414563687903697",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929798380240465921/1786959116",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096454504409669632/Tay42YQX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3711,
+          "following_count": 1070,
+          "like_count": 8318,
+          "listed_count": 1,
+          "media_count": 842,
+          "tweet_count": 4267
+        },
+        "url": "https://t.co/tjXQmF2PY3",
+        "username": "AacerF59616",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-02T10:13:53.000Z",
+        "description": "男 \n自由意志共产主义\n马克思主义\nLGBTQ+全友好\n🇵🇸🕊️\n07\nENFP\n欢迎互fo，互fo欢迎扩列",
+        "id": "2083858416402079745",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113161877559910600",
+        "name": "穿靴子的猫",
+        "pinned_tweet_id": "2101715146641211874",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2083858416402079745/1785666289",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098376155514724352/Dmxindkp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 457,
+          "following_count": 1060,
+          "like_count": 17182,
+          "listed_count": 0,
+          "media_count": 143,
+          "tweet_count": 4268
+        },
+        "url": "",
+        "username": "EvansRichter",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
